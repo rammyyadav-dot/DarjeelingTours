@@ -2,8 +2,12 @@ import type { Metadata } from "next"
 import type { Dest } from "./types"
 import { SITE_URL } from "./site"
 import { CLUSTERS, type Guide } from "./guides-data"
+import { INTENT_PAGES } from "./intent-pages"
+
+const intentSections = Object.fromEntries(INTENT_PAGES.map(p => [p.slug, { title: p.title, description: p.description, heading: p.h1, label: p.label, tags: p.tags }]))
 
 export const sections = {
+  ...intentSections,
   holidays: {
     title: "Northeast India Tour Packages by Departure City",
     description: "Compare Darjeeling, Sikkim and Northeast India holidays from Indian cities. Find a route by departure point, trip length and activities, then ask for a quote.",
@@ -64,8 +68,8 @@ export function metadata(path: string, key: string, title: string, description: 
   }
 }
 
-export function sectionMetadata(key: keyof typeof sections) {
-  const s = sections[key]
+export function sectionMetadata(key: string) {
+  const s = (sections as Record<string, (typeof sections)["home"]>)[key]
   return metadata(key === "home" ? "/" : "/" + key, key, s.title, s.description, s.tags, s.heading + " — " + s.label)
 }
 

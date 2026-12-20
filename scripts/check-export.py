@@ -4,6 +4,7 @@ from urllib.parse import urljoin,urlsplit
 urls=[e.text for e in ET.parse('out/sitemap.xml').findall('.//{*}loc')]
 assert len(set(urls))==len(urls)>0
 assert "Sitemap: "+urls[0]+"sitemap.xml" in Path("out/robots.txt").read_text()
+FAQ_PATHS={'/northeast-india-tour-packages'}|{'/'+m for m in re.findall(r'slug: "([a-z0-9-]+)"',Path('lib/intent-pages.ts').read_text())}
 seen=set()
 links=set()
 for u in urls:
@@ -17,8 +18,8 @@ for u in urls:
   assert len(v)==1 and v[0] not in seen,(u,v)
   seen.add(v[0])
  blocks=[json.loads(x) for x in re.findall('<script type="application/ld\\+json">(.*?)</script>',s)]
- assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path or '/holidays/' in path or path=='/northeast-india-tour-packages'),u
- if path=='/northeast-india-tour-packages':
+ assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path or '/holidays/' in path or path in FAQ_PATHS),u
+ if path in FAQ_PATHS:
   faq=[b for b in blocks if b.get('@type')=='FAQPage'][0]
   assert len(faq['mainEntity'])==s.count('<details class="faq"'),u
  for href in re.findall('<a [^>]*?href="(/[^"]*)"',s):

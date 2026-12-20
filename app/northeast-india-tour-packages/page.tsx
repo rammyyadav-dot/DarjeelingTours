@@ -1,6 +1,7 @@
 import { sectionMetadata } from "@/lib/metadata"
 import { REGIONS } from "@/lib/home-data"
 import { wa } from "@/lib/whatsapp"
+import { INTENT_PAGES } from "@/lib/intent-pages"
 import { ArrowUpRight } from "lucide-react"
 
 export const metadata = sectionMetadata("northeast-india-tour-packages")
@@ -69,6 +70,11 @@ export default function Packages() {
       <section data-reveal>
         <h2>Frequently asked questions</h2>
         <div>{FAQ.map(([q, a]) => <details key={q} className="faq"><summary>{q}</summary><p>{a}</p></details>)}</div>
+      </section>
+
+      <section data-reveal>
+        <h2>Popular Darjeeling package searches</h2>
+        <ul className="glinks">{INTENT_PAGES.map(o => <li key={o.slug}><a href={`/${o.slug}`}>{o.h1}<small>{o.label}</small></a></li>)}</ul>
       </section>
 
       <section data-reveal>
