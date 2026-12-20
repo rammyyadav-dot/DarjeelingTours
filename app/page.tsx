@@ -7,7 +7,7 @@ const trips = [
 ]
 
 export default function Home() {
-  return <main>
+  return <main id="content">
     <section className="hero">
       <div className="label">West Bengal · India</div>
       <h1>Discover<br/><em>Darjeeling</em></h1>
@@ -22,7 +22,7 @@ export default function Home() {
           <details key={title}><summary>
             <Icon size={32}/><Plus className="float-right"/>
             <h3>{title}</h3>{place}
-          </summary><p>{info}</p></details>)}
+          </summary><p>{info}</p><a className="link" href={`/contact?experience=${encodeURIComponent(title)}`}>Plan this visit →</a></details>)}
       </div>
     </section>
   </main>
