@@ -31,7 +31,7 @@ export default function SiteFooter() {
         <p>Northeast India, Tailor-Made for You Since 1988.</p>
         <ul className="fcontact">
           <li><Phone size={15}/><a href="tel:+919172712982">+91 91727 12982</a></li>
-          <li><Mail size={15}/><a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></li>
+          <li><Mail size={15}/><a href="mailto:sales@darjeelingtours.in">sales@darjeelingtours.in</a></li>
           <li><MapPin size={15}/>Darjeeling and Northeast India</li>
         </ul>
         <p className="footer-positioning">North East&apos;s <span className="whitespace-nowrap">Tailor-made</span> Destination Management Company</p>
