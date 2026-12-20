@@ -4,6 +4,7 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowUpRight, BedDouble, CalendarDays, Car, Clock, MapPin, Plane, ShieldCheck, TrainFront } from "lucide-react"
 import { wa } from "@/lib/whatsapp"
+import { hasThings } from "@/lib/things"
 import Card from "../card"
 import { DESTINATIONS, bySlug, pic, related } from "@/lib/destinations"
 
@@ -96,6 +97,7 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
         <h3>Plan {d.name}</h3>
         <p>Message us your dates and group size on WhatsApp and we reply with an itinerary and quote.</p>
         <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">Chat on WhatsApp <ArrowUpRight size={17}/></a>
+        {hasThings(d.slug) && <p><a className="link" href={`/things-to-do/${d.slug}`}>Things to do in {d.name} →</a></p>}
         <small>Nothing is booked online. Timings, permits and road conditions change, so confirm before you travel.</small>
       </aside>
     </div>

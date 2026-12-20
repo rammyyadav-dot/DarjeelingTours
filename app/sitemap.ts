@@ -4,6 +4,7 @@ import { holidays } from "@/lib/holidays"
 import { INTENT_PAGES } from "@/lib/intent-pages"
 import { GUIDES } from "@/lib/guides-data"
 import { INTL } from "@/lib/international-data"
+import { THINGS } from "@/lib/things"
 import lastmod from "@/lib/lastmod.json"
 
 export const dynamic = "force-static"
@@ -19,6 +20,7 @@ export default function sitemap() {
     entry("/guides", "guides"), entry("/northeast-india-tour-packages", "packages"),
     ...INTENT_PAGES.map(p => entry(`/${p.slug}`, "intents")),
     ...GUIDES.map(g => entry(`/guides/${g.slug}`, "guides")),
+    entry("/places-to-visit-in-north-east-india", "things"), ...THINGS.map(d => entry(`/things-to-do/${d.slug}`, "things")),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),
   ]
 }

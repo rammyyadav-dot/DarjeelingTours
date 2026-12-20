@@ -4,6 +4,7 @@ import { SITE_URL } from "./site"
 import { CLUSTERS, type Guide } from "./guides-data"
 import { INTENT_PAGES } from "./intent-pages"
 import type { IntlPage } from "./international-data"
+import { thingsTitle } from "./things"
 
 const intentSections = Object.fromEntries(INTENT_PAGES.map(p => [p.slug, { title: p.title, description: p.description, heading: p.h1, label: p.label, tags: p.tags }]))
 
@@ -44,6 +45,12 @@ export const sections = {
     description: "Plan Northeast India by theme: offbeat, wildlife, luxury, family or honeymoon. See the best months, gateway airports, permits and answers to common questions.",
     heading: "Northeast India tour packages", label: "Themes, seasons & questions",
     tags: ["Northeast India tour packages", "Offbeat Northeast India", "Northeast India honeymoon"],
+  },
+  "places-to-visit-in-north-east-india": {
+    title: "Places to Visit in North East India: 50 Top Picks",
+    description: "Fifty places to visit in North East India, by state, interest and month: hills, waterfalls, wildlife, monasteries and festivals, with the best time for each.",
+    heading: "Places to visit in North East India", label: "50 places by state, interest and month",
+    tags: ["Places to visit in North East India", "Northeast India tourist places", "Best time to visit Northeast India"],
   },
   international: {
     title: "Holidays for International Travellers | Darjeeling Tours",
@@ -123,4 +130,18 @@ export function intlMetadata(p: IntlPage) {
   const title = p.short + " | Darjeeling Tours"
   return metadata("/international/" + p.slug, intlShareKey(p), title.length <= 65 ? title : p.short, description,
     [p.theme, `${p.theme} from ${p.origin}`, "Darjeeling tours for international travellers"], p.name + " — " + p.duration, true)
+}
+
+export const thingsShareKey = (d: Dest) => "t-" + d.slug
+
+export function thingsMetadata(d: Dest) {
+  const top = d.attractions.slice(0, 2).map(a => a[0])
+  const duration = d.days === 1 ? "one-day" : `${d.days}-day`
+  const options = [
+    `Things to do in ${d.name}: ${top.join(" and ")}. A ${duration} plan, best months and how to reach it.`,
+    `Things to do in ${d.name}: ${top[0]} and more. A ${duration} plan, best months and how to get there.`,
+    `Things to do in ${d.name}: a ${duration} plan, the best months and how to get there.`,
+  ]
+  return metadata("/things-to-do/" + d.slug, thingsShareKey(d), thingsTitle(d), options.find(o => o.length <= 160) ?? options[2],
+    [`things to do in ${d.name}`, d.name, d.state, ...top], `Things to do in ${d.name}`, true)
 }

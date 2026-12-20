@@ -13,6 +13,7 @@ const GROUPS = {
   guides: ["lib/guides-data.ts", "lib/guides.ts", "app/guides"],
   holidays: ["lib/holidays.json", "lib/holidays.ts", "app/holidays"],
   packages: ["app/northeast-india-tour-packages", "lib/home-data.ts"],
+  things: ["lib/things.ts", "lib/destinations.ts", "lib/data", "app/things-to-do", "app/places-to-visit-in-north-east-india"],
   international: ["lib/international-data.ts", "app/international"],
   intents: ["lib/intent-pages.ts", "app/intent-page.tsx"],
 }
