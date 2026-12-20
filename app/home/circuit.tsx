@@ -1,5 +1,6 @@
 "use client"
 
+import { wa } from "@/lib/whatsapp"
 import { AnimatePresence, motion } from "framer-motion"
 import { ArrowUpRight, Clock, Plane, Wallet, Route } from "lucide-react"
 import { REGIONS, circuit, money } from "@/lib/home-data"
@@ -17,7 +18,6 @@ export default function Circuit() {
   const [warn, setWarn] = useState("")
   const c = circuit(sel)
   const names = sel.map(s => REGIONS.find(r => r.state === s)!.short)
-  const topic = encodeURIComponent("Circuit - " + (names.join(", ") || "Northeast India"))
 
   return <section className="circ" id="circuit">
     <div className="sec-head">
@@ -39,7 +39,7 @@ export default function Circuit() {
         <Out icon={Clock} label="Suggested duration" value={sel.length ? `${c.days} days` : "—"} sub={c.transit ? `Includes ${c.transit} transfer ${c.transit > 1 ? "days" : "day"}` : undefined}/>
         <Out icon={Plane} label="Ideal airport route" value={sel.length ? c.airports.join(" → ") : "—"} sub="Main gateway for each region"/>
         <Out icon={Wallet} label="Starting price range" value={sel.length ? `${money(c.low, currency)} – ${money(c.high, currency)}` : "—"} sub="Per person, indicative"/>
-        <a className={"pill" + (sel.length ? "" : " off")} aria-disabled={!sel.length} href={sel.length ? `/contact?topic=${topic}` : "#circuit"}><Route size={17}/>Get Custom Quote <ArrowUpRight size={16}/></a>
+        <a className={"pill" + (sel.length ? "" : " off")} aria-disabled={!sel.length} href={sel.length ? wa(`Hello Darjeeling Tours, I’d like a custom quote for this circuit: ${names.join(" → ")} (about ${c.days} days). Could you suggest an itinerary?`) : "#circuit"} {...(sel.length ? { target: "_blank", rel: "noopener noreferrer" } : {})}><Route size={17}/>Get Custom Quote <ArrowUpRight size={16}/></a>
       </div>
     </div>
   </section>

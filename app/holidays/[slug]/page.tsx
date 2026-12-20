@@ -56,7 +56,6 @@ export default async function Trip({params}: Props) {
       <aside id="quote" className="enq"><h3>Price this trip</h3>
         <p>Share your dates, group size and preferred rooms for a {h.days-1}-night quote. Ask for separate costs for transport, hotels, meals, tickets and permits.</p>
         <a className="pill" href={"https://wa.me/919172712982?text="+encodeURIComponent("Please quote the "+topic+". Trip highlight – "+h.highlight+".")}>Ask on WhatsApp ↗</a>
-        <a className="tripcopy" href={"/contact?topic="+encodeURIComponent(topic)}>Prepare a written enquiry →</a>
         <small>Sample route only. Flights, trains, accommodation and activities are subject to confirmation. Check cancellation terms before paying.</small>
       </aside>
     </div>

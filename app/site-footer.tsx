@@ -18,7 +18,7 @@ const COLS: { h: string; links: [string, string][] }[] = [
     ["Sikkim permit guide", g("sikkim-inner-line-permit")], ["Arunachal permit guide", g("arunachal-inner-line-permit")], ["Darjeeling trip cost", g("darjeeling-trip-cost")],
     ["10-day Northeast itinerary", g("northeast-india-itinerary-10-days")], ["Northeast India tour packages", "/northeast-india-tour-packages"], ["All travel guides", "/guides"], ["Holidays by city", "/holidays"] ] },
   { h: "Company", links: [
-    ["About us", "/about"], ["Travel partners", "/about#partners"], ["Plan a trip", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
+    ["About us", "/about"], ["Travel partners", "/about#partners"], ["Contact us", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
 ]
 
 export default function SiteFooter({ nav }: { nav: NavData }) {

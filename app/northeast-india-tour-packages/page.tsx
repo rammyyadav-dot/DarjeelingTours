@@ -1,5 +1,6 @@
 import { sectionMetadata } from "@/lib/metadata"
 import { REGIONS } from "@/lib/home-data"
+import { wa } from "@/lib/whatsapp"
 import { ArrowUpRight } from "lucide-react"
 
 export const metadata = sectionMetadata("northeast-india-tour-packages")
@@ -42,7 +43,7 @@ export default function Packages() {
       <div className="label">Tour packages</div>
       <h1>Northeast India <em>tour packages</em></h1>
       <p>Start from a theme, then see when to go, where to fly in and what to expect. Every trip is tailor-made, and nothing is booked online.</p>
-      <p><a className="pill" href="/contact?topic=Northeast%20India%20tour%20package">Get a tailored itinerary <ArrowUpRight size={17}/></a></p>
+      <p><a className="pill" href={wa("Hello Darjeeling Tours, I’d like a tailored itinerary for a Northeast India tour package.")} target="_blank" rel="noopener noreferrer">Get a tailored itinerary <ArrowUpRight size={17}/></a></p>
     </section>
 
     <div className="gindex">

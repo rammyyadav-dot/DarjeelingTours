@@ -1,5 +1,6 @@
 "use client"
 
+import { wa } from "@/lib/whatsapp"
 import { useEffect, useRef, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { ArrowUpRight, X } from "lucide-react"
@@ -48,7 +49,7 @@ export default function Experiences() {
           <h3>{cur.title}</h3>
           <p>{cur.info}</p>
           <dl>{cur.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-          <a className="pill" href={`/contact?experience=${encodeURIComponent(PLANNER[cur.id])}`}>Plan this visit <ArrowUpRight size={17}/></a>
+          <a className="pill" href={wa(`Hello Darjeeling Tours, I’d like to plan the ${cur.title} (${PLANNER[cur.id]}). Could you share timings and options?`)} target="_blank" rel="noopener noreferrer">Plan this on WhatsApp <ArrowUpRight size={17}/></a>
           <small>Nothing is booked online. Confirm timings with us before you travel.</small>
         </div>
       </motion.aside></>}</AnimatePresence>

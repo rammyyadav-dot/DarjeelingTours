@@ -3,6 +3,7 @@ import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowUpRight, BedDouble, CalendarDays, Car, Clock, MapPin, Plane, ShieldCheck, TrainFront } from "lucide-react"
+import { wa } from "@/lib/whatsapp"
 import Card from "../card"
 import { DESTINATIONS, bySlug, pic, related } from "@/lib/destinations"
 
@@ -18,6 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function Destination({ params }: { params: Promise<{ slug: string }> }) {
   const d = bySlug((await params).slug)
   if (!d) notFound()
+  const chat = wa(`Hello Darjeeling Tours, I’d like help planning a trip to ${d.name}, ${d.state}. Could you share an itinerary and quote?`)
   const hero = pic(d, 2000)
   const more = related(d, 4)
   const url = origin + "/destinations/" + d.slug
@@ -43,7 +45,7 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
         <nav aria-label="Breadcrumb" className="crumbs"><a href="/destinations">Destinations</a><span>/</span><a href={`/destinations?state=${encodeURIComponent(d.state)}`}>{d.state}</a></nav>
         <h1 className="rise">{d.name}</h1>
         <p className="rise" style={{"--d": ".2s"} as React.CSSProperties}>{d.tag}</p>
-        <a className="pill rise" style={{"--d": ".35s"} as React.CSSProperties} href={`/contact?destination=${d.slug}`}>Plan this trip <ArrowUpRight size={17}/></a>
+        <a className="pill rise" style={{"--d": ".35s"} as React.CSSProperties} href={chat} target="_blank" rel="noopener noreferrer">Plan this trip on WhatsApp <ArrowUpRight size={17}/></a>
       </div>
     </div>
 
@@ -92,15 +94,15 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
 
       <aside className="enq" data-reveal>
         <h3>Plan {d.name}</h3>
-        <p>Choose your dates and group size, then copy the {d.name} enquiry to share with a tour operator.</p>
-        <a className="pill" href={`/contact?destination=${d.slug}`}>Start enquiry <ArrowUpRight size={17}/></a>
+        <p>Message us your dates and group size on WhatsApp and we reply with an itinerary and quote.</p>
+        <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">Chat on WhatsApp <ArrowUpRight size={17}/></a>
         <small>Nothing is booked online. Timings, permits and road conditions change, so confirm before you travel.</small>
       </aside>
     </div>
 
     <div className="mbar">
       <div><small>{d.state}</small><b>{d.name}</b></div>
-      <a className="pill" href={`/contact?destination=${d.slug}`}>Enquire <ArrowUpRight size={16}/></a>
+      <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight size={16}/></a>
     </div>
 
     <section className="more">

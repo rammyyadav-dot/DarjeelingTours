@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
+import { wa, WA_GENERAL } from "@/lib/whatsapp"
 import { ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, Phone, X, MountainSnow } from "lucide-react"
 import type { NavData } from "@/lib/nav"
 import { useStore } from "./home/store"
@@ -46,7 +47,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       <span className="mhead plain">Not sure where?</span>
       <p>Filter {nav.total} guides by interest, season and trip length.</p>
       <a className="pill" href="/destinations">Browse all <ArrowUpRight size={16}/></a>
-      <a className="mall" href="/contact">Or ask us to plan it</a>
+      <a className="mall" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Or ask us to plan it</a>
     </div>
   </div>
 
@@ -76,9 +77,9 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div className="cur" role="group" aria-label="Currency">
             {(["INR", "USD"] as const).map(c => <button key={c} type="button" aria-pressed={currency === c} className={currency === c ? "on" : ""} onClick={() => setCurrency(c)}>{c === "INR" ? "INR ₹" : "USD $"}</button>)}
           </div>
-          <a className="wa-ico" href="https://wa.me/919172712982?text=Hello%20Darjeeling%20Tours%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Concierge" title="WhatsApp Concierge"><MessageCircle size={20}/></a>
+          <a className="wa-ico" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Concierge" title="WhatsApp Concierge"><MessageCircle size={20}/></a>
         </span>
-        <a className="pill" href="/contact" aria-current={cur("/contact")}>Plan My Trip <ArrowUpRight size={17}/></a>
+        <a className="pill" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Plan My Trip <ArrowUpRight size={17}/></a>
       </nav>
 
       <button type="button" className="burger" aria-label={drawer ? "Close menu" : "Open menu"} aria-expanded={drawer} aria-controls="drawer" onClick={() => setDrawer(d => !d)}>
@@ -98,8 +99,8 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       <div className="cur drawer-cur" role="group" aria-label="Currency">
         {(["INR", "USD"] as const).map(c => <button key={c} type="button" aria-pressed={currency === c} className={currency === c ? "on" : ""} onClick={() => setCurrency(c)}>{c === "INR" ? "INR ₹" : "USD $"}</button>)}
       </div>
-      <a className="pill" href="/contact">Plan My Trip <ArrowUpRight size={17}/></a>
-      <a className="dplain wa-line" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>WhatsApp Concierge</a>
+      <a className="pill" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Plan My Trip <ArrowUpRight size={17}/></a>
+      <a className="dplain wa-line" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>WhatsApp Concierge</a>
       <p className="dcontact"><a href="tel:+919172712982">+91 91727 12982</a> · <a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></p>
     </div>
   </>

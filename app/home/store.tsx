@@ -14,7 +14,6 @@ type Ctx = {
   circuit: State[]; toggleCircuit: (s: State) => boolean; setCircuit: (s: State[]) => void
   search: Search; setSearch: (s: Search) => void
   applied: Search | null; apply: (s: Search | null) => void
-  quiz: boolean; openQuiz: (o: boolean) => void
 }
 
 const Store = createContext<Ctx | null>(null)
@@ -30,7 +29,6 @@ export default function StoreProvider({ children }: { children: React.ReactNode 
   const [circuit, setCircuitState] = useState<State[]>(["West Bengal", "Sikkim"])
   const [search, setSearch] = useState<Search>({ regions: [], month: null, adults: 2, kids: 0, style: "" })
   const [applied, apply] = useState<Search | null>(null)
-  const [quiz, openQuiz] = useState(false)
 
   useEffect(() => {
     setCur(read<Currency>("dt-currency", "INR")); setWish(read<string[]>("dt-wishlist", []))
@@ -46,7 +44,7 @@ export default function StoreProvider({ children }: { children: React.ReactNode 
     return true
   }, [circuit])
 
-  const value = useMemo(() => ({ currency, setCurrency, wishlist, toggleWish, circuit, toggleCircuit, setCircuit, search, setSearch, applied, apply, quiz, openQuiz }),
-    [currency, setCurrency, wishlist, toggleWish, circuit, toggleCircuit, setCircuit, search, applied, quiz])
+  const value = useMemo(() => ({ currency, setCurrency, wishlist, toggleWish, circuit, toggleCircuit, setCircuit, search, setSearch, applied, apply }),
+    [currency, setCurrency, wishlist, toggleWish, circuit, toggleCircuit, setCircuit, search, applied])
   return <Store.Provider value={value}><MotionConfig reducedMotion="user" transition={{ ease: [0.22, 1, 0.36, 1], duration: 0.5 }}>{children}</MotionConfig></Store.Provider>
 }

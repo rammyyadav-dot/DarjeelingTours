@@ -1,5 +1,6 @@
 "use client"
 
+import { wa } from "@/lib/whatsapp"
 import { useEffect, useRef, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { ArrowRight, Heart, MapPin, X } from "lucide-react"
@@ -70,7 +71,7 @@ export default function Packages() {
       <AnimatePresence mode="popLayout">{list.map((p, i) => <PkgCard key={p.id} p={p} i={i} month={applied?.month ?? null}/>)}</AnimatePresence>
     </motion.div>
     {list.length === 0 && <div className="empty-pk"><p>No ready-made trip matches that yet. We can build one around your dates.</p>
-      <a className="pill" href="/contact?topic=Custom%20trip">Get a custom quote <ArrowRight size={16}/></a></div>}
+      <a className="pill" href={wa("Hello Darjeeling Tours, I couldn’t find a matching trip. Could you plan a custom itinerary for me?")} target="_blank" rel="noopener noreferrer">Get a custom quote <ArrowRight size={16}/></a></div>}
     <p className="hub-foot">Prices are indicative starting points per person, and depend on season, stays and group size. Your quote is confirmed in writing.</p>
   </section>
 }

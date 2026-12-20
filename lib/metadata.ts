@@ -42,8 +42,8 @@ export const sections = {
   },
   contact: {
     title: "Plan a Northeast India Trip | Darjeeling Tours",
-    description: "Choose a destination, dates and group size to prepare a tour enquiry. Copy your request to ask a travel planner for a custom itinerary and quote.",
-    heading: "Plan your trip", label: "Itineraries & tour enquiries",
+    description: "Message a travel planner on WhatsApp with your dates, group size and destinations. We reply with a custom itinerary and written quote within one working day.",
+    heading: "Plan your trip", label: "Chat with a travel planner",
     tags: ["Trip planner", "Tour enquiry", "Northeast India itinerary"],
   },
 }

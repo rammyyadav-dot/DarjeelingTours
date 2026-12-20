@@ -3,6 +3,7 @@ import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowUpRight } from "lucide-react"
+import { wa } from "@/lib/whatsapp"
 import Card from "../../destinations/card"
 import { pic } from "@/lib/destinations"
 import { GUIDES, CLUSTERS, CTA, NOTE, PLAN, destsFor, guideBySlug, guidesIn } from "@/lib/guides"
@@ -27,7 +28,7 @@ export default async function Guide({ params }: { params: Promise<{ slug: string
   const permits = [...dests.reduce((m, d) => d.permit ? m.set(d.permit, [...(m.get(d.permit) || []), d.name]) : m, new Map<string, string[]>())]
   const more = guidesIn(g.cluster).filter(o => o.slug !== g.slug).slice(0, 6)
   const url = `${origin}/guides/${g.slug}`
-  const enquire = `/contact?destination=${lead.slug}&topic=${encodeURIComponent(g.title)}`
+  const enquire = wa(`Hello Darjeeling Tours, I’d like help with: ${g.title}. Could you share an itinerary and quote?`)
   const cta = CTA[g.intent] || "Plan this trip"
 
   return <main id="content">
@@ -48,7 +49,7 @@ export default async function Guide({ params }: { params: Promise<{ slug: string
         <div className="label light rise">{g.tagline}</div>
         <h1 className="rise">{g.title}</h1>
         <p className="rise" style={{"--d": ".2s"} as React.CSSProperties}>{g.hook}</p>
-        <a className="pill rise" style={{"--d": ".35s"} as React.CSSProperties} href={enquire}>{cta} <ArrowUpRight size={17}/></a>
+        <a className="pill rise" style={{"--d": ".35s"} as React.CSSProperties} href={enquire} target="_blank" rel="noopener noreferrer">{cta} <ArrowUpRight size={17}/></a>
       </div>
     </div>
 
@@ -92,14 +93,14 @@ export default async function Guide({ params }: { params: Promise<{ slug: string
       <aside className="enq" data-reveal>
         <h3>{lead.name} and beyond</h3>
         <p>Tell us your dates and group size. We reply with an itinerary and quote.</p>
-        <a className="pill" href={enquire}>{cta} <ArrowUpRight size={17}/></a>
+        <a className="pill" href={enquire} target="_blank" rel="noopener noreferrer">{cta} <ArrowUpRight size={17}/></a>
         <small>Nothing is booked online. Timings, permits and road conditions change, so confirm before you travel.</small>
       </aside>
     </div>
 
     <div className="mbar">
       <div><small>{cluster.name}</small><b>{g.title}</b></div>
-      <a className="pill" href={enquire}>Enquire <ArrowUpRight size={16}/></a>
+      <a className="pill" href={enquire} target="_blank" rel="noopener noreferrer">Enquire <ArrowUpRight size={16}/></a>
     </div>
   </main>
 }
