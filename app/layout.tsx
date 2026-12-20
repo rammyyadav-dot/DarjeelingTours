@@ -30,9 +30,6 @@ const graph = {
 
 export const metadata = {
   metadataBase: new URL(origin),
-  title: "Darjeeling Tours | Northeast India, Tailor-Made for You Since 1988",
-  description: "Northeast India, tailor-made for you since 1988. Trips across Darjeeling, Sikkim, Meghalaya, Assam, Arunachal, Nagaland, Manipur, Mizoram and Tripura.",
-  openGraph: { siteName: "Darjeeling Tours", type: "website" },
 }
 
 export default function Layout({ children }: { children: React.ReactNode }) {

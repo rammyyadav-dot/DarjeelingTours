@@ -1,3 +1,4 @@
+import { guideMetadata } from "@/lib/metadata"
 import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
@@ -8,20 +9,10 @@ import { DESTINATIONS, bySlug, pic, related } from "@/lib/destinations"
 export const dynamicParams = false
 export const generateStaticParams = () => DESTINATIONS.map(d => ({ slug: d.slug }))
 
-const trim = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s)
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const d = bySlug((await params).slug)
   if (!d) return {}
-  const title = `${d.name}, ${d.state}: attractions, best time & how to reach | Darjeeling Tours`
-  const description = trim(`${d.blurb} Best time: ${d.best}. Suggested ${d.days} ${d.days === 1 ? "day" : "days"}.`, 158)
-  const img = pic(d, 1200).src
-  return {
-    title, description, alternates: { canonical: `/destinations/${d.slug}` },
-    keywords: [d.name, d.state, `${d.name} travel guide`, `${d.name} tour`, "Northeast India travel", ...d.interests],
-    openGraph: { url: `/destinations/${d.slug}`, title, description, type: "article", images: [{ url: img, width: 1200, height: 800, alt: pic(d, 1200).alt }] },
-    twitter: { card: "summary_large_image", title, description, images: [img] },
-  }
+  return guideMetadata(d)
 }
 
 export default async function Destination({ params }: { params: Promise<{ slug: string }> }) {

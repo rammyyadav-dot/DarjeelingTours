@@ -1,4 +1,5 @@
-export const metadata = { alternates: { canonical: "/about" }, description: "Learn how Darjeeling Tours supports travellers and travel agencies across Northeast India and find contact details for hotel contracting and partnerships.", title: "About Darjeeling Tours | Eastern Himalayas" }
+import { sectionMetadata } from "@/lib/metadata"
+export const metadata = sectionMetadata("about")
 
 export default function About() {
   return <main id="content">

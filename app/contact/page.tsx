@@ -1,8 +1,9 @@
+import { sectionMetadata } from "@/lib/metadata"
 import Planner from "./planner"
 import { DESTINATIONS } from "@/lib/destinations"
 import { STATES } from "@/lib/types"
 
-export const metadata = { alternates: { canonical: "/contact" }, title: "Plan a trip | Darjeeling Tours", description: "Pick a destination, add your dates and group size, and copy a ready-made enquiry for a Northeast India itinerary." }
+export const metadata = sectionMetadata("contact")
 
 export default function Contact() {
   const options = DESTINATIONS.map(d => ({ slug: d.slug, name: d.name, state: d.state, days: d.days }))
