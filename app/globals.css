@@ -546,14 +546,6 @@ footer a:focus-visible { outline-color: var(--snow) }
 .hub-foot { margin: 22px 0 0; font-size: 13px; line-height: 1.6; max-width: 70ch; opacity: .85 }
 
 /* hero */
-.h2 { position: relative; display: flex; align-items: flex-end; min-height: min(100svh, 940px); overflow: clip; color: #fff; background: var(--ink-deep) }
-.h2-img { position: absolute; left: 0; top: -30px; width: 100%; height: calc(100% + 90px); object-fit: cover; object-position: center 58% }
-.h2-scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,25,47,.88) 0%, rgba(10,25,47,.45) 45%, rgba(10,25,47,.18) 100%) }
-.h2-copy { position: relative; z-index: 2; width: 100%; padding: 18vh 7% 48px; max-width: 1400px; margin: auto }
-.h2 h1 { font-size: clamp(42px, 6.6vw, 96px); letter-spacing: -.04em; line-height: 1; margin: 18px 0 18px; color: #fff }
-.h2 h1 em { color: var(--mist) }
-.h2 .label { color: #fff }
-.h2-copy > p { max-width: 54ch; font-size: clamp(16px, 1.5vw, 20px); line-height: 1.7; color: rgb(255 255 255 / .92); margin: 0 }
 
 /* search widget */
 .osb { margin-top: 34px; max-width: 1180px; background: rgb(255 255 255 / .97); color: var(--ink); border-radius: 22px; box-shadow: 0 30px 70px -28px rgb(10 25 47 / .75); backdrop-filter: blur(10px) }
@@ -775,7 +767,7 @@ footer a:focus-visible { outline-color: var(--snow) }
 }
 @media (max-width: 800px) {
   .hub, .pk, .circ, .exp { padding: 64px 6% 16px }
-  .h2-copy { padding: 14vh 6% 28px } .h2 { min-height: auto }
+
   .osb { border-radius: 18px; margin-top: 24px }
   .osb-row { grid-template-columns: 1fr; padding: 8px 10px 12px }
   .sf-btn, .sf-sel { padding: 10px 12px; min-height: 60px }
@@ -868,3 +860,30 @@ details.faq:hover,details.faq[open]{box-shadow:none;transform:none;border-color:
  .journey-head+.catalog {margin-top:-34px}
  .international-filters {grid-template-columns:1fr}
 }
+
+/* hero: rounded autoplay video */
+.h3 { padding: 12px clamp(10px, 2vw, 28px) 0 }
+.h3-card { position: relative; display: grid; place-items: center; min-height: min(84svh, 780px); border-radius: 28px; overflow: hidden; color: #fff; text-align: center; background: var(--ink-deep); isolation: isolate }
+.h3-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2 }
+.h3-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(10,25,47,.72) 0%, rgba(10,25,47,.38) 50%, rgba(10,25,47,.5) 100%) }
+.h3-copy { width: min(100%, 980px); padding: 72px 6% 96px; display: grid; justify-items: center }
+.h3-label { display: inline-flex; align-items: center; gap: 16px; color: #fff; text-shadow: 0 1px 14px rgb(10 25 47 / .6) }
+.h3-label i { display: block; width: clamp(24px, 6vw, 76px); height: 1px; background: rgb(255 255 255 / .7) }
+.h3 h1 { font-size: clamp(38px, 6vw, 88px); letter-spacing: -.04em; line-height: 1.02; margin: 22px 0 18px; color: #fff; text-shadow: 0 2px 40px rgb(10 25 47 / .4) }
+.h3 h1 em { color: var(--mist) }
+.h3-copy > p { max-width: 52ch; margin: 0; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.7; color: rgb(255 255 255 / .94); text-shadow: 0 1px 12px rgb(10 25 47 / .55) }
+.h3-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 30px }
+.h3-ghost { display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1px solid rgb(255 255 255 / .75); color: #fff; font: 600 15px var(--text); text-decoration: none; backdrop-filter: blur(6px); background: rgb(255 255 255 / .08) }
+.h3-ghost:hover { background: rgb(255 255 255 / .2) }
+.h3-label::before { display: none }
+.h3-pp { position: absolute; right: 18px; top: 18px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgb(255 255 255 / .6); background: rgb(10 25 47 / .45); color: #fff; display: grid; place-items: center; cursor: pointer; backdrop-filter: blur(6px) }
+.h3-pp:hover { background: rgb(10 25 47 / .7) }
+.h3-pp:focus-visible, .h3-ghost:focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+.h3-find { position: relative; z-index: 3; padding: 0 clamp(10px, 2vw, 28px); margin: -52px auto 0; max-width: 1240px }
+.h3-find .osb { margin-top: 0; max-width: none; box-shadow: 0 30px 70px -28px rgb(10 25 47 / .6) }
+@media (max-width: 760px) {
+  .h3-card { min-height: 78svh; border-radius: 22px }
+  .h3-copy { padding: 56px 6% 84px }
+  .h3-find { margin-top: -36px }
+}
+@media (prefers-reduced-motion: reduce) { .h3-video { animation: none } }

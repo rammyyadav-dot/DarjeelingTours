@@ -1,8 +1,9 @@
 "use client"
 
 import { useEffect, useId, useRef, useState } from "react"
-import { AnimatePresence, motion, useScroll, useTransform } from "framer-motion"
-import { Search, ChevronDown, Minus, Plus, Check } from "lucide-react"
+import { AnimatePresence, motion } from "framer-motion"
+import { Search, ChevronDown, Minus, Plus, Check, Pause, Play, MessageCircle } from "lucide-react"
+import { wa } from "@/lib/whatsapp"
 import { REGIONS, MONTHS, STYLES, LUXURY_GUIDE } from "@/lib/home-data"
 import type { State } from "@/lib/types"
 import { useStore, type Tab } from "./store"
@@ -37,9 +38,16 @@ function Stepper({ label, sub, value, min, max, onChange }: { label: string; sub
 export default function Hero() {
   const { search, setSearch, apply, setCircuit } = useStore()
   const [tab, setTab] = useState<Tab>("packages")
-  const ref = useRef<HTMLElement>(null)
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] })
-  const y = useTransform(scrollYProgress, [0, 1], [0, 60])
+  const video = useRef<HTMLVideoElement>(null)
+  const [playing, setPlaying] = useState(true)
+  // Respect reduced motion: leave the video paused on its first frame.
+  useEffect(() => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { video.current?.pause(); setPlaying(false) }
+  }, [])
+  function toggleVideo() {
+    const v = video.current; if (!v) return
+    if (v.paused) { v.play().then(() => setPlaying(true)).catch(() => {}) } else { v.pause(); setPlaying(false) }
+  }
 
   const names = search.regions.map(s => REGIONS.find(r => r.state === s)!.short)
   const regionLabel = names.length === 0 ? "Anywhere in the region" : names.length <= 2 ? names.join(" + ") : `${names.length} regions`
@@ -57,16 +65,29 @@ export default function Hero() {
     } else go("experiences")
   }
 
-  return <section className="h2" ref={ref}>
-    <motion.img className="h2-img" style={{ y }} src="https://images.unsplash.com/photo-1615462067592-d7ae31015538?w=2000&q=70&auto=format&fit=crop"
-      width={2000} height={1333} alt="Snow-covered ridges of Kanchenjunga under a clear blue sky" fetchPriority="high"/>
-    <div className="h2-scrim"/>
-    <div className="h2-copy">
-      <div className="label rise" style={{ "--d": ".1s" } as React.CSSProperties}>Darjeeling · Sikkim · Seven Sisters</div>
-      <h1 className="rise" style={{ "--d": ".2s" } as React.CSSProperties}>Discover Darjeeling<br/><em>&amp; Northeast India</em></h1>
-      <p className="rise" style={{ "--d": ".35s" } as React.CSSProperties}>Private tea-estate bungalows, glacial lakes &amp; bespoke Himalayan journeys, curated end to end.</p>
+  return <>
+    <section className="h3" aria-label="Introduction">
+      <div className="h3-card">
+        <video ref={video} className="h3-video" autoPlay muted loop playsInline preload="metadata" poster="/media/north-east-hero.jpg" aria-hidden="true" tabIndex={-1}>
+          <source src="/media/north-east-hero.mp4" type="video/mp4"/>
+        </video>
+        <div className="h3-scrim"/>
+        <div className="h3-copy">
+          <div className="label h3-label rise" style={{ "--d": ".1s" } as React.CSSProperties}><i/>Darjeeling · Sikkim · Seven Sisters<i/></div>
+          <h1 className="rise" style={{ "--d": ".2s" } as React.CSSProperties}>Discover Darjeeling<br/><em>&amp; Northeast India</em></h1>
+          <p className="rise" style={{ "--d": ".35s" } as React.CSSProperties}>Private tea-estate bungalows, glacial lakes &amp; bespoke Himalayan journeys, curated end to end.</p>
+          <div className="h3-cta rise" style={{ "--d": ".5s" } as React.CSSProperties}>
+            <a className="pill" href="#packages" onClick={e => { e.preventDefault(); go("packages") }}>Explore trips</a>
+            <a className="h3-ghost" href={wa("Hello Darjeeling Tours, I’d like help planning a trip to Northeast India. Could you suggest an itinerary?")} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>Plan on WhatsApp</a>
+          </div>
+        </div>
+        <button type="button" className="h3-pp" onClick={toggleVideo} aria-label={playing ? "Pause background video" : "Play background video"}>
+          {playing ? <Pause size={18}/> : <Play size={18}/>}</button>
+      </div>
+    </section>
 
-      <form className="osb rise" style={{ "--d": ".5s" } as React.CSSProperties} onSubmit={submit} role="search" aria-label="Search trips">
+    <section className="h3-find" aria-label="Find a trip">
+      <form className="osb" onSubmit={submit} role="search" aria-label="Search trips">
         <div className="osb-tabs" role="tablist" aria-label="What are you looking for?">
           {TABS.map(([k, l]) => <button key={k} type="button" role="tab" aria-selected={tab === k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>
             {l}{tab === k && <motion.i layoutId="osb-ink" className="osb-ink" transition={{ type: "spring", stiffness: 420, damping: 36 }}/>}</button>)}
@@ -93,6 +114,6 @@ export default function Hero() {
           <button className="pill osb-go" type="submit"><Search size={18}/>{tab === "packages" ? "Search Trips" : tab === "circuits" ? "Build Circuit" : tab === "stays" ? "Find Stays" : "See Experiences"}</button>
         </div>
       </form>
-    </div>
-  </section>
+    </section>
+  </>
 }
