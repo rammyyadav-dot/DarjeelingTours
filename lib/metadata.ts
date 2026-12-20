@@ -3,6 +3,7 @@ import type { Dest } from "./types"
 import { SITE_URL } from "./site"
 import { CLUSTERS, type Guide } from "./guides-data"
 import { INTENT_PAGES } from "./intent-pages"
+import type { IntlPage } from "./international-data"
 
 const intentSections = Object.fromEntries(INTENT_PAGES.map(p => [p.slug, { title: p.title, description: p.description, heading: p.h1, label: p.label, tags: p.tags }]))
 
@@ -43,6 +44,12 @@ export const sections = {
     description: "Plan Northeast India by theme: offbeat, wildlife, luxury, family or honeymoon. See the best months, gateway airports, permits and answers to common questions.",
     heading: "Northeast India tour packages", label: "Themes, seasons & questions",
     tags: ["Northeast India tour packages", "Offbeat Northeast India", "Northeast India honeymoon"],
+  },
+  international: {
+    title: "Holidays for International Travellers | Darjeeling Tours",
+    description: "Darjeeling, Sikkim and Northeast India trips planned for travellers from abroad: sample routes by home city, visa and permit guidance and a written quote.",
+    heading: "For international travellers", label: "Darjeeling, Sikkim & Northeast India",
+    tags: ["Darjeeling tours for foreigners", "Sikkim tour from abroad", "India visa and permits"],
   },
   contact: {
     title: "Plan a Northeast India Trip | Darjeeling Tours",
@@ -100,4 +107,20 @@ export function tripGuideMetadata(g: Guide) {
   const branded = g.title + " | Darjeeling Tours"
   return metadata("/guides/" + g.slug, guideShareKey(g), branded.length <= 65 ? branded : g.title, clip(g.hook, 160),
     [g.keyword, ...g.related], g.title + " — " + g.tagline, true)
+}
+
+export const intlShareKey = (p: IntlPage) => "i-" + p.slug
+
+export function intlMetadata(p: IntlPage) {
+  const options = p.local ? [
+    `${p.name}: a ${p.duration.toLowerCase()} guided trip starting in ${p.origin}. Private vehicle, local guide and a written quote.`,
+  ] : [
+    `${p.name}: a sample ${p.duration} trip for travellers from ${p.origin}. Visa and permit guidance, private transfers and a written quote.`,
+    `${p.name}: a sample ${p.duration} trip for travellers from ${p.origin}. Visa guidance, private transfers and a quote.`,
+    `${p.name}: a ${p.duration} trip idea for travellers from ${p.origin}. Ask for a written quote.`,
+  ]
+  const description = options.find(o => o.length <= 160) ?? clip(options[options.length - 1], 160)
+  const title = p.short + " | Darjeeling Tours"
+  return metadata("/international/" + p.slug, intlShareKey(p), title.length <= 65 ? title : p.short, description,
+    [p.theme, `${p.theme} from ${p.origin}`, "Darjeeling tours for international travellers"], p.name + " — " + p.duration, true)
 }

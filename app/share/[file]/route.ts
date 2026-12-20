@@ -1,21 +1,24 @@
 import { holidays, holiday } from "@/lib/holidays"
 import { ImageResponse } from "next/og"
 import { DESTINATIONS, bySlug } from "@/lib/destinations"
-import { sections, guideShareKey, guideShareLabel } from "@/lib/metadata"
+import { sections, guideShareKey, guideShareLabel, intlShareKey } from "@/lib/metadata"
+import { INTL } from "@/lib/international-data"
 import { GUIDES } from "@/lib/guides-data"
 import { card } from "../card"
 
 export const dynamic = "force-static"
 export const dynamicParams = false
 export const generateStaticParams = () =>
-  [...Object.keys(sections), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug)].map(key => ({ file: key + ".png" }))
+  [...Object.keys(sections), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey)].map(key => ({ file: key + ".png" }))
 
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const key = (await params).file.replace(/\.png$/, "")
   const d = bySlug(key)
   const g = GUIDES.find(x => guideShareKey(x) === key)
   const h = key.startsWith("trip-") ? holiday(key.slice(5)) : undefined
-  const info = h ? { heading: h.name, label: "From " + h.city + "  /  " + h.days + " days" }
+  const i = INTL.find(x => intlShareKey(x) === key)
+  const info = i ? { heading: i.name, label: i.local ? "Day tour  /  " + i.duration : "From " + i.origin + "  /  " + i.duration }
+    : h ? { heading: h.name, label: "From " + h.city + "  /  " + h.days + " days" }
     : g ? { heading: g.title, label: guideShareLabel(g) }
     : d ? { heading: d.name, label: d.state + "  /  Travel guide" } : sections[key as keyof typeof sections]
   if (!info) return new Response(null, { status: 404 })
