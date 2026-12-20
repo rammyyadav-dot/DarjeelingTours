@@ -1,6 +1,7 @@
 import { Outfit, Inter } from "next/font/google"
 import Motion from "./motion"
 import Analytics from "./analytics"
+import WhatsApp from "./whatsapp"
 import SiteHeader from "./site-header"
 import SiteFooter from "./site-footer"
 import { navData } from "@/lib/nav"
@@ -27,6 +28,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     {children}
     <SiteFooter nav={nav}/>
     <Motion/>
+    <WhatsApp/>
     <Analytics/>
   </body></html>
 }
