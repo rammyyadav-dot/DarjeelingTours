@@ -1,3 +1,5 @@
+import {Cards} from "./destinations/explorer"
+import {places} from "@/lib/places"
 import { ArrowDown, ArrowUpRight, TrainFront, Leaf, Sunrise, Plus } from "lucide-react"
 
 const img = (id: string, w: number) => `https://images.unsplash.com/photo-${id}?w=${w}&q=70&auto=format&fit=crop`
@@ -50,6 +52,7 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="directory"><div className="label">Beyond Darjeeling</div><h2>Explore Northeast India</h2><Cards items={places.filter(p=>["Gangtok","Shillong","Kaziranga"].includes(p.name))}/><a className="pill mt-8" href="/destinations">Browse all destinations →</a></section>
     <section className="cta-band" data-reveal>
       <h2>Your own quiet corner of the Himalaya</h2>
       <p>Tell us when you travel and what moves you. We will shape the route.</p>

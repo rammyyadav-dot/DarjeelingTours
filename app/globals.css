@@ -167,3 +167,37 @@ footer a:focus-visible { outline-color: var(--snow) }
   .brand svg { width: 24px; height: 24px }
   nav a:not(.pill) { min-width: 0 }
 }
+
+/* Destination finder */
+.directory {padding: 5vw 7%}
+.directory h1 {font-size:clamp(42px,6vw,105px)}
+.directory em {color:var(--ink)}
+.cards,.filters,.trip-facts,.stops {display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards a,.filters,.stops div {background:var(--snow);border:1px solid var(--ice);border-radius:22px;overflow:hidden}
+.cards a {transition:transform .4s var(--ease),border-color .4s}
+.cards a:hover {border-color:var(--accent);transform:translateY(-4px)}
+.scene {height:clamp(180px,17vw,320px);background:var(--mist) url(https://images.unsplash.com/photo-1615462067592-d7ae31015538?w=850&q=75) center/cover;padding:18px}
+.scene span {display:inline-block;background:var(--snow);padding:7px 14px;border-radius:24px;font-size:14px}
+.Culture {background-image:url(https://images.unsplash.com/photo-1716741054532-6e047f4018a6?w=850&q=75)}
+.Nature,.Wildlife {background-image:url(https://images.unsplash.com/photo-1765419102897-0f2328de11e2?w=850&q=75)}
+.caption {padding:24px}
+.directory small {text-transform:uppercase;letter-spacing:.12em;font:600 12px var(--text)}
+.caption h3 {display:flex;justify-content:space-between;align-items:center;margin:8px 0 12px}
+.filters {grid-template-columns:2fr repeat(3,1fr);padding:24px;margin:28px 0;background:var(--mist)}
+.filters label {min-width:0;font-weight:500}
+.filters input,.filters select {margin-bottom:0}
+.guide {background:linear-gradient(90deg,var(--ink-deep),rgb(15 31 61 / .48)),url(https://images.unsplash.com/photo-1615462067592-d7ae31015538?w=1800&q=75) center/cover;color:var(--snow)}
+.guide .label {margin-top:36px;color:var(--mist)}
+.trip-facts {max-width:820px;margin:32px 0}
+.trip-facts strong {display:block;margin-top:8px}
+.stops {grid-template-columns:1fr 1fr}
+.stops div {padding:24px;background:var(--mist)}
+.stops strong {display:block;font:400 26px var(--display);margin-top:12px}
+@media(max-width:950px){.cards,.filters{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+ .cards,.trip-facts,.stops{grid-template-columns:1fr}
+ .filters{padding:14px;gap:12px}
+ .filters label:first-child,.filters label:nth-child(2){grid-column:span 2}
+ .directory{padding:36px 5%}
+ .trip-facts{gap:10px}
+}
