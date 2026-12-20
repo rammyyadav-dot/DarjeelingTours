@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import type { Dest } from "./types"
 import { SITE_URL } from "./site"
 import { CLUSTERS, type Guide } from "./guides-data"
+import type { Holiday } from "./holidays-data"
 
 export const sections = {
   home: {
@@ -27,6 +28,12 @@ export const sections = {
     description: "Meet the Darjeeling Tours team and find contacts for custom holidays, hotel contracting, transfers and local support for travel agencies in Northeast India.",
     heading: "About our team", label: "Travel planning & agency partnerships",
     tags: ["Darjeeling Tours", "Travel partnerships", "Ground handling"],
+  },
+  holidays: {
+    title: "Holiday Packages from Indian Cities | Darjeeling Tours",
+    description: "Sample Darjeeling, Sikkim and Northeast India trips by departure city, from Delhi and Mumbai to Kolkata and Guwahati. Pick a route and ask for a written quote.",
+    heading: "Holidays from your city", label: "Darjeeling, Sikkim & Northeast India",
+    tags: ["Darjeeling tour packages", "Northeast India packages", "Holidays from Indian cities"],
   },
   contact: {
     title: "Plan a Northeast India Trip | Darjeeling Tours",
@@ -84,4 +91,18 @@ export function tripGuideMetadata(g: Guide) {
   const branded = g.title + " | Darjeeling Tours"
   return metadata("/guides/" + g.slug, guideShareKey(g), branded.length <= 65 ? branded : g.title, clip(g.hook, 160),
     [g.keyword, ...g.related], g.title + " — " + g.tagline, true)
+}
+
+export const holidayShareKey = (h: Holiday) => "h-" + h.slug
+
+export function holidayMetadata(h: Holiday) {
+  const branded = h.title + " | Darjeeling Tours"
+  const route = h.route.replace(/ → /g, " to ")
+  const options = [
+    `${h.duration} ${h.theme.toLowerCase()} idea from ${h.city}. Sample route ${route}. ${h.hook}. Tailor-made, with a written quote.`,
+    `${h.duration} ${h.theme.toLowerCase()} idea from ${h.city}. ${h.hook}. Tailor-made, with a written quote.`,
+    `${h.duration} trip idea from ${h.city}. ${h.hook}. Ask for a written quote.`,
+  ]
+  return metadata("/holidays/" + h.slug, holidayShareKey(h), branded.length <= 65 ? branded : h.title,
+    options.find(o => o.length <= 160) ?? clip(options[2], 160), [...h.keywords, h.title], h.title + " — " + h.duration, true)
 }
