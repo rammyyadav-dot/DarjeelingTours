@@ -29,6 +29,9 @@ for entry in ET.parse(root / "sitemap.xml").findall(".//{*}loc"):
     assert urlsplit(image).netloc == urlsplit(url).netloc
     images.add(image)
     data = (root / urlsplit(image).path.lstrip("/")).read_bytes()
-    assert data.startswith(b"\x89PNG") and struct.unpack(">II", data[16:24]) == (1200, 630)
+    assert data.startswith(b"\xff\xd8") and len(data) > 20000
+    from PIL import Image
+    import io
+    assert Image.open(io.BytesIO(data)).size == (1200, 630)
     writer.writerow([url, title, tags["description"], tags["keywords"], image, tags["og:image:alt"]])
 assert images

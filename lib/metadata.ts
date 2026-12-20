@@ -93,9 +93,24 @@ export const sections = {
   },
 }
 
-export function metadata(path: string, key: string, title: string, description: string, tags: string[], alt: string, article = false): Metadata {
+const FILLER_TAGS = ["Darjeeling Tours", "Northeast India tour packages", "Custom itinerary", "Written quote on WhatsApp", "Private transfers"]
+
+function enrich(description: string, tags: string[]) {
+  const suffix = " Written quote from Darjeeling Tours."
+  const desc = description.length < 120 && description.length + suffix.length <= 160 ? description + suffix : description
+  const seen = new Set<string>()
+  const out: string[] = []
+  for (const t of [...tags, ...FILLER_TAGS]) {
+    const k = t.toLowerCase()
+    if (!seen.has(k) && out.length < (tags.length >= 5 ? tags.length : 6)) { seen.add(k); out.push(t) }
+  }
+  return { desc, tags: out }
+}
+
+export function metadata(path: string, key: string, title: string, rawDescription: string, rawTags: string[], alt: string, article = false): Metadata {
+  const { desc: description, tags } = enrich(rawDescription, rawTags)
   const url = SITE_URL + path
-  const image = { url: SITE_URL + "/share/" + key + ".png", width: 1200, height: 630, alt, type: "image/png" }
+  const image = { url: SITE_URL + "/share/" + key + ".jpg", width: 1200, height: 630, alt, type: "image/jpeg" }
   const details = { title, description, images: [image] }
   return {
     title, description, keywords: tags, category: "Travel", publisher: "Darjeeling Tours",

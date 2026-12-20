@@ -1,15 +1,34 @@
+import { readFileSync } from "node:fs"
+import { join } from "node:path"
+
+const REGIONS: [RegExp, string][] = [
+  [/sikkim|gangtok|lachung|lachen|yumthang|nathula|pelling|gurudongmar/i, "sikkim"],
+  [/meghalaya|shillong|cherrapunji|sohra|laitlum|mawlynnong|dawki|root bridge/i, "meghalaya"],
+  [/arunachal|tawang|ziro|dirang|bomdila|namdapha/i, "arunachal-pradesh"],
+  [/assam|kaziranga|majuli|manas|guwahati|jorhat|kamakhya/i, "assam"],
+  [/nagaland|kohima|hornbill|dzukou|mokokchung/i, "nagaland"],
+  [/manipur|imphal|loktak|ukhrul/i, "manipur"],
+  [/mizoram|aizawl/i, "mizoram"],
+  [/tripura|agartala/i, "tripura"],
+]
+
+const cache = new Map<string, string>()
+function bg(text: string) {
+  const region = REGIONS.find(([re]) => re.test(text))?.[1] ?? "west-bengal"
+  let h = 0
+  for (const c of text) h = (h * 31 + c.charCodeAt(0)) >>> 0
+  const file = region + "-" + (h % 2) + ".jpg"
+  if (!cache.has(file)) cache.set(file, "data:image/jpeg;base64," + readFileSync(join(process.cwd(), "lib/og-bg", file)).toString("base64"))
+  return cache.get(file)!
+}
+
 export function card(heading: string, label: string) {
-  return <div style={{ display: "flex", flexDirection: "column", width: "100%", height: "100%", background: "#ddf1f1", color: "#102644", padding: "60px 78px" }}>
-    <svg width="1200" height="630" viewBox="0 0 1200 630" style={{ position: "absolute", top: 0, left: 0 }}>
-      <circle cx="1010" cy="291" r="111" fill="#ffb46e"/>
-      <path d="M0 455L166 363L348 450L590 345L680 390L857 248L974 365L1100 293L1200 370V630H0Z" fill="#86b8ce"/>
-      <path d="M730 350L857 248L948 339L876 303L854 326L830 301Z" fill="#fffafa"/>
-      <path d="M0 416L134 442L310 395L524 480L730 379L837 425L1200 343V630H0Z" fill="#427995"/>
-      <path d="M0 461Q260 430 560 520Q760 553 1200 370V630H0Z" fill="#175361"/>
-      <path d="M0 482Q295 475 517 548Q760 625 1200 468V630H0Z" fill="#102644"/>
-    </svg>
-    <div style={{ fontSize: 30, letterSpacing: 5, fontWeight: 700 }}>DARJEELING TOURS</div>
-    <div style={{ marginTop: 54, fontWeight: 700, lineHeight: 1.05, letterSpacing: -3, fontSize: heading.length > 23 ? 59 : heading.length > 16 ? 74 : 96 }}>{heading}</div>
-    <div style={{ marginTop: 23, fontSize: 34 }}>{label}</div>
+  return <div style={{ display: "flex", flexDirection: "column", justifyContent: "flex-end", width: "100%", height: "100%", background: "#102644", color: "#fff", padding: "60px 78px" }}>
+    {/* eslint-disable-next-line @next/next/no-img-element */}
+    <img src={bg(heading + " " + label)} width={1200} height={630} alt="" style={{ position: "absolute", top: 0, left: 0, width: 1200, height: 630, objectFit: "cover" }} />
+    <div style={{ position: "absolute", top: 0, left: 0, width: 1200, height: 630, display: "flex", background: "linear-gradient(180deg, rgba(16,38,68,0.25) 0%, rgba(16,38,68,0.35) 40%, rgba(16,38,68,0.88) 100%)" }} />
+    <div style={{ position: "absolute", top: 56, left: 78, fontSize: 28, letterSpacing: 5, fontWeight: 700, display: "flex" }}>DARJEELING TOURS</div>
+    <div style={{ fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, display: "flex", fontSize: heading.length > 40 ? 52 : heading.length > 23 ? 62 : heading.length > 16 ? 78 : 96 }}>{heading}</div>
+    <div style={{ marginTop: 20, fontSize: 32, display: "flex", color: "#ffd9ad" }}>{label}</div>
   </div>
 }

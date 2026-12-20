@@ -10,14 +10,15 @@ import { SK } from "@/lib/sikkim-data"
 import { INTL } from "@/lib/international-data"
 import { GUIDES } from "@/lib/guides-data"
 import { card } from "../card"
+import sharp from "sharp"
 
 export const dynamic = "force-static"
 export const dynamicParams = false
 export const generateStaticParams = () =>
-  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey)].map(key => ({ file: key + ".png" }))
+  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey)].map(key => ({ file: key + ".jpg" }))
 
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
-  const key = (await params).file.replace(/\.png$/, "")
+  const key = (await params).file.replace(/\.jpg$/, "")
   const d = bySlug(key)
   const g = GUIDES.find(x => guideShareKey(x) === key)
   const h = key.startsWith("trip-") ? holiday(key.slice(5)) : undefined
@@ -37,5 +38,7 @@ export async function GET(_: Request, { params }: { params: Promise<{ file: stri
     : g ? { heading: g.title, label: guideShareLabel(g) }
     : d ? { heading: d.name, label: d.state + "  /  Travel guide" } : sections[key as keyof typeof sections]
   if (!info) return new Response(null, { status: 404 })
-  return new ImageResponse(card(info.heading, info.label), { width: 1200, height: 630 })
+  const png = Buffer.from(await new ImageResponse(card(info.heading, info.label), { width: 1200, height: 630 }).arrayBuffer())
+  const jpg = await sharp(png).jpeg({ quality: 82, mozjpeg: true }).toBuffer()
+  return new Response(new Uint8Array(jpg), { headers: { "Content-Type": "image/jpeg", "Cache-Control": "public, max-age=31536000, immutable" } })
 }

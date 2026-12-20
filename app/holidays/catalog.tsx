@@ -56,7 +56,7 @@ export default function Catalog({ trips }: { trips: Trip[] }) {
             const img = e.currentTarget
             if (img.dataset.fallback) return
             img.dataset.fallback = "true"
-            img.src = "/share/trip-" + t.path.split("/").pop() + ".png"
+            img.src = "/share/trip-" + t.path.split("/").pop() + ".jpg"
           }}/>
           <span>{t.days-1} nights · {t.days} days</span><strong>{t.name} ↗</strong><p>{t.highlight}</p>
         </a></li>)}</ul>
