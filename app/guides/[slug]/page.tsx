@@ -1,3 +1,4 @@
+import { tripGuideMetadata } from "@/lib/metadata"
 import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
@@ -9,21 +10,9 @@ import { GUIDES, CLUSTERS, CTA, NOTE, PLAN, destsFor, guideBySlug, guidesIn } fr
 export const dynamicParams = false
 export const generateStaticParams = () => GUIDES.map(g => ({ slug: g.slug }))
 
-const trim = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s)
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const g = guideBySlug((await params).slug)
-  if (!g) return {}
-  const title = `${g.title} | Darjeeling Tours`
-  const description = trim(g.hook, 158)
-  const lead = destsFor(g)[0]
-  const img = lead ? pic(lead, 1200) : undefined
-  return {
-    title, description, alternates: { canonical: `/guides/${g.slug}` },
-    keywords: [g.keyword, ...g.related],
-    openGraph: { url: `/guides/${g.slug}`, title, description, type: "article", ...(img ? { images: [{ url: img.src, width: 1200, height: 800, alt: img.alt }] } : {}) },
-    twitter: { card: "summary_large_image", title, description, ...(img ? { images: [img.src] } : {}) },
-  }
+  return g ? tripGuideMetadata(g) : {}
 }
 
 export default async function Guide({ params }: { params: Promise<{ slug: string }> }) {

@@ -1,11 +1,7 @@
+import { sectionMetadata } from "@/lib/metadata"
 import { CLUSTERS, GUIDES, guidesIn } from "@/lib/guides"
 
-export const metadata = {
-  alternates: { canonical: "/guides" },
-  title: "Travel guides: Darjeeling, Sikkim & Northeast India | Darjeeling Tours",
-  description: "Practical guides to Darjeeling, Sikkim and the Seven Sisters: packages, seasons, permits, wellness, adventure, eco travel and group events.",
-  openGraph: { title: "Travel guides | Darjeeling Tours", description: "Guides to Darjeeling, Sikkim and Northeast India." },
-}
+export const metadata = sectionMetadata("guides")
 
 export default function Guides() {
   return <main id="content">

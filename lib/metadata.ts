@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import type { Dest } from "./types"
 import { SITE_URL } from "./site"
+import { CLUSTERS, type Guide } from "./guides-data"
 
 export const sections = {
   home: {
@@ -14,6 +15,12 @@ export const sections = {
     description: "Compare places to visit by state, interest and trip length. Find the best months, local sights and transport options for each stop on your route.",
     heading: "Where to go", label: "Northeast India & North Bengal",
     tags: ["Northeast India destinations", "North Bengal travel", "Travel guides"],
+  },
+  guides: {
+    title: "Travel Guides: Darjeeling, Sikkim & Northeast India",
+    description: "Practical guides to Darjeeling, Sikkim and the Seven Sisters: when to go, how to reach, which permits you need and how we would plan the trip.",
+    heading: "Travel guides", label: "Darjeeling, Sikkim & Northeast India",
+    tags: ["Darjeeling travel guide", "Sikkim travel guide", "Northeast India guides"],
   },
   about: {
     title: "About Darjeeling Tours | Northeast India Travel Partners",
@@ -66,4 +73,15 @@ export function guideMetadata(d: Dest) {
   return metadata("/destinations/" + d.slug, d.slug,
     title.length <= 64 ? title : place + " Travel Guide",
     options.find(s => s.length <= 160) ?? options[options.length - 1], [d.name, d.state, ...d.interests, ...sights], place + " travel guide", true)
+}
+
+const clip = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s)
+
+export const guideShareKey = (g: Guide) => "g-" + g.slug
+export const guideShareLabel = (g: Guide) => CLUSTERS.find(c => c.id === g.cluster)!.name + "  /  Travel guide"
+
+export function tripGuideMetadata(g: Guide) {
+  const branded = g.title + " | Darjeeling Tours"
+  return metadata("/guides/" + g.slug, guideShareKey(g), branded.length <= 65 ? branded : g.title, clip(g.hook, 160),
+    [g.keyword, ...g.related], g.title + " — " + g.tagline, true)
 }
