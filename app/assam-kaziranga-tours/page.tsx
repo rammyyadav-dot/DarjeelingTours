@@ -30,7 +30,7 @@ export default function AssamKaziranga() {
           <li><a href="/destinations/manas">Manas travel guide</a></li>
           <li><a href="/tawang-meghalaya-tours">Tawang and Meghalaya tours</a></li>
           <li><a href="/places-to-visit-in-north-east-india">Places to visit in North East India</a></li>
-          <li><a href={WA_GENERAL} target="_blank" rel="noopener noreferrer">Ask us on WhatsApp</a></li>
+          <li><a href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Ask us on WhatsApp</a></li>
         </ul>
       </section>
     </div>

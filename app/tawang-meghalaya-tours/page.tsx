@@ -30,7 +30,7 @@ export default function TawangMeghalaya() {
           <li><a href="/places-to-visit-in-north-east-india">Places to visit in North East India</a></li>
           <li><a href="/northeast-india-tour-packages">Northeast India tour packages</a></li>
           <li><a href="/international">For international travellers</a></li>
-          <li><a href={WA_GENERAL} target="_blank" rel="noopener noreferrer">Ask us on WhatsApp</a></li>
+          <li><a href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Ask us on WhatsApp</a></li>
         </ul>
       </section>
     </div>
