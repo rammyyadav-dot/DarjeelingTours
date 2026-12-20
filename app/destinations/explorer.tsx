@@ -54,7 +54,7 @@ export default function Explorer({ items, states, interests }: { items: Item[]; 
   return <div>
     <div className="filters" role="search">
       <label className="searchbox"><Search size={18}/><span className="sr">Search destinations</span>
-        <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search a place, state or interest"/></label>
+        <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search places or interests"/></label>
 
       <fieldset><legend>State</legend><div className="chips">
         {chip(!state, "All", () => setState(""))}

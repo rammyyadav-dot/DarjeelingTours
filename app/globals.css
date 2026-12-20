@@ -848,3 +848,26 @@ details.faq:hover,details.faq[open]{box-shadow:none;transform:none;border-color:
 @keyframes wa-in { from { opacity: 0; transform: translateY(10px) scale(.97) } to { opacity: 1; transform: none } }
 @media (max-width: 760px) { body:has(.mbar) .wa-panel { max-height: calc(100svh - 190px) } }
 @media (prefers-reduced-motion: reduce) { .wa-tease { animation: none } }
+
+/* mobile UX pass: readable type, safe tap targets, card fit, scroller edges */
+@media (max-width: 800px) {
+  .hub-grid, .pk-grid, .exp-row { scroll-padding-inline: 6% }
+  .rcard { aspect-ratio: 4 / 5 }
+  .season { top: 12px; left: 12px }
+  .rbody { padding: 18px 18px 18px }
+  .rbody h3 { font-size: 26px }
+  .rbody small { font-size: 12px }
+  .rbody p { margin-bottom: 8px }
+  .pills, .chips { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent) }
+  .pills.wrap { -webkit-mask-image: none; mask-image: none }
+  .co > span, legend, .fgrid h3, .price small, .dstate, .explorer .dcard .chip { font-size: 12px }
+  .brand { min-height: 44px }
+  .dots button { width: 32px; height: 32px }
+  .dots { opacity: 1; bottom: 4px }
+  header .hact a[href="/dmc"], header a[href="/dmc"] { min-width: 44px; justify-content: center }
+  main p, main li { text-wrap: pretty }
+  h1, h2 { text-wrap: balance }
+}
+@media (max-width: 800px) and (prefers-reduced-motion: no-preference) {
+  .hub-grid, .pk-grid, .exp-row { scroll-behavior: smooth; overscroll-behavior-x: contain }
+}
