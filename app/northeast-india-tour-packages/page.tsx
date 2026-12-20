@@ -34,6 +34,10 @@ const FAQ: [string, string][] = [
 
 export default function Packages() {
   return <main id="content">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      "@context": "https://schema.org", "@type": "FAQPage",
+      mainEntity: FAQ.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })),
+    }).replace(/</g, "\\u003c") }}/>
     <section className="pagehead" data-reveal>
       <div className="label">Tour packages</div>
       <h1>Northeast India <em>tour packages</em></h1>
