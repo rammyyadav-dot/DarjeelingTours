@@ -1,3 +1,4 @@
+import { sectionMetadata } from "@/lib/metadata"
 import { ArrowUpRight, Search, TrainFront, Leaf, Sunrise, Plus } from "lucide-react"
 import Card from "./destinations/card"
 import { DESTINATIONS, bySlug, inState, pic } from "@/lib/destinations"
@@ -20,7 +21,7 @@ const facts = [
 
 const featured = ["darjeeling", "gangtok", "kaziranga", "cherrapunji", "tawang", "dzukou-valley", "loktak-lake", "unakoti"]
 
-export const metadata = { alternates: { canonical: "/" } }
+export const metadata = sectionMetadata("home")
 
 export default function Home() {
   return <main id="content">
