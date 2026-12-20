@@ -4,6 +4,12 @@ import { SITE_URL } from "./site"
 import { CLUSTERS, type Guide } from "./guides-data"
 
 export const sections = {
+  holidays: {
+    title: "Northeast India Tour Packages by Departure City",
+    description: "Compare Darjeeling, Sikkim and Northeast India holidays from Indian cities. Find a route by departure point, trip length and activities, then ask for a quote.",
+    heading: "Holiday packages", label: "Trips from Indian cities",
+    tags: ["Northeast India holidays", "Tour packages from India"],
+  },
   home: {
     title: "Darjeeling Tours | Tailor-Made Northeast India Trips Since 1988",
     description: "Plan a custom trip from Darjeeling’s tea gardens to Sikkim’s high lakes and Meghalaya’s living root bridges. Explore routes and request a personal itinerary.",
@@ -36,7 +42,7 @@ export const sections = {
   },
 }
 
-function metadata(path: string, key: string, title: string, description: string, tags: string[], alt: string, article = false): Metadata {
+export function metadata(path: string, key: string, title: string, description: string, tags: string[], alt: string, article = false): Metadata {
   const url = SITE_URL + path
   const image = { url: SITE_URL + "/share/" + key + ".png", width: 1200, height: 630, alt, type: "image/png" }
   const details = { title, description, images: [image] }

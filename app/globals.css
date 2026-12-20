@@ -787,3 +787,14 @@ footer a:focus-visible { outline-color: var(--snow) }
   .proof { justify-content: flex-start; padding: 14px 6% }
 }
 @media (max-width: 500px) { .trust-row { grid-template-columns: 1fr 1fr } .tm b { font-size: 38px } .pfoot { flex-wrap: wrap } }
+
+.page-hero.holiday h1 { font-size:clamp(36px,6vw,86px); max-width:19ch; margin:18px 0; line-height:1.04; overflow-wrap:anywhere }
+.holiday .hero-copy p { margin:0 0 22px; color:white }
+.holiday .hero-shade {background:linear-gradient(95deg,#0f1f3ddd,#0f1f3d55)}
+.tripdays { list-style:none; padding:0 }
+.tripdays li { display:grid; grid-template-columns:65px 1fr; padding:20px 0; border-top:1px solid #b5cdd6; line-height:1.65 }
+.tripdays strong { color:#0b6640 }
+.tripstop { margin:24px 0; line-height:1.6 }
+.tripstop p { margin:10px 0 }
+.tripcopy { display:block; margin-top:18px; text-decoration:underline; color:white }
+#quote,.gindex section[id] { scroll-margin-top:120px }

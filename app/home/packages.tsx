@@ -58,6 +58,7 @@ export default function Packages() {
     <div className="sec-head">
       <div className="label">Signature packages</div>
       <h2>Signature trips our guests love</h2>
+      <a className="link" href="/holidays">Find a holiday from your city →</a>
     </div>
     <div className="pills" role="group" aria-label="Filter trips by style">
       {PACKAGE_TABS.map(t => <button key={t} type="button" className={"fpill" + (tab === t ? " on" : "")} aria-pressed={tab === t} onClick={() => setTab(t)}>
