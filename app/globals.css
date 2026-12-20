@@ -808,3 +808,28 @@ footer a:focus-visible { outline-color: var(--snow) }
 .faq p{margin:0 0 1rem;max-width:70ch;color:var(--ink)}
 details.faq{background:none;border:0;border-bottom:1px solid var(--mist);border-radius:0;box-shadow:none;transform:none;padding:.2rem 0}
 details.faq:hover,details.faq[open]{box-shadow:none;transform:none;border-color:var(--mist)}
+
+.tripfilters,.tripgrid {display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tripfilters {grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;padding:24px;background:var(--mist);border-radius:16px;margin-bottom:16px}
+.tripfilters label,.tripfilters button {font-weight:600;font-size:15px;color:var(--ink-deep)}
+.tripfilters select {display:block;margin-top:8px;width:100%;background:white;border:1px solid var(--ice);border-radius:8px;padding:12px;min-height:48px;font:inherit;color:inherit}
+.tripfilters button {cursor:pointer;text-decoration:underline;min-height:48px}
+.tripgrid {list-style:none;margin:24px 0 0;padding:0}
+.tripgrid a {display:block;height:100%;border:1px solid var(--ice);border-radius:16px;overflow:hidden;padding-bottom:22px;background:white}
+.tripgrid a:hover,.tripgrid a:focus-visible {border-color:var(--ink)}
+.tripgrid img {width:100%;height:auto;aspect-ratio:1.88;object-fit:cover;background:var(--mist);display:block;margin-bottom:18px}
+.tripgrid span,.tripgrid strong,.catalog .tripgrid p {display:block;margin:6px 20px 0}
+.tripgrid span {color:#0b6640;font-size:14px;font-weight:600}
+.tripgrid strong {font:600 25px/1.2 var(--font-display);color:var(--ink-deep)}
+.catalog .tripgrid p {font-size:16px;line-height:1.5}
+.tripactions {display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.tripactions a:last-child {padding:12px 0;text-decoration:underline}
+#itinerary {scroll-margin-top:120px}
+@media(max-width:960px){.tripfilters,.tripgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.tripfilters,.tripgrid{grid-template-columns:1fr;gap:14px}.tripfilters{padding:16px}.tripfilters select{font-size:16px}}
+.tripquote label {display:block;margin:14px 0;font-size:14px;font-weight:600}
+.tripquote input {box-sizing:border-box;display:block;width:100%;min-width:0;min-height:48px;margin-top:6px;padding:10px 12px;background:white;border-radius:8px;color:var(--ink-deep);font:16px var(--text)}
+.tripquote button {cursor:pointer;justify-content:center;white-space:normal;text-align:center;min-height:48px}
+.tripfilters :focus-visible,.tripquote :focus-visible,.tripgrid a:focus-visible {outline:3px solid var(--accent-light);outline-offset:3px}
+@media(max-height:750px){#quote.enq{position:static}}
+@media(max-width:460px){#quote.enq{padding:20px}.holiday .hero-copy{padding:56px 6% 42px}.tripgrid strong{font-size:22px}}
