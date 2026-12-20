@@ -3,9 +3,20 @@ import { DESTINATIONS } from "@/lib/destinations"
 import { holidays } from "@/lib/holidays"
 import { INTENT_PAGES } from "@/lib/intent-pages"
 import { GUIDES } from "@/lib/guides-data"
+import lastmod from "@/lib/lastmod.json"
 
 export const dynamic = "force-static"
 
+// lastmod is the date the page's source last changed (see scripts/update-lastmod.mjs).
+const entry = (path: string, key: keyof typeof lastmod) => ({ url: origin + path, lastModified: lastmod[key] })
+
 export default function sitemap() {
-  return ["/", "/about", "/contact", "/destinations", ...DESTINATIONS.map(d => `/destinations/${d.slug}`), "/holidays", ...holidays.map(h => h.path), "/guides", "/northeast-india-tour-packages", ...INTENT_PAGES.map(p => `/${p.slug}`), ...GUIDES.map(g => `/guides/${g.slug}`)].map(path => ({ url: origin + path }))
+  return [
+    entry("/", "home"), entry("/about", "about"), entry("/contact", "contact"),
+    entry("/destinations", "destinations"), ...DESTINATIONS.map(d => entry(`/destinations/${d.slug}`, "destination")),
+    entry("/holidays", "holidays"), ...holidays.map(h => entry(h.path, "holidays")),
+    entry("/guides", "guides"), entry("/northeast-india-tour-packages", "packages"),
+    ...INTENT_PAGES.map(p => entry(`/${p.slug}`, "intents")),
+    ...GUIDES.map(g => entry(`/guides/${g.slug}`, "guides")),
+  ]
 }

@@ -1,7 +1,10 @@
 import re,json,xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit
-urls=[e.text for e in ET.parse('out/sitemap.xml').findall('.//{*}loc')]
+tree=ET.parse('out/sitemap.xml')
+urls=[e.text for e in tree.findall('.//{*}loc')]
+mods=[e.text for e in tree.findall('.//{*}lastmod')]
+assert len(mods)==len(urls) and all(re.fullmatch(r'\d{4}-\d{2}-\d{2}(T.*)?',m) for m in mods),'every sitemap URL needs a lastmod date'
 assert len(set(urls))==len(urls)>0
 assert "Sitemap: "+urls[0]+"sitemap.xml" in Path("out/robots.txt").read_text()
 FAQ_PATHS={'/northeast-india-tour-packages'}|{'/'+m for m in re.findall(r'slug: "([a-z0-9-]+)"',Path('lib/intent-pages.ts').read_text())}

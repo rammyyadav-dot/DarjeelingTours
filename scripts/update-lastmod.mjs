@@ -1,0 +1,29 @@
+// Writes lib/lastmod.json: the date each group of pages last changed in git (YYYY-MM-DD).
+// Files with uncommitted edits count as today. In a shallow clone or without git the committed file is kept,
+// because a shallow history would give every page the same, misleading date.
+import { execFileSync } from "node:child_process"
+import { writeFileSync } from "node:fs"
+
+const GROUPS = {
+  home: ["app/page.tsx", "app/home", "lib/home-data.ts"],
+  about: ["app/about"],
+  contact: ["app/contact"],
+  destinations: ["app/destinations/page.tsx"],
+  destination: ["app/destinations/[slug]", "lib/destinations.ts", "lib/data", "lib/images.ts"],
+  guides: ["lib/guides-data.ts", "lib/guides.ts", "app/guides"],
+  holidays: ["lib/holidays.json", "lib/holidays.ts", "app/holidays"],
+  packages: ["app/northeast-india-tour-packages", "lib/home-data.ts"],
+  intents: ["lib/intent-pages.ts", "app/intent-page.tsx"],
+}
+
+const git = (...args) => execFileSync("git", args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim()
+try {
+  if (git("rev-parse", "--is-shallow-repository") === "true") { console.log("lastmod: shallow clone, keeping lib/lastmod.json"); process.exit(0) }
+  const today = new Date().toISOString().slice(0, 10)
+  const out = {}
+  for (const [key, paths] of Object.entries(GROUPS)) {
+    out[key] = git("status", "--porcelain", "--", ...paths) ? today : git("log", "-1", "--format=%cs", "--", ...paths) || today
+  }
+  writeFileSync("lib/lastmod.json", JSON.stringify(out, null, 2) + "\n")
+  console.log("lastmod:", JSON.stringify(out))
+} catch (e) { console.log("lastmod: git unavailable, keeping lib/lastmod.json") }
