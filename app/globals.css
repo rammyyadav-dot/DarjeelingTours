@@ -398,3 +398,34 @@ footer a:focus-visible { outline-color: var(--snow) }
   .tb-links a:nth-child(3) { display: none }
   .fbase { padding: 20px 6% 26px }
 }
+
+/* WhatsApp widget */
+.wa { position: fixed; right: 20px; bottom: 20px; z-index: 70; display: flex; flex-direction: column; align-items: flex-end; gap: 12px }
+.wa-fab { width: 54px; height: 54px; border-radius: 50%; border: 1px solid rgb(181 205 214 / .35); background: var(--ink-deep); color: var(--snow); display: grid; place-items: center; cursor: pointer;
+  box-shadow: 0 10px 28px rgb(15 31 61 / .32); transition: transform .3s var(--ease), background .3s }
+.wa-fab:hover { transform: translateY(-2px); background: var(--ink) }
+.wa-fab:focus-visible, .wa-x:focus-visible, .wa-topics a:focus-visible, .wa-cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+.wa-panel { width: 332px; max-width: calc(100vw - 40px); border-radius: 18px; overflow: hidden; background: var(--snow); border: 1px solid var(--ice);
+  box-shadow: 0 24px 60px rgb(15 31 61 / .28); transform-origin: bottom right; animation: waIn .35s var(--ease) both }
+@keyframes waIn { from { opacity: 0; transform: translateY(12px) scale(.96) } to { opacity: 1; transform: none } }
+.wa-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--ink-deep); color: var(--snow) }
+.wa-head div { flex: 1; min-width: 0 }
+.wa-head strong { display: block; font-family: var(--display); font-size: 1.05rem; font-weight: 500; letter-spacing: .01em }
+.wa-head div span { display: block; font-size: .75rem; color: var(--ice); margin-top: 2px }
+.wa-av { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--mist); color: var(--ink-deep); font-family: var(--display); font-size: 1.1rem }
+.wa-x { background: none; border: 0; color: var(--snow); cursor: pointer; padding: 6px; border-radius: 8px; display: grid }
+.wa-x:hover { background: rgb(255 250 250 / .12) }
+.wa-body { padding: 14px 14px 12px }
+.wa-bubble { margin: 0 0 14px; padding: 12px 14px; background: var(--mist); color: var(--ink-deep); border-radius: 4px 14px 14px 14px; font-family: var(--display); font-size: 1.02rem; line-height: 1.35 }
+.wa-bubble small { display: block; margin-top: 5px; font-family: var(--text); font-size: .76rem; line-height: 1.45; color: var(--ink) }
+.wa-kicker { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); opacity: .75; margin-bottom: 8px }
+.wa-topics { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px }
+.wa-topics a { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; padding: 10px 11px; min-height: 52px; border: 1px solid var(--ice); border-radius: 10px;
+  background: #fff; color: var(--ink); font-size: .82rem; line-height: 1.25; text-decoration: none; transition: border-color .25s, background .25s, transform .25s var(--ease) }
+.wa-topics a:hover { border-color: var(--accent); background: var(--mist); transform: translateY(-1px) }
+.wa-topics svg { flex: none; margin-top: 2px; opacity: .6 }
+.wa-cta { display: flex; align-items: center; justify-content: center; gap: 9px; padding: 13px; border-radius: 12px; background: #0F7A4B; color: #fff; font-weight: 600; font-size: .95rem; text-decoration: none; transition: background .25s }
+.wa-cta:hover { background: #0B6640 }
+.wa-note { margin: 9px 0 0; text-align: center; font-size: .72rem; color: var(--ink); opacity: .75 }
+@media (max-width: 560px) { .wa { right: 14px; bottom: 14px } .wa-panel { width: calc(100vw - 28px); max-width: none } }
+@media (prefers-reduced-motion: reduce) { .wa-panel { animation: none } .wa-fab, .wa-topics a { transition: none } }

@@ -2,6 +2,7 @@ import { SITE_URL as origin } from "@/lib/site"
 import localFont from "next/font/local"
 import Motion from "./motion"
 import Analytics from "./analytics"
+import WhatsApp from "./whatsapp"
 import SiteHeader from "./site-header"
 import SiteFooter from "./site-footer"
 import { navData } from "@/lib/nav"
@@ -43,6 +44,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     {children}
     <SiteFooter nav={nav}/>
     <Motion/>
+    <WhatsApp/>
     <Analytics/>
   </body></html>
 }
