@@ -1,6 +1,8 @@
-import { MountainSnow, ArrowUpRight } from "lucide-react"
 import { Outfit, Inter } from "next/font/google"
 import Motion from "./motion"
+import SiteHeader from "./site-header"
+import SiteFooter from "./site-footer"
+import { navData } from "@/lib/nav"
 import "./globals.css"
 
 const display = Outfit({ subsets: ["latin"], variable: "--font-display", display: "swap" })
@@ -16,21 +18,12 @@ export const metadata = {
 }
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" className={`${display.variable} ${body.variable}`}><body>
+  const nav = navData()
+  return <html lang="en" className={`${display.variable} ${body.variable}`}><body id="top">
     <a className="skip" href="#content">Skip to content</a>
-    <header>
-      <a href="/" className="brand"><MountainSnow size={30} strokeWidth={1.5}/>Darjeeling Tours</a>
-      <nav><a href="/destinations">Destinations</a><a href="/#experiences">Experiences</a><a href="/about">About</a>
-        <a className="pill" href="/contact">Plan a trip <ArrowUpRight size={17}/></a>
-      </nav>
-    </header>
+    <SiteHeader nav={nav}/>
     {children}
-    <footer>
-      <a href="/">Darjeeling Tours</a>
-      <a href="/destinations">All destinations</a>
-      <span className="credit">Photography via Unsplash contributors</span>
-      <a href="/contact">Plan a trip ↗</a>
-    </footer>
+    <SiteFooter nav={nav}/>
     <Motion/>
   </body></html>
 }
