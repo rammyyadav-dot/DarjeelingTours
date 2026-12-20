@@ -17,7 +17,7 @@ const COLS: { h: string; links: [string, string][] }[] = [
     ["Sikkim permit guide", g("sikkim-inner-line-permit")], ["Arunachal permit guide", g("arunachal-inner-line-permit")], ["Darjeeling trip cost", g("darjeeling-trip-cost")],
     ["10-day Northeast itinerary", g("northeast-india-itinerary-10-days")], ["Northeast India tour packages", "/northeast-india-tour-packages"], ["All travel guides", "/guides"], ["Places to visit in Northeast India", "/places-to-visit-in-north-east-india"], ["North Sikkim & Gangtok tours", "/north-sikkim-gangtok-tours"], ["Assam & Kaziranga tours", "/assam-kaziranga-tours"], ["Tawang & Meghalaya tours", "/tawang-meghalaya-tours"], ["For international travellers", "/international"], ["Holidays by city", "/holidays"] ] },
   { h: "Company", links: [
-    ["About us", "/about"], ["Travel partners", "/about#partners"], ["Contact us", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
+    ["About us", "/about"], ["DMC", "/dmc"], ["Travel partners", "/about#partners"], ["Contact us", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
 ]
 
 export default function SiteFooter() {

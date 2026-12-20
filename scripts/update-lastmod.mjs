@@ -5,6 +5,7 @@ import { execFileSync } from "node:child_process"
 import { writeFileSync } from "node:fs"
 
 const GROUPS = {
+  dmc: ["app/dmc", "lib/dmc.json"],
   home: ["app/page.tsx", "app/home", "lib/home-data.ts"],
   about: ["app/about"],
   contact: ["app/contact"],
