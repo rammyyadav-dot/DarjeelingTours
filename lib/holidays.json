@@ -1,0 +1,833 @@
+[
+  {
+    "name": "Darjeeling",
+    "places": [
+      "darjeeling"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Reach Darjeeling by road and stroll around Chowrasta if daylight allows.",
+      "Take the Ghum joy ride via Batasia Loop. Check steam and diesel departures before booking.",
+      "Leave time for the descent via Kurseong."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Delhi",
+        "highlight": "Sunrise at Tiger Hill and a warm breakfast in Ghum",
+        "tip": "Book a car with a return stop in Ghum and check sunrise access the previous evening."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A guided tasting at Happy Valley during production",
+        "tip": "Ask whether plucking and processing are scheduled on your visit date."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A family day at the zoo and mountaineering institute",
+        "tip": "Check both venues’ weekly closures before fixing the date for children."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A quiet circuit of the Japanese Temple and Peace Pagoda",
+        "tip": "Ask the driver where the uphill walk starts and carry shoes you can remove easily."
+      },
+      {
+        "city": "Chennai",
+        "highlight": "A heritage walk from Observatory Hill to the old station",
+        "tip": "Start at the higher end of the walk and arrange a station pickup to avoid retracing the climb."
+      }
+    ]
+  },
+  {
+    "name": "Sikkim",
+    "places": [
+      "gangtok",
+      "pelling"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Climb to Gangtok and settle near MG Marg.",
+      "Visit Enchey Monastery and the flower exhibition centre.",
+      "Transfer to Pelling and keep the evening free for mountain views.",
+      "Follow the path to Pemayangtse Monastery before returning to the plains the next day."
+    ],
+    "insert": 3,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A walk through the ruins of Rabdentse",
+        "tip": "Leave extra time for the wooded approach. Skip the ruins in heavy rain if the stones are slippery."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A visit to the Chenrezig statue and Skywalk",
+        "tip": "Confirm the vehicle drop point and stair access before taking anyone with limited mobility."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "Khecheopalri Lake and a forest walk",
+        "tip": "Leave early for the winding lake road and keep the boardwalk quiet for worshippers."
+      },
+      {
+        "city": "Ahmedabad",
+        "highlight": "A waterfall drive via Rimbi",
+        "tip": "Ask the driver about safe viewpoints after rain and stay off wet riverside rocks."
+      },
+      {
+        "city": "Pune",
+        "highlight": "An afternoon exploring the history of Yuksom",
+        "tip": "Use a local guide to connect the historic sites and arrange your return before dark."
+      }
+    ]
+  },
+  {
+    "name": "Meghalaya",
+    "places": [
+      "shillong",
+      "cherrapunji"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Stop by Umiam Lake on the way to Shillong.",
+      "Travel to Sohra via Elephant Falls and stay near the valley rim.",
+      "Visit Nohkalikai Falls and return to Shillong before dusk."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "Mawsmai Cave and the limestone passages",
+        "tip": "Check the narrow cave passages before taking young children or bulky bags."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A guided visit to Arwah Cave for fossils",
+        "tip": "Ask a local guide to point out marine fossils and carry a light for uneven sections."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A long stair trek from Tyrna to Nongriat",
+        "tip": "Set aside the entire day for the return climb. Bring drinking water and cash for village stops."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A walk beside the cascades at Wei Sawdong if access is open",
+        "tip": "Ask locally about trail closures. Substitute a roadside waterfall if the steps are unsafe."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "An unhurried picnic near Dainthlen Falls",
+        "tip": "Pack lunch in Sohra and stay back from the exposed rock edges near the falls."
+      }
+    ]
+  },
+  {
+    "name": "Darjeeling Gangtok",
+    "places": [
+      "darjeeling",
+      "gangtok"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Drive to Darjeeling and explore Mall Road.",
+      "Visit Ghum and the Batasia memorial before a tea break in town.",
+      "Cross to Gangtok by road. Confirm the vehicle handover point.",
+      "Walk MG Marg and visit the Namgyal Institute of Tibetology on an opening day."
+    ],
+    "insert": 4,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A permit-dependent outing to Tsomgo Lake",
+        "tip": "Arrange documents in Gangtok before the day trip. Use the city day instead if the road closes."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "Rumtek Monastery and its hillside approach",
+        "tip": "Check monastery visiting hours and leave time for the uphill approach from the parking area."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A ropeway ride paired with a market walk",
+        "tip": "Ask which ropeway stations are operating before planning a one-way walk back."
+      },
+      {
+        "city": "Patna",
+        "highlight": "Tashi View Point and Ganesh Tok",
+        "tip": "Start at the viewpoint before cloud builds and keep Ganesh Tok for the return leg."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A slow day at Bakthang Falls and the flower centre",
+        "tip": "Allow more time at the flower centre during exhibitions and check the seasonal display."
+      }
+    ]
+  },
+  {
+    "name": "Dooars",
+    "places": [
+      "dooars"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Transfer to Lataguri and check forest access at your lodge.",
+      "Reserve a Gorumara watchtower slot or explore the forest fringe with a guide.",
+      "Keep the last afternoon for the Murti riverbank before returning the next day."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A drive to Samsing and Suntalekhola",
+        "tip": "Confirm whether the last stretch to the forest requires a walk or a local vehicle."
+      },
+      {
+        "city": "Patna",
+        "highlight": "A guided bird walk around the forest edge",
+        "tip": "Request a local naturalist and binoculars and agree on the walk length before sunrise."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A tea garden visit near Chalsa",
+        "tip": "Ask permission before entering a working garden and confirm whether a factory visit is included."
+      },
+      {
+        "city": "Lucknow",
+        "highlight": "A day in the foothills around Jhalong and Bindu",
+        "tip": "Allow a full road day for the border hills and observe local photography restrictions."
+      },
+      {
+        "city": "Bhubaneswar",
+        "highlight": "A short excursion to the rocky banks at Rocky Island",
+        "tip": "Check river levels and avoid stepping onto the boulders in wet weather."
+      }
+    ]
+  },
+  {
+    "name": "North Sikkim",
+    "places": [
+      "gangtok",
+      "lachung-yumthang"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Arrive in Gangtok with your identity documents ready.",
+      "Allow a full day for acclimatisation and permit checks in Gangtok.",
+      "Travel to Lachung only after the operator confirms road access.",
+      "Return to Gangtok and keep a night in town before departure."
+    ],
+    "insert": 3,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "Yumthang Valley with time for spring flowers",
+        "tip": "Ask about the current bloom elevation before choosing dates. Flowering shifts with spring temperatures."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A winter valley drive with a lower turnback point if snow closes the road",
+        "tip": "Request a heated room and ask the operator about refunds if the upper road closes."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A photo stop by the Lachung river and a short valley excursion",
+        "tip": "Keep the camera stop at a safe turnout and avoid photographing military installations."
+      },
+      {
+        "city": "Chennai",
+        "highlight": "A slow morning at Lachung Monastery and a village walk",
+        "tip": "Check prayer hours with the host and ask before taking photographs inside the monastery."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A guided look at the rhododendron forests near Shingba",
+        "tip": "Choose a local nature guide and stay on permitted paths through the sanctuary."
+      }
+    ]
+  },
+  {
+    "name": "Kalimpong",
+    "places": [
+      "kalimpong"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Settle in Kalimpong and find the evening market near the town centre.",
+      "Pair Deolo Hill with a nursery visit arranged in advance.",
+      "Visit Durpin Monastery before a final night in town."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A day among the heritage houses of the hill station",
+        "tip": "Ask about access to private properties before planning interior visits."
+      },
+      {
+        "city": "Patna",
+        "highlight": "A forest excursion to Lava",
+        "tip": "Start early and check whether fog is likely to slow the forest road on your return."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "An introduction to local crafts and paper making",
+        "tip": "Arrange a workshop appointment so the visit coincides with a working session."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A quieter day around the gardens of Delo and the science centre",
+        "tip": "Keep a dry-weather window for the hilltop and check opening times for the indoor exhibits."
+      },
+      {
+        "city": "Ahmedabad",
+        "highlight": "A side trip to the pine slopes of Lolegaon",
+        "tip": "Check the condition of the road and canopy walk before committing to the detour."
+      }
+    ]
+  },
+  {
+    "name": "Pelling",
+    "places": [
+      "pelling",
+      "yuksom"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Travel to Pelling and choose a hotel with an open eastern view.",
+      "Explore the Skywalk and Pemayangtse Monastery.",
+      "Drive to Yuksom and visit the coronation site with a local guide."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A heritage walk at Rabdentse",
+        "tip": "Leave walking time between the monastery and the forest trail. Ask about a vehicle pickup afterwards."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A garden stop beside the Rimbi river",
+        "tip": "Check whether fruit is in season and confirm any garden entry fee at the gate."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A reflective morning at Khecheopalri Lake",
+        "tip": "Pack a light layer for the shaded path and leave food away from the lake."
+      },
+      {
+        "city": "Pune",
+        "highlight": "A trip to Kanchenjunga Falls with time for the steps",
+        "tip": "Use the lower viewing area if the upper steps are slippery or difficult."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A slow walk through the lanes of Upper Pelling",
+        "tip": "Pick a hotel above the central junction to start this walk without a car."
+      }
+    ]
+  },
+  {
+    "name": "Silk Route",
+    "places": [
+      "kalimpong",
+      "zuluk"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Overnight in Kalimpong and review permits before entering East Sikkim.",
+      "Travel up to Aritar and walk around Lampokhari Lake.",
+      "Continue to Zuluk when road and altitude conditions allow.",
+      "Descend towards Rongli for a lower overnight stop before returning."
+    ],
+    "insert": 3,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "The switchbacks below Thambi View Point",
+        "tip": "Ask the driver to check morning visibility and skip the upper bends in dense fog."
+      },
+      {
+        "city": "Patna",
+        "highlight": "A village morning with a homestay host",
+        "tip": "Agree on the meal and hosting fee directly before joining the household routine."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A birding walk on the lower Silk Route",
+        "tip": "Carry binoculars and request a guide familiar with roadside birding around the lower villages."
+      },
+      {
+        "city": "Bhubaneswar",
+        "highlight": "A forest detour near Padamchen",
+        "tip": "Arrange this as a downhill excursion with a return pickup before dusk."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A photography outing on the old trading road",
+        "tip": "Use designated stopping points and ask about local restrictions before setting up a tripod."
+      }
+    ]
+  },
+  {
+    "name": "Gangtok",
+    "places": [
+      "gangtok"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Transfer to Gangtok and check the distance from your hotel to MG Marg.",
+      "Combine the flower centre and Enchey Monastery with a local lunch.",
+      "Finish with a gentle market walk and confirm the morning pickup."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A monastery day across the valley at Rumtek",
+        "tip": "Plan lunch on the Rumtek side of the valley to avoid doubling back through town."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A Tsomgo Lake excursion subject to permits",
+        "tip": "Keep this day flexible until the permit and weather are confirmed."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A ropeway ride and a stop at Do Drul Chorten",
+        "tip": "Check the cable car queue first and keep the stupa visit independent of ride availability."
+      },
+      {
+        "city": "Chennai",
+        "highlight": "A city food walk with a local host",
+        "tip": "Tell the host about food allergies and agree whether individual tastings are included."
+      },
+      {
+        "city": "Pune",
+        "highlight": "A morning at Hanuman Tok and the hill viewpoints",
+        "tip": "Aim for a clear morning and keep the later stops close to town if visibility drops."
+      }
+    ]
+  },
+  {
+    "name": "Assam",
+    "places": [
+      "guwahati",
+      "kaziranga"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Stay in Guwahati and walk by the Brahmaputra at sunset.",
+      "Drive to Kaziranga and confirm the assigned range before dinner.",
+      "Take a reserved jeep safari during the operating season. Wildlife sightings vary.",
+      "Return to Guwahati with a break near the tea gardens."
+    ],
+    "insert": 3,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A visit to the orchid park near Kohora",
+        "tip": "Check the cultural programme separately from garden opening hours and ask about the last entry."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A second safari in a different open range",
+        "tip": "Request two range names in writing so you can compare the drives before paying."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A guided birding morning outside the park",
+        "tip": "Choose a guide who knows public viewing areas and ask whether optics are supplied."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A village craft visit arranged by the lodge",
+        "tip": "Agree on a host fee and ask permission before photographing a demonstration."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A tea tasting on a working estate by appointment",
+        "tip": "Confirm whether the garden offers a tasting room or only a walk through the fields."
+      }
+    ]
+  },
+  {
+    "name": "Kaziranga",
+    "places": [
+      "kaziranga"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Drive to a lodge near your chosen park gate. A late landing may require an extra night in Guwahati.",
+      "Take a morning safari and leave the afternoon free for the orchid park.",
+      "Return to Guwahati for a night before the flight."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A western range jeep outing if permits are available",
+        "tip": "Choose a lodge near Bagori if the western range is confirmed. Recheck reporting time on arrival."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "An eastern range birding drive during the open season",
+        "tip": "Ask for an Agoratoli pickup time before breakfast and pack a quiet snack for the drive."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A guided wetland photography session from permitted areas",
+        "tip": "Check whether a camera fee applies and avoid choosing an outing that promises a particular animal."
+      },
+      {
+        "city": "Chennai",
+        "highlight": "A family nature walk with a lodge naturalist",
+        "tip": "Ask about shade, toilets and the shortest return path before setting out with children."
+      },
+      {
+        "city": "Ahmedabad",
+        "highlight": "A central range safari with a private vehicle request",
+        "tip": "Confirm whether the quote covers the whole jeep or a seat and whether guide fees are separate."
+      }
+    ]
+  },
+  {
+    "name": "Shillong",
+    "places": [
+      "shillong"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Climb from the plains via Umiam Lake and settle into Shillong.",
+      "Pair Ward’s Lake with a walk around Police Bazaar.",
+      "Spend a final afternoon in Laitumkhrah before the return drive next morning."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A guided walk through Mawphlang sacred forest",
+        "tip": "Arrange an authorised local guide and follow the community rule of leaving natural objects in the forest."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A museum day at the Don Bosco Centre",
+        "tip": "Check the museum’s closing day and give the galleries more time than a standard photo stop."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A day trip to the viewpoints of Laitlum",
+        "tip": "Ask about fog before leaving Shillong and stay on established viewpoints near the edge."
+      },
+      {
+        "city": "Patna",
+        "highlight": "A garden walk and afternoon by Elephant Falls",
+        "tip": "Choose easy paths at the garden and check the descent before attempting the waterfall stairs."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A lakeside picnic and boating at Umiam when open",
+        "tip": "Check the last boat departure and confirm life jackets are available for your group."
+      }
+    ]
+  },
+  {
+    "name": "Assam Meghalaya",
+    "places": [
+      "guwahati",
+      "kaziranga",
+      "shillong",
+      "cherrapunji"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Overnight in Guwahati after arrival.",
+      "Transfer to Kaziranga and check safari entry details.",
+      "Take an early jeep safari and spend a second night near the park.",
+      "Allow a full road day to Shillong.",
+      "Explore Shillong on foot around Ward’s Lake.",
+      "Drive to Sohra for Nohkalikai Falls and return to Shillong."
+    ],
+    "insert": 5,
+    "variants": [
+      {
+        "city": "Delhi",
+        "highlight": "A café and music walk in Shillong",
+        "tip": "Ask which venues have a scheduled performance and budget for a separate cover charge."
+      },
+      {
+        "city": "Kolkata",
+        "highlight": "A weaving visit and a stop at a local market",
+        "tip": "Confirm that a weaver is available to host the visit before arranging the market transfer."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A guided forest walk at Mawphlang",
+        "tip": "Ask for a shorter or longer circuit when booking the local guide and carry rain protection."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "An excursion to the Laitlum ridges",
+        "tip": "Use the morning weather report to decide between the ridge road and a city day."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A museum morning and a quiet lake afternoon",
+        "tip": "Check museum hours first and allow for evening traffic on the return from Umiam."
+      }
+    ]
+  },
+  {
+    "name": "Tawang",
+    "places": [
+      "dirang",
+      "tawang",
+      "bomdila"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Arrive in Guwahati with Arunachal entry permissions arranged.",
+      "Break the road journey with a night near Tezpur.",
+      "Continue to Dirang and rest before the climb.",
+      "Cross the Sela corridor to Tawang if roads are clear.",
+      "Spend a slower day at Tawang Monastery.",
+      "Descend to Bomdila and overnight there.",
+      "Return to Guwahati for a night before flying."
+    ],
+    "insert": 5,
+    "variants": [
+      {
+        "city": "Delhi",
+        "highlight": "A visit to the Tawang War Memorial and local market",
+        "tip": "Check the evening programme before leaving the market and carry warm layers for the return."
+      },
+      {
+        "city": "Kolkata",
+        "highlight": "A trip to Nuranang Falls when the approach is safe",
+        "tip": "Confirm the approach road is open and agree whether the driver will wait near the falls."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A quiet day exploring Urgelling Monastery",
+        "tip": "Ask locally about prayer times and keep the monastery courtyard quiet."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A guided circuit of the town’s craft workshops",
+        "tip": "Arrange a visit when artisans are working and check whether purchases can be shipped separately."
+      },
+      {
+        "city": "Pune",
+        "highlight": "A short outing towards Pankang Teng Tso if authorised",
+        "tip": "Treat the lake road as optional and agree on a town alternative if access changes."
+      }
+    ]
+  },
+  {
+    "name": "Arunachal Pradesh",
+    "places": [
+      "ziro",
+      "itanagar"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Stay overnight in Guwahati and check the entry documents for the whole party.",
+      "Travel towards Itanagar and stay in the capital.",
+      "Continue to Ziro and meet your host.",
+      "Walk with a local guide around the Apatani villages and ask before taking photos.",
+      "Return to Itanagar for the night.",
+      "Allow a full day back to Guwahati before departure."
+    ],
+    "insert": 4,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A guided look at the rice and fish farming system",
+        "tip": "Ask a host to explain the channels between the paddy fields and stay off planted plots."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A walk in the pine groves around the valley",
+        "tip": "Choose a path with your host and plan to return before the valley loses light."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A morning learning about local weaving",
+        "tip": "Confirm the workshop is open and ask the weaver before recording loom work."
+      },
+      {
+        "city": "Chennai",
+        "highlight": "A market visit and a meal with a host family",
+        "tip": "Discuss dietary preferences ahead of time and ask how the meal charge is collected."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A gentle hike to a valley viewpoint",
+        "tip": "Confirm the trailhead with a local guide and choose a shorter route in wet weather."
+      }
+    ]
+  },
+  {
+    "name": "Darjeeling Kalimpong",
+    "places": [
+      "kalimpong",
+      "darjeeling"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Start in Kalimpong and walk to a local bakery in the town centre.",
+      "Visit a nursery and Durpin Monastery.",
+      "Transfer to Darjeeling by road and settle near Chowrasta.",
+      "Explore the Ghum railway loop and stop for tea before the last night."
+    ],
+    "insert": 4,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A sunrise drive to Tiger Hill if skies are clear",
+        "tip": "Confirm vehicle access the evening before and keep a later breakfast slot at the hotel."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A tour of a working tea factory during production",
+        "tip": "Ask which stage of tea making is operating and whether the visit includes a tasting."
+      },
+      {
+        "city": "Patna",
+        "highlight": "A visit to the Himalayan Mountaineering Institute",
+        "tip": "Check the museum schedule and allow time for the approach through the zoo grounds."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "An afternoon around the Peace Pagoda",
+        "tip": "Ask about prayer sessions and take a light layer for the exposed hilltop."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A heritage railway joy ride subject to ticket availability",
+        "tip": "Check the exact train number and departure station before reserving the vehicle pickup."
+      }
+    ]
+  },
+  {
+    "name": "Mirik",
+    "places": [
+      "mirik"
+    ],
+    "gateway": "Bagdogra",
+    "days": [
+      "Drive past the tea slopes to Mirik and check in near Sumendu Lake.",
+      "Cross the footbridge and walk along the pine side of the lake."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A visit to Bokar Monastery during visiting hours",
+        "tip": "Ask the host about visiting etiquette and the walk up from the nearest parking area."
+      },
+      {
+        "city": "Patna",
+        "highlight": "An orchard visit in the orange season",
+        "tip": "Check harvest dates with the grower and arrange a visit before entering private land."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A guided tea garden walk near the valley",
+        "tip": "Ask about permitted paths, leech protection during rain and the length of the walk."
+      },
+      {
+        "city": "Bhubaneswar",
+        "highlight": "A lakeside boating session if boats are operating",
+        "tip": "Check the posted boat rate and insist on a correctly sized life jacket for each passenger."
+      },
+      {
+        "city": "Lucknow",
+        "highlight": "A stop at the viewpoints along the Simana road",
+        "tip": "Carry identification and follow instructions on photography near the border."
+      }
+    ]
+  },
+  {
+    "name": "Dawki",
+    "places": [
+      "shillong",
+      "dawki"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Stay in Shillong to break the drive from Guwahati.",
+      "Travel to Dawki and check the river conditions with local boat operators.",
+      "Return to Shillong and leave time for the climb back from the border hills."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A riverside tent stay near Shnongpdeng",
+        "tip": "Replace the Dawki room with a tent for this night and confirm shared washrooms and bedding."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A morning boat trip in clear weather",
+        "tip": "Ask boat operators about visibility before paying. Recent rain can change the colour of the river."
+      },
+      {
+        "city": "Hyderabad",
+        "highlight": "A guided village walk in Mawlynnong",
+        "tip": "Arrange a local host and use designated parking outside the village lanes."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A visit to the single living root bridge near Riwai",
+        "tip": "Check the descent and climb back before including this walk for older relatives."
+      },
+      {
+        "city": "Chennai",
+        "highlight": "A quiet day beside the Umngot with a local host",
+        "tip": "Confirm access to a sheltered riverbank and agree on meal costs with the host."
+      }
+    ]
+  },
+  {
+    "name": "Cherrapunji",
+    "places": [
+      "shillong",
+      "cherrapunji"
+    ],
+    "gateway": "Guwahati",
+    "days": [
+      "Travel to Shillong and settle in for one night.",
+      "Drive to Sohra and take in the valley from the Nohkalikai viewpoint.",
+      "Visit Seven Sisters Falls and return to Shillong for your last night."
+    ],
+    "insert": 2,
+    "variants": [
+      {
+        "city": "Kolkata",
+        "highlight": "A limestone walk through Mawsmai Cave",
+        "tip": "Choose shoes with grip for wet limestone and leave large bags in the vehicle."
+      },
+      {
+        "city": "Delhi",
+        "highlight": "A full day for the Nongriat stairs with a guide",
+        "tip": "Start from Tyrna early and allow for frequent rests on the return climb."
+      },
+      {
+        "city": "Pune",
+        "highlight": "A waterfall circuit around Dainthlen",
+        "tip": "Ask a local guide which side paths are open and avoid crossing wet rock near the falls."
+      },
+      {
+        "city": "Mumbai",
+        "highlight": "A guided visit to the cave formations at Arwah",
+        "tip": "Check walking distance from the car park and bring a small torch for the darker passages."
+      },
+      {
+        "city": "Bangalore",
+        "highlight": "A walk on the plateau around the Eco Park",
+        "tip": "Choose a clear spell for the exposed paths and stay behind barriers along the rim."
+      }
+    ]
+  }
+]

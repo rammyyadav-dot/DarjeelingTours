@@ -9,6 +9,7 @@ export default function Guides() {
       <div className="label">Travel guides</div>
       <h1>Plan it <em>before you go</em></h1>
       <p>{GUIDES.length} guides to Darjeeling, Sikkim and the Seven Sisters: when to go, how to reach, which permits you need and how we would plan the trip.</p>
+      <a className="link" href="/holidays">Compare holidays from your city →</a>
       <nav className="gjump" aria-label="Guide topics">{CLUSTERS.map(c => <a key={c.id} href={`#${c.id}`}>{c.name}</a>)}</nav>
     </section>
     <div className="gindex">
