@@ -1,3 +1,4 @@
+import { origin } from "../../search"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowUpRight, BedDouble, CalendarDays, Car, Clock, MapPin, Plane, ShieldCheck, TrainFront } from "lucide-react"
@@ -16,9 +17,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const description = trim(`${d.blurb} Best time: ${d.best}. Suggested ${d.days} ${d.days === 1 ? "day" : "days"}.`, 158)
   const img = pic(d, 1200).src
   return {
-    title, description,
+    title, description, alternates: { canonical: `/destinations/${d.slug}` },
     keywords: [d.name, d.state, `${d.name} travel guide`, `${d.name} tour`, "Northeast India travel", ...d.interests],
-    openGraph: { title, description, type: "article", images: [{ url: img, width: 1200, height: 800, alt: pic(d, 1200).alt }] },
+    openGraph: { url: `/destinations/${d.slug}`, title, description, type: "article", images: [{ url: img, width: 1200, height: 800, alt: pic(d, 1200).alt }] },
     twitter: { card: "summary_large_image", title, description, images: [img] },
   }
 }
@@ -28,7 +29,9 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
   if (!d) notFound()
   const hero = pic(d, 2000)
   const more = related(d, 4)
+  const url = origin + "/destinations/" + d.slug
   const ld = {
+    "@id": url + "#place", url,
     "@context": "https://schema.org", "@type": "TouristDestination",
     name: d.name, description: d.blurb, image: pic(d, 1200).src,
     touristType: d.interests,
@@ -37,7 +40,11 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
   }
 
   return <main id="content">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }}/>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([ld, {
+      "@context": "https://schema.org", "@type": "BreadcrumbList",
+      itemListElement: [["Home", origin + "/"], ["Destinations", origin + "/destinations"], [d.name, url]]
+        .map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item }))
+    }]).replace(/</g, "\\u003c") }}/>
     <div className="page-hero tall">
       <img src={hero.src} width={2000} height={1333} alt={hero.alt} fetchPriority="high"/>
       <div className="hero-shade"/>
@@ -64,14 +71,15 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
         </section>
 
         <section data-reveal>
-          <h2>Top attractions</h2>
+          <h2>What can you see in {d.name}?</h2>
+          <p>Allow {d.days === 1 ? "one day" : d.days + " days"} for {d.name}, {d.state}. Start with {d.attractions.slice(0, 2).map(([name]) => name).join(" and ")} when planning your route.</p>
           <ol className="attr">
             {d.attractions.map(([n, why], i) => <li key={n}><span className="num">{String(i + 1).padStart(2, "0")}</span><div><h3>{n}</h3><p>{why}</p></div></li>)}
           </ol>
         </section>
 
         <section data-reveal>
-          <h2>When to go</h2>
+          <h2>When should you visit {d.name}?</h2>
           <div className="season"><b>Best months: {d.best}</b><p>{d.season}</p></div>
         </section>
 
@@ -81,7 +89,7 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
         </section>
 
         <section data-reveal>
-          <h2>How to reach</h2>
+          <h2>How do you get to {d.name}?</h2>
           <div className="access">
             <div><Plane size={20}/><h3>By air</h3><p>{d.air}</p></div>
             <div><TrainFront size={20}/><h3>By rail</h3><p>{d.rail}</p></div>
@@ -93,7 +101,7 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
 
       <aside className="enq" data-reveal>
         <h3>Plan {d.name}</h3>
-        <p>Send a pre-filled enquiry with {d.name} selected. We reply with an itinerary and quote.</p>
+        <p>Choose your dates and group size, then copy the {d.name} enquiry to share with a tour operator.</p>
         <a className="pill" href={`/contact?destination=${d.slug}`}>Start enquiry <ArrowUpRight size={17}/></a>
         <small>Nothing is booked online. Timings, permits and road conditions change, so confirm before you travel.</small>
       </aside>

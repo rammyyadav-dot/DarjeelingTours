@@ -2,7 +2,7 @@ import Explorer from "./explorer"
 import { DESTINATIONS, pic } from "@/lib/destinations"
 import { INTERESTS, STATES } from "@/lib/types"
 
-export const metadata = {
+export const metadata = { alternates: { canonical: "/destinations" },
   title: "Northeast India destinations | Darjeeling Tours",
   description: "Browse 64 destinations across Sikkim, Meghalaya, Assam, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura and North Bengal. Filter by state, interest and trip length.",
   openGraph: { title: "Northeast India destinations | Darjeeling Tours", description: "64 destination guides across eight states and North Bengal." },
