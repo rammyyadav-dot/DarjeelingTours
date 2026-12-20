@@ -22,10 +22,28 @@ const GENERAL = {
 
 export default function WhatsApp() {
   const [open, setOpen] = useState(false)
+  const [teaser, setTeaser] = useState(false)
   const path = usePathname()
   const box = useRef<HTMLDivElement>(null)
 
-  useEffect(() => { setOpen(false) }, [path])
+  useEffect(() => { setOpen(false); setTeaser(false) }, [path])
+
+  // A small prompt appears once per visit after the visitor has scrolled a little, then hides itself.
+  useEffect(() => {
+    let seen = false
+    try { seen = sessionStorage.getItem("wa-teaser") === "1" } catch {}
+    if (seen) return
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const onScroll = () => {
+      if (window.scrollY < 380) return
+      window.removeEventListener("scroll", onScroll)
+      try { sessionStorage.setItem("wa-teaser", "1") } catch {}
+      setTeaser(true)
+      timer = setTimeout(() => setTeaser(false), 14000)
+    }
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => { window.removeEventListener("scroll", onScroll); if (timer) clearTimeout(timer) }
+  }, [])
   useEffect(() => {
     if (!open) return
     const key = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false) }
@@ -65,7 +83,14 @@ export default function WhatsApp() {
         <p className="wa-note">Editable draft · you can change it before sending</p>
       </div>
     </div>}
-    <button className="wa-fab" onClick={() => setOpen(o => !o)} aria-expanded={open} aria-label={open ? "Close WhatsApp chat" : "Chat with us on WhatsApp"}>
+    {teaser && !open && <div className="wa-tease" role="status">
+      <button type="button" className="wa-tease-go" onClick={() => { setTeaser(false); setOpen(true) }}>
+        <strong>{d ? `Planning ${d.name}?` : "Planning a trip?"}</strong>
+        <span>Ask our planners on WhatsApp. Replies within a working day.</span>
+      </button>
+      <button type="button" className="wa-tease-x" onClick={() => setTeaser(false)} aria-label="Dismiss"><X size={16}/></button>
+    </div>}
+    <button className="wa-fab" onClick={() => { setTeaser(false); setOpen(o => !o) }} aria-expanded={open} aria-label={open ? "Close WhatsApp chat" : "Chat with us on WhatsApp"}>
       {open ? <X size={22}/> : <MessageCircle size={24}/>}
     </button>
   </div>
