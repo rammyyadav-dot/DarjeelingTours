@@ -1,0 +1,10 @@
+{
+  "name": "darjeelingtours",
+  "compatibility_date": "2025-09-01",
+  "build": { "command": "corepack pnpm build" },
+  "assets": {
+    "directory": "./out",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -17,3 +17,7 @@ Use Node.js 24 and Corepack with the pinned pnpm version.
 For Cloudflare Pages use the static HTML export preset, build command `pnpm build` and output directory `out`. Set Node.js 24 and pnpm 12.3.4. Check the homepage, /about and /contact on the preview before attaching the verified custom domain. The planner copies enquiries locally. The About page lists agency contacts.
 
 For Direct Upload, zip the contents of out so index.html is at the archive root. Cloudflare Pages maps clean paths to matching HTML files and uses 404.html for missing routes.
+
+### Cloudflare Workers with static assets
+
+For the existing `darjeelingtours` Worker, use the repository root, leave the dashboard build command empty and use `npx wrangler deploy` as the deploy command. Wrangler runs the build in `wrangler.jsonc` and serves only `out/`. Use Node 24 with Corepack. Verify locally with `npx wrangler@4.176.0 deploy --dry-run`. No OpenNext migration is needed.
