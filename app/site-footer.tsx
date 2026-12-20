@@ -35,6 +35,7 @@ export default function SiteFooter({ nav }: { nav: NavData }) {
         <ul>{nav.gateways.slice(0, 6).map(g => <li key={g.slug}><a href={`/destinations/${g.slug}`}>{g.name}</a></li>)}</ul>
         <h3 className="sub">Company</h3>
         <ul>
+          <li><a href="/guides">Travel guides</a></li>
           <li><a href="/about">About us</a></li>
           <li><a href="/about#partners">Travel partners</a></li>
           <li><a href="/contact">Plan a trip</a></li>

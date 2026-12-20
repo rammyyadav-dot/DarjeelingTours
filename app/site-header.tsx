@@ -89,6 +89,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div id="m-style" className="mega narrow" hidden={open !== "style"}>{styleMenu}</div>
         </div>
         <a href="/#experiences">Experiences</a>
+        <a href="/guides" aria-current={cur("/guides", true)}>Guides</a>
         <a href="/about" aria-current={cur("/about")}>About</a>
         <a className="pill" href="/contact" aria-current={cur("/contact")}>Plan a trip <ArrowUpRight size={17}/></a>
       </nav>
@@ -108,6 +109,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
         <div className="dlinks col">{nav.lengths.map(l => <a key={l.key} href={`/destinations?days=${l.key}`}>{l.label}<small>{l.sub}</small></a>)}</div>
       </details>
       <a className="dplain" href="/#experiences">Experiences</a>
+      <a className="dplain" href="/guides">Guides</a>
       <a className="dplain" href="/about">About</a>
       <a className="pill" href="/contact">Plan a trip <ArrowUpRight size={17}/></a>
       <p className="dcontact"><a href="tel:+919172712982">+91 91727 12982</a> · <a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></p>

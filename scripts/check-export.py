@@ -17,7 +17,7 @@ for u in urls:
   assert len(v)==1 and v[0] not in seen,(u,v)
   seen.add(v[0])
  blocks=[json.loads(x) for x in re.findall('<script type="application/ld\\+json">(.*?)</script>',s)]
- assert len(blocks)==1+int('/destinations/' in path),u
+ assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path),u
  for href in re.findall('<a [^>]*?href="(/[^"]*)"',s):
   links.add(urljoin(u,urlsplit(href).path))
 print(len(urls),'valid', 'unlinked',set(urls)-links,'broken',links-set(urls))

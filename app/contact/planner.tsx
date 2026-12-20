@@ -10,6 +10,7 @@ type Opt = { slug: string; name: string; state: string; days: number }
 export default function Planner({ options, states }: { options: Opt[]; states: string[] }) {
   const [destination, setDestination] = useState("")
   const [experience, setExperience] = useState("")
+  const [topic, setTopic] = useState("")
   const [dates, setDates] = useState("")
   const [group, setGroup] = useState("2")
   const [status, setStatus] = useState("")
@@ -19,6 +20,8 @@ export default function Planner({ options, states }: { options: Opt[]; states: s
     const p = new URLSearchParams(location.search)
     const choice = p.get("experience")
     if (choice && choices.includes(choice)) setExperience(choice)
+    const t = (p.get("topic") || "").replace(/[^\p{L}\p{N}&,'’ .-]/gu, "").trim().slice(0, 90)
+    if (t) setTopic(t)
     const dest = p.get("destination")
     if (dest && options.some(o => o.slug === dest)) setDestination(dest)
   }, [options])
@@ -31,6 +34,7 @@ export default function Planner({ options, states }: { options: Opt[]; states: s
     dates.trim() && "Travel dates: " + dates.trim(),
     group && "Group size: " + group,
     experience && "Interested in: " + experience,
+    topic && "Regarding: " + topic,
     "Could you suggest an itinerary and quote?"
   ].filter(Boolean).join("\n")
 
