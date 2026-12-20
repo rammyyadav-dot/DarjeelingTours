@@ -13,7 +13,7 @@ export default function About() {
     <a className="pill" href="/destinations">Explore destinations</a>
     <h2 id="partners">Travel partners</h2>
     <p>For hotel contracting, transfers and ground handling, send our team your route, group size and travel dates. Include room requirements and pickup points so we can prepare an itemised quote.</p>
-    <a className="link" href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a><br/>
+    <a className="link" href="mailto:sales@darjeelingtours.in">sales@darjeelingtours.in</a><br/>
     <a className="link" href="tel:+919172712982">+91 91727 12982</a>
     </div>
   </main>

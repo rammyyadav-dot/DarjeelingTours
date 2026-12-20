@@ -56,7 +56,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       <span>Free itinerary quote within one working day</span>
       <span className="tb-links">
         <a href="tel:+919172712982"><Phone size={13}/>+91 91727 12982</a>
-        <a href="mailto:rammy.yadav@gmail.com"><Mail size={13}/>Email us</a>
+        <a href="mailto:sales@darjeelingtours.in"><Mail size={13}/>Email us</a>
         <a href="/about#partners">Travel partners</a>
       </span>
     </div>
@@ -101,7 +101,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       </div>
       <a className="pill" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Plan My Trip <ArrowUpRight size={17}/></a>
       <a className="dplain wa-line" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>WhatsApp Concierge</a>
-      <p className="dcontact"><a href="tel:+919172712982">+91 91727 12982</a> · <a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></p>
+      <p className="dcontact"><a href="tel:+919172712982">+91 91727 12982</a> · <a href="mailto:sales@darjeelingtours.in">sales@darjeelingtours.in</a></p>
     </div>
   </>
 }
