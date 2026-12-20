@@ -1,0 +1,28 @@
+import type { Dest } from "../types"
+
+export const westBengal: Dest[] = [
+  { slug: "darjeeling", name: "Darjeeling", state: "West Bengal", tag: "The Queen of the Hills", days: 3, p: 0,
+    blurb: "A colonial-era hill station at about 2,040 m, framed by Kanchenjunga, with working tea estates, a UNESCO-listed toy train and Tibetan monasteries.",
+    interests: ["Mountains", "Culture"], best: "Mar–May and Oct–Nov", season: "Clearest peak views are in spring and autumn. June to September brings heavy cloud and landslide delays; December and January are cold but often crisp.",
+    attractions: [["Tiger Hill sunrise", "Pre-dawn viewpoint for first light on Kanchenjunga"], ["Darjeeling Himalayan Railway", "Steam or diesel ride to Ghum via the Batasia Loop"], ["Happy Valley Tea Estate", "Walk the terraces and tour the factory"], ["Himalayan Mountaineering Institute", "Everest-era history and the adjoining zoological park"]],
+    stays: ["Heritage hotels around the Mall and Observatory Hill", "Tea-estate bungalows near Happy Valley", "Family homestays in Ghum and Lebong"],
+    air: "Bagdogra (IXB), about 3–3.5 hrs by road", rail: "New Jalpaiguri (NJP) or Siliguri, about 3.5 hrs by road", road: "NH110 from Siliguri via Kurseong, roughly 65 km; shared jeeps run all day" },
+  { slug: "kalimpong", name: "Kalimpong", state: "West Bengal", tag: "Quiet monasteries and orchid nurseries", days: 2, p: 5,
+    blurb: "A calmer hill town above the Teesta river, known for Buddhist monasteries, Scottish-era mission buildings and flower nurseries.",
+    interests: ["Mountains", "Culture", "Spiritual"], best: "Mar–May and Oct–Nov", season: "Orchids and rhododendrons peak in spring. Monsoon months can close the Teesta-side roads for short spells.",
+    attractions: [["Zang Dhok Palri Phodang", "Monastery on Durpin Dara hill with Tibetan scriptures"], ["Deolo Hill", "Sunset and Himalayan panorama viewpoint"], ["Dr Graham's Homes", "Historic school campus founded in 1900"], ["Nurseries", "Orchid, cactus and flower nurseries around town"]],
+    stays: ["Colonial-era guesthouses on the hill", "Boutique homestays near Deolo", "Village stays toward Lava and Lolegaon"],
+    air: "Bagdogra (IXB), about 3 hrs by road", rail: "New Jalpaiguri (NJP), about 3 hrs by road", road: "NH10 along the Teesta via Sevoke; around 80 km from Siliguri" },
+  { slug: "mirik", name: "Mirik", state: "West Bengal", tag: "A lake, tea gardens and pine slopes", days: 2, p: 3,
+    blurb: "A small, relaxed hill retreat built around Sumendu Lake, with tea estates, orange orchards and cryptomeria forest.",
+    interests: ["Mountains", "Lakes & Falls"], best: "Mar–May and Oct–Dec", season: "Weekdays outside holidays are quiet. Heavy rain from June to September makes the winding approach slow.",
+    attractions: [["Sumendu Lake", "Boating and an easy walking loop"], ["Tea gardens", "Estates such as Thurbo for walks and tastings"], ["Bokar Monastery", "Calm Tibetan monastery above town"], ["Rameetay Dara", "Hill viewpoint across the plains and peaks"]],
+    stays: ["Lakeside homestays", "Tea-garden cottages", "Budget lodges near the market"],
+    air: "Bagdogra (IXB), about 2 hrs by road", rail: "New Jalpaiguri (NJP), about 2 hrs by road", road: "Around 50 km from Siliguri via Matigara; cars and shared jeeps" },
+  { slug: "dooars", name: "The Dooars", state: "West Bengal", tag: "Rhinos, elephants and tea at the foothills", days: 3, p: 4,
+    blurb: "A belt of forest, rivers and tea estates at the foot of the Himalaya, home to Jaldapara, Gorumara and Buxa.",
+    interests: ["Wildlife", "Adventure"], best: "Nov–Mar", season: "Gorumara and Jaldapara close for the monsoon, roughly mid-June to mid-September. Winter mornings are cool and the best time for sightings.",
+    attractions: [["Jaldapara National Park", "One-horned rhinos by elephant or jeep safari"], ["Gorumara National Park", "Jeep safari and watchtowers at Chapramari"], ["Buxa Tiger Reserve", "Forest walks and the hamlet of Jayanti"], ["Tea estates around Chalsa", "Plantation stays and river walks"]],
+    stays: ["Forest rest houses booked through the state", "Tea-estate bungalows", "Riverside eco-lodges near Lataguri"],
+    air: "Bagdogra (IXB), 2–4 hrs by road depending on the park", rail: "New Mal Junction or Alipurduar Junction", road: "NH17 from Siliguri toward Lataguri and Madarihat" },
+]

@@ -5,7 +5,10 @@ import { Copy } from "lucide-react"
 
 const choices = ["Toy Train", "Tea gardens", "Himalayan sunrise"]
 
-export default function Planner() {
+type Opt = { slug: string; name: string; state: string; days: number }
+
+export default function Planner({ options, states }: { options: Opt[]; states: string[] }) {
+  const [destination, setDestination] = useState("")
   const [experience, setExperience] = useState("")
   const [dates, setDates] = useState("")
   const [group, setGroup] = useState("2")
@@ -13,12 +16,18 @@ export default function Planner() {
   const preview = useRef<HTMLTextAreaElement>(null)
 
   useEffect(() => {
-    const choice = new URLSearchParams(location.search).get("experience")
+    const p = new URLSearchParams(location.search)
+    const choice = p.get("experience")
     if (choice && choices.includes(choice)) setExperience(choice)
-  }, [])
+    const dest = p.get("destination")
+    if (dest && options.some(o => o.slug === dest)) setDestination(dest)
+  }, [options])
+
+  const picked = options.find(o => o.slug === destination)
 
   const message = [
-    "Hello, I’m planning a trip to Darjeeling.",
+    picked ? `Hello, I’m planning a trip to ${picked.name}, ${picked.state}.` : "Hello, I’m planning a trip to Northeast India.",
+    picked && `Suggested length: ${picked.days} ${picked.days === 1 ? "day" : "days"}`,
     dates.trim() && "Travel dates: " + dates.trim(),
     group && "Group size: " + group,
     experience && "Interested in: " + experience,
@@ -40,6 +49,14 @@ export default function Planner() {
     event.preventDefault()
     copy()
   }}>
+    <label>Destination
+      <select value={destination} onChange={e => setDestination(e.target.value)}>
+        <option value="">Open to ideas</option>
+        {states.map(st => <optgroup key={st} label={st}>
+          {options.filter(o => o.state === st).map(o => <option key={o.slug} value={o.slug}>{o.name}</option>)}
+        </optgroup>)}
+      </select>
+    </label>
     <div className="grid gap-4 sm:grid-cols-3">
       <label>Experience
         <select value={experience} onChange={e => setExperience(e.target.value)}>
