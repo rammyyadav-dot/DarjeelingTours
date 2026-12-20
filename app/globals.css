@@ -741,7 +741,13 @@ footer a:focus-visible { outline-color: var(--snow) }
 .ghost-d:hover { background: rgb(255 255 255 / .12); box-shadow: none }
 .cg-tel { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 8px; color: var(--mist); font-weight: 600; font-size: 14px }
 .fgrid.f4 { grid-template-columns: 1.3fr repeat(4, 1fr) }
-.fsmall { font-size: 13px; opacity: .8 }
+.fbrand .footer-positioning {
+  border-left: 3px solid var(--accent-light);
+  padding-left: 12px;
+  color: var(--snow);
+  font: 600 17px/1.4 var(--display);
+  text-wrap: balance;
+}
 
 /* header: currency, WhatsApp, mega-menu meta */
 .hact { display: inline-flex; align-items: center; gap: 10px }
