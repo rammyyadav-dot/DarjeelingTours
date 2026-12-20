@@ -18,7 +18,7 @@ const GROUPS = {
   tawang: ["lib/tawang-data.ts", "lib/destinations.ts", "lib/data", "app/tawang-meghalaya-tours"],
   assam: ["lib/assam-data.ts", "lib/destinations.ts", "lib/data", "app/assam-kaziranga-tours"],
   sikkim: ["lib/sikkim-data.ts", "lib/destinations.ts", "lib/data", "app/north-sikkim-gangtok-tours"],
-  intents: ["lib/intent-pages.ts", "app/intent-page.tsx"],
+  intents: ["lib/intent-pages.ts", "lib/assam-intents.ts", "app/intent-page.tsx"],
 }
 
 const git = (...args) => execFileSync("git", args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim()
