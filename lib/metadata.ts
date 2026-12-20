@@ -34,6 +34,12 @@ export const sections = {
     heading: "About our team", label: "Travel planning & agency partnerships",
     tags: ["Darjeeling Tours", "Travel partnerships", "Ground handling"],
   },
+  "northeast-india-tour-packages": {
+    title: "Northeast India Tour Packages: Themes, Seasons & FAQs",
+    description: "Plan Northeast India by theme: offbeat, wildlife, luxury, family or honeymoon. See the best months, gateway airports, permits and answers to common questions.",
+    heading: "Northeast India tour packages", label: "Themes, seasons & questions",
+    tags: ["Northeast India tour packages", "Offbeat Northeast India", "Northeast India honeymoon"],
+  },
   contact: {
     title: "Plan a Northeast India Trip | Darjeeling Tours",
     description: "Choose a destination, dates and group size to prepare a tour enquiry. Copy your request to ask a travel planner for a custom itinerary and quote.",

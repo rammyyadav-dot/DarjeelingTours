@@ -16,7 +16,7 @@ const COLS: { h: string; links: [string, string][] }[] = [
   { h: "Planning Guides", links: [
     ["Best time to visit Darjeeling", g("best-time-to-visit-darjeeling")], ["Best time for Northeast India", g("best-time-to-visit-northeast-india")], ["How to reach Darjeeling", g("how-to-reach-darjeeling")],
     ["Sikkim permit guide", g("sikkim-inner-line-permit")], ["Arunachal permit guide", g("arunachal-inner-line-permit")], ["Darjeeling trip cost", g("darjeeling-trip-cost")],
-    ["10-day Northeast itinerary", g("northeast-india-itinerary-10-days")], ["All travel guides", "/guides"], ["Holidays by city", "/holidays"] ] },
+    ["10-day Northeast itinerary", g("northeast-india-itinerary-10-days")], ["Northeast India tour packages", "/northeast-india-tour-packages"], ["All travel guides", "/guides"], ["Holidays by city", "/holidays"] ] },
   { h: "Company", links: [
     ["About us", "/about"], ["Travel partners", "/about#partners"], ["Plan a trip", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
 ]
