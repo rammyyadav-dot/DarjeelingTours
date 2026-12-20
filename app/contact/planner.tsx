@@ -1,11 +1,14 @@
 "use client"
 
+import {places} from "@/lib/places"
 import { useEffect, useRef, useState } from "react"
 import { Copy } from "lucide-react"
 
 const choices = ["Toy Train", "Tea gardens", "Himalayan sunrise"]
 
 export default function Planner() {
+  const [destination,setDestination]=useState("darjeeling")
+  const current=places.find(p=>p.slug===destination)!
   const [experience, setExperience] = useState("")
   const [dates, setDates] = useState("")
   const [group, setGroup] = useState("2")
@@ -13,12 +16,14 @@ export default function Planner() {
   const preview = useRef<HTMLTextAreaElement>(null)
 
   useEffect(() => {
+    const slug=new URLSearchParams(location.search).get("destination")
+    if(slug && places.some(p=>p.slug===slug)) setDestination(slug)
     const choice = new URLSearchParams(location.search).get("experience")
     if (choice && choices.includes(choice)) setExperience(choice)
   }, [])
 
   const message = [
-    "Hello, I’m planning a trip to Darjeeling.",
+    "Hello, I’m planning a trip to "+current.name+", "+current.state+".",
     dates.trim() && "Travel dates: " + dates.trim(),
     group && "Group size: " + group,
     experience && "Interested in: " + experience,
@@ -40,11 +45,12 @@ export default function Planner() {
     event.preventDefault()
     copy()
   }}>
+    <label>Destination<select value={destination} onChange={e=>{setDestination(e.target.value);setExperience("")}}>{places.map(p=><option key={p.slug} value={p.slug}>{p.name}, {p.state}</option>)}</select></label>
     <div className="grid gap-4 sm:grid-cols-3">
       <label>Experience
         <select value={experience} onChange={e => setExperience(e.target.value)}>
           <option value="">Open to ideas</option>
-          {choices.map(choice => <option key={choice}>{choice}</option>)}
+          {(destination==="darjeeling"?choices:[current.first,current.second]).map(choice => <option key={choice}>{choice}</option>)}
         </select>
       </label>
       <label>Travel dates

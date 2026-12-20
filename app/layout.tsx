@@ -1,10 +1,10 @@
 import { MountainSnow, ArrowUpRight } from "lucide-react"
-import { Outfit, Inter } from "next/font/google"
+import localFont from "next/font/local"
 import Motion from "./motion"
 import "./globals.css"
 
-const display = Outfit({ subsets: ["latin"], variable: "--font-display", display: "swap" })
-const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" })
+const display = localFont({ src: "./fonts/outfit.woff2", weight: "100 900", variable: "--font-display", display: "swap" })
+const body = localFont({ src: "./fonts/inter.woff2", weight: "100 900", variable: "--font-body", display: "swap" })
 
 export const metadata = {
   title: "Darjeeling Tours | A guide to the hills",
@@ -16,7 +16,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <a className="skip" href="#content">Skip to content</a>
     <header>
       <a href="/" className="brand"><MountainSnow size={30} strokeWidth={1.5}/>Darjeeling Tours</a>
-      <nav><a href="/#experiences">Experiences</a><a href="/about">About</a>
+      <nav><a href="/destinations">Destinations</a><a href="/about">About</a>
         <a className="pill" href="/contact">Plan a trip <ArrowUpRight size={17}/></a>
       </nav>
     </header>
