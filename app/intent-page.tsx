@@ -15,7 +15,8 @@ const MORE: [string, string][] = [
 export default function IntentPageView({ page: p }: { page: IntentPage }) {
   const url = `${origin}/${p.slug}`
   const chat = wa(p.wa)
-  const others = INTENT_PAGES.filter(o => o.slug !== p.slug)
+  const others = INTENT_PAGES.filter(o => o.slug !== p.slug && o.group === p.group)
+  const more = p.more ?? MORE
   return <main id="content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       "@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq",
@@ -61,12 +62,12 @@ export default function IntentPageView({ page: p }: { page: IntentPage }) {
       </section>
 
       <section data-reveal>
-        <h2>More Darjeeling planning</h2>
+        <h2>{p.group === "assam" ? "More Assam planning" : "More Darjeeling planning"}</h2>
         <ul className="glinks">
           {others.map(o => <li key={o.slug}><a href={`/${o.slug}`}>{o.h1}<small>{o.label}</small></a></li>)}
-          {MORE.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}
+          {more.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}
         </ul>
-        <p className="seeall"><a className="link" href="/northeast-india-tour-packages">Northeast India tour packages →</a></p>
+        <p className="seeall"><a className="link" href={p.group === "assam" ? "/assam-kaziranga-tours" : "/northeast-india-tour-packages"}>{p.group === "assam" ? "All Assam and Kaziranga trips →" : "Northeast India tour packages →"}</a></p>
       </section>
     </div>
 

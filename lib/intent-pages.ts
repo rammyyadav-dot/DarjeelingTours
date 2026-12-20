@@ -8,11 +8,12 @@ export type IntentPage = {
   tipsTitle: string; tips: string[]
   faqs: [string, string][]
   wa: string
+  group?: "assam"; more?: [string, string][]
 }
 
 const ARRIVE = "Arrive at Bagdogra (IXB) or New Jalpaiguri (NJP) and transfer to Darjeeling, about three to four hours by road."
 
-export const INTENT_PAGES: IntentPage[] = [
+const DARJEELING: IntentPage[] = [
   {
     slug: "darjeeling-tour-package-4-nights-5-days",
     h1: "Darjeeling tour package, 4 nights 5 days",
@@ -234,3 +235,6 @@ export const INTENT_PAGES: IntentPage[] = [
     wa: "Hello Darjeeling Tours, I’d like a budget-friendly Darjeeling tour package quote. Dates: ... Travellers: ... Budget range: ...",
   },
 ]
+
+import { ASSAM_INTENTS } from "./assam-intents"
+export const INTENT_PAGES: IntentPage[] = [...DARJEELING, ...ASSAM_INTENTS]
