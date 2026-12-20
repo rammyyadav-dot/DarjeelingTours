@@ -1,6 +1,7 @@
 import type { Interest } from "./types"
 import { INTERESTS, STATES, STATE_INFO } from "./types"
 import { DESTINATIONS, inState } from "./destinations"
+import { REGIONS } from "./home-data"
 
 export const INTEREST_INFO: Record<Interest, string> = {
   "Mountains": "Passes, peaks and hill stations",
@@ -27,6 +28,7 @@ export function navData() {
   return {
     states: STATES.map(s => ({
       name: s, count: inState(s).length, line: STATE_INFO[s].line,
+      codes: REGIONS.find(r => r.state === s)!.codes, season: REGIONS.find(r => r.state === s)!.season,
       items: inState(s).slice(0, 4).map(d => ({ slug: d.slug, name: d.name })),
     })),
     interests: INTERESTS.map(i => ({ name: i, desc: INTEREST_INFO[i] })),

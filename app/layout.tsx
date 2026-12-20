@@ -3,6 +3,7 @@ import localFont from "next/font/local"
 import Motion from "./motion"
 import Analytics from "./analytics"
 import WhatsApp from "./whatsapp"
+import StoreProvider from "./home/store"
 import SiteHeader from "./site-header"
 import SiteFooter from "./site-footer"
 import { navData } from "@/lib/nav"
@@ -36,10 +37,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   const nav = navData()
   return <html lang="en" className={`${display.variable} ${body.variable}`}><body id="top">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}/>
-    <a className="skip" href="#content">Skip to content</a>
-    <SiteHeader nav={nav}/>
-    {children}
-    <SiteFooter nav={nav}/>
+    <StoreProvider>
+      <a className="skip" href="#content">Skip to content</a>
+      <SiteHeader nav={nav}/>
+      {children}
+      <SiteFooter nav={nav}/>
+    </StoreProvider>
     <Motion/>
     <WhatsApp/>
     <Analytics/>

@@ -2,17 +2,16 @@
 
 import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
-import { ArrowUpRight, Binoculars, ChevronDown, Compass, Landmark, Mail, Menu, Mountain, Phone, Sparkles, Waves, X, MountainSnow } from "lucide-react"
+import { ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, Phone, X, MountainSnow } from "lucide-react"
 import type { NavData } from "@/lib/nav"
+import { useStore } from "./home/store"
 
-const ICONS: Record<string, typeof Mountain> = {
-  "Mountains": Mountain, "Wildlife": Binoculars, "Culture": Landmark, "Adventure": Compass, "Spiritual": Sparkles, "Lakes & Falls": Waves,
-}
 const enc = encodeURIComponent
 
 export default function SiteHeader({ nav }: { nav: NavData }) {
   const path = usePathname()
-  const [open, setOpen] = useState<"" | "dest" | "style">("")
+  const { currency, setCurrency } = useStore()
+  const [open, setOpen] = useState<"" | "dest">("")
   const [drawer, setDrawer] = useState(false)
   const pinned = useRef(false)
   const root = useRef<HTMLDivElement>(null)
@@ -27,11 +26,11 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
 
   const cur = (href: string, prefix = false) => (prefix ? path.startsWith(href) : path === href) ? "page" : undefined
   // Hover previews a menu; a click pins it open; a second click closes it.
-  const toggle = (k: "dest" | "style") => {
+  const toggle = (k: "dest") => {
     if (open === k && pinned.current) { pinned.current = false; setOpen("") }
     else { pinned.current = true; setOpen(k) }
   }
-  const hover = (k: "dest" | "style") => ({
+  const hover = (k: "dest") => ({
     onMouseEnter: () => { if (matchMedia("(hover: hover)").matches) { pinned.current = false; setOpen(k) } },
     onMouseLeave: () => { if (!pinned.current) setOpen("") },
   })
@@ -39,6 +38,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
   const destMenu = <div className="mega-grid dest">
     {nav.states.map(s => <div key={s.name} className="mcol">
       <a className="mhead" href={`/destinations?state=${enc(s.name)}`}>{s.name}<span>{s.count}</span></a>
+      <p className="mmeta"><b>{s.codes}</b><span>{s.season}</span></p>
       <ul>{s.items.map(i => <li key={i.slug}><a href={`/destinations/${i.slug}`}>{i.name}</a></li>)}</ul>
       <a className="mall" href={`/destinations?state=${enc(s.name)}`}>All {s.name} <ArrowUpRight size={14}/></a>
     </div>)}
@@ -47,20 +47,6 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       <p>Filter {nav.total} guides by interest, season and trip length.</p>
       <a className="pill" href="/destinations">Browse all <ArrowUpRight size={16}/></a>
       <a className="mall" href="/contact">Or ask us to plan it</a>
-    </div>
-  </div>
-
-  const styleMenu = <div className="mega-grid style">
-    <div className="mcol wide">
-      <span className="mhead plain">Travel styles</span>
-      <ul className="styles">{nav.interests.map(i => { const Icon = ICONS[i.name]; return <li key={i.name}>
-        <a href={`/destinations?interest=${enc(i.name)}`}><Icon size={20} strokeWidth={1.5}/><span><b>{i.name}</b><small>{i.desc}</small></span></a></li> })}</ul>
-    </div>
-    <div className="mcol">
-      <span className="mhead plain">Trip length</span>
-      <ul>{nav.lengths.map(l => <li key={l.key}><a href={`/destinations?days=${l.key}`}>{l.label}<small>{l.sub}</small></a></li>)}</ul>
-      <span className="mhead plain mt">Gateways</span>
-      <ul>{nav.gateways.slice(0, 4).map(g => <li key={g.slug}><a href={`/destinations/${g.slug}`}>{g.name}</a></li>)}</ul>
     </div>
   </div>
 
@@ -83,15 +69,16 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div id="m-dest" className="mega" hidden={open !== "dest"}>{destMenu}
             <div className="mfoot"><a href="/destinations">Browse all {nav.total} destinations <ArrowUpRight size={15}/></a></div></div>
         </div>
-        <div className="navitem" {...hover("style")}>
-          <button type="button" className="navbtn" aria-expanded={open === "style"} aria-controls="m-style" onClick={() => toggle("style")}>
-            Travel styles <ChevronDown size={15}/></button>
-          <div id="m-style" className="mega narrow" hidden={open !== "style"}>{styleMenu}</div>
-        </div>
         <a href="/#experiences">Experiences</a>
-        <a href="/guides" aria-current={cur("/guides", true)}>Guides</a>
-        <a href="/about" aria-current={cur("/about")}>About</a>
-        <a className="pill" href="/contact" aria-current={cur("/contact")}>Plan a trip <ArrowUpRight size={17}/></a>
+        <a href="/guides/luxury-hotels-in-darjeeling">Luxury Stays</a>
+        <a href="/guides" aria-current={cur("/guides", true)}>Travel Guides</a>
+        <span className="hact">
+          <div className="cur" role="group" aria-label="Currency">
+            {(["INR", "USD"] as const).map(c => <button key={c} type="button" aria-pressed={currency === c} className={currency === c ? "on" : ""} onClick={() => setCurrency(c)}>{c === "INR" ? "INR ₹" : "USD $"}</button>)}
+          </div>
+          <a className="wa-ico" href="https://wa.me/919172712982?text=Hello%20Darjeeling%20Tours%2C%20I%27d%20like%20help%20planning%20a%20trip." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Concierge" title="WhatsApp Concierge"><MessageCircle size={20}/></a>
+        </span>
+        <a className="pill" href="/contact" aria-current={cur("/contact")}>Plan My Trip <ArrowUpRight size={17}/></a>
       </nav>
 
       <button type="button" className="burger" aria-label={drawer ? "Close menu" : "Open menu"} aria-expanded={drawer} aria-controls="drawer" onClick={() => setDrawer(d => !d)}>
@@ -104,14 +91,15 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div className="dlinks">{s.items.map(i => <a key={i.slug} href={`/destinations/${i.slug}`}>{i.name}</a>)}</div></div>)}
         <a className="dall" href="/destinations">All {nav.total} destinations →</a>
       </details>
-      <details><summary>Travel styles <ChevronDown size={16}/></summary>
-        <div className="dlinks col">{nav.interests.map(i => <a key={i.name} href={`/destinations?interest=${enc(i.name)}`}>{i.name}<small>{i.desc}</small></a>)}</div>
-        <div className="dlinks col">{nav.lengths.map(l => <a key={l.key} href={`/destinations?days=${l.key}`}>{l.label}<small>{l.sub}</small></a>)}</div>
-      </details>
       <a className="dplain" href="/#experiences">Experiences</a>
-      <a className="dplain" href="/guides">Guides</a>
+      <a className="dplain" href="/guides/luxury-hotels-in-darjeeling">Luxury Stays</a>
+      <a className="dplain" href="/guides">Travel Guides</a>
       <a className="dplain" href="/about">About</a>
-      <a className="pill" href="/contact">Plan a trip <ArrowUpRight size={17}/></a>
+      <div className="cur drawer-cur" role="group" aria-label="Currency">
+        {(["INR", "USD"] as const).map(c => <button key={c} type="button" aria-pressed={currency === c} className={currency === c ? "on" : ""} onClick={() => setCurrency(c)}>{c === "INR" ? "INR ₹" : "USD $"}</button>)}
+      </div>
+      <a className="pill" href="/contact">Plan My Trip <ArrowUpRight size={17}/></a>
+      <a className="dplain wa-line" href="https://wa.me/919172712982" target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>WhatsApp Concierge</a>
       <p className="dcontact"><a href="tel:+919172712982">+91 91727 12982</a> · <a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></p>
     </div>
   </>

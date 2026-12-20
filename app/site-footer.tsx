@@ -1,15 +1,32 @@
-import { ArrowUp, ArrowUpRight, Mail, MapPin, MountainSnow, Phone } from "lucide-react"
-import { q, type NavData } from "@/lib/nav"
+import { ArrowUp, Mail, MapPin, MountainSnow, Phone } from "lucide-react"
+import type { NavData } from "@/lib/nav"
+import Concierge from "./home/concierge"
+
+const g = (slug: string) => `/guides/${slug}`
+const COLS: { h: string; links: [string, string][] }[] = [
+  { h: "Destinations", links: [
+    ["Darjeeling tour packages", g("darjeeling-tour-package")], ["Sikkim tour packages", g("sikkim-tour-package")], ["Kalimpong tours", g("kalimpong-tour-package")],
+    ["Meghalaya tour packages", g("meghalaya-tour-package")], ["Assam tour packages", g("assam-tour-package")], ["Arunachal Pradesh tours", g("arunachal-pradesh-tour-package")],
+    ["Nagaland tour packages", g("nagaland-tour-package")], ["Manipur tour packages", g("manipur-tour-package")], ["Mizoram tour packages", g("mizoram-tour-package")],
+    ["Tripura tour packages", g("tripura-tour-package")], ["All destinations", "/destinations"] ] },
+  { h: "By Style", links: [
+    ["Honeymoon packages", g("darjeeling-honeymoon-package")], ["Luxury tours", g("luxury-darjeeling-tour")], ["Family holidays", g("darjeeling-family-tour-package")],
+    ["Trekking & adventure", g("sandakphu-trek-darjeeling")], ["Wellness retreats", g("wellness-retreats-in-darjeeling")], ["Wildlife safaris", g("kaziranga-national-park-safari")],
+    ["Eco lodges", g("eco-lodges-in-northeast-india")], ["Weddings & events", g("destination-wedding-darjeeling-sikkim")], ["Corporate retreats", g("corporate-retreat-darjeeling")] ] },
+  { h: "Planning Guides", links: [
+    ["Best time to visit Darjeeling", g("best-time-to-visit-darjeeling")], ["Best time for Northeast India", g("best-time-to-visit-northeast-india")], ["How to reach Darjeeling", g("how-to-reach-darjeeling")],
+    ["Sikkim permit guide", g("sikkim-inner-line-permit")], ["Arunachal permit guide", g("arunachal-inner-line-permit")], ["Darjeeling trip cost", g("darjeeling-trip-cost")],
+    ["10-day Northeast itinerary", g("northeast-india-itinerary-10-days")], ["All travel guides", "/guides"] ] },
+  { h: "Company", links: [
+    ["About us", "/about"], ["Travel partners", "/about#partners"], ["Plan a trip", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
+]
 
 export default function SiteFooter({ nav }: { nav: NavData }) {
   const year = new Date().getFullYear()
   return <footer>
-    <div className="fcta">
-      <div><h2>Ready for the hills?</h2><p>Tell us where and when. We reply with an itinerary and quote.</p></div>
-      <a className="pill" href="/contact">Plan a trip <ArrowUpRight size={17}/></a>
-    </div>
+    <Concierge/>
 
-    <div className="fgrid">
+    <div className="fgrid f4">
       <div className="fbrand">
         <a href="/" className="brand"><MountainSnow size={28} strokeWidth={1.5}/>Darjeeling Tours</a>
         <p>Northeast India, Tailor-Made for You Since 1988.</p>
@@ -18,29 +35,10 @@ export default function SiteFooter({ nav }: { nav: NavData }) {
           <li><Mail size={15}/><a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></li>
           <li><MapPin size={15}/>Darjeeling and Northeast India</li>
         </ul>
+        <p className="fsmall">{nav.total} destination guides across 9 regions.</p>
       </div>
-
-      <nav aria-label="Destinations by state"><h3>By state</h3>
-        <ul>{nav.states.map(s => <li key={s.name}><a href={q("state", s.name)}>{s.name}<small>{s.count}</small></a></li>)}</ul></nav>
-
-      <nav aria-label="Popular destinations"><h3>Popular</h3>
-        <ul>{nav.popular.map(d => <li key={d.slug}><a href={`/destinations/${d.slug}`}>{d.name}</a></li>)}</ul></nav>
-
-      <nav aria-label="Travel styles"><h3>Travel styles</h3>
-        <ul>{nav.interests.map(i => <li key={i.name}><a href={q("interest", i.name)}>{i.name}</a></li>)}</ul>
-        <h3 className="sub">Trip length</h3>
-        <ul>{nav.lengths.map(l => <li key={l.key}><a href={q("days", l.key)}>{l.label}<small>{l.sub}</small></a></li>)}</ul></nav>
-
-      <nav aria-label="Gateways and company"><h3>Gateways</h3>
-        <ul>{nav.gateways.slice(0, 6).map(g => <li key={g.slug}><a href={`/destinations/${g.slug}`}>{g.name}</a></li>)}</ul>
-        <h3 className="sub">Company</h3>
-        <ul>
-          <li><a href="/guides">Travel guides</a></li>
-          <li><a href="/about">About us</a></li>
-          <li><a href="/about#partners">Travel partners</a></li>
-          <li><a href="/contact">Plan a trip</a></li>
-          <li><a href="/#experiences">Darjeeling experiences</a></li>
-        </ul></nav>
+      {COLS.map(c => <nav key={c.h} aria-label={c.h}><h3>{c.h}</h3>
+        <ul>{c.links.map(([label, href]) => <li key={label}><a href={href}>{label}</a></li>)}</ul></nav>)}
     </div>
 
     <div className="fbase">
