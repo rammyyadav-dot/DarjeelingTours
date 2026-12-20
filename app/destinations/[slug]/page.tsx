@@ -1,4 +1,4 @@
-import { origin } from "../../search"
+import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowUpRight, BedDouble, CalendarDays, Car, Clock, MapPin, Plane, ShieldCheck, TrainFront } from "lucide-react"

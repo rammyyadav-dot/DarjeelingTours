@@ -1,7 +1,11 @@
-import { origin } from "./search"
+import type { MetadataRoute } from "next"
+import { SITE_URL } from "@/lib/site"
 
 export const dynamic = "force-static"
 
-export default function robots() {
-  return { rules: { userAgent: "*", allow: "/" }, sitemap: origin + "/sitemap.xml" }
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: { userAgent: "*", allow: "/" },
+    ...(SITE_URL ? { sitemap: `${SITE_URL}/sitemap.xml`, host: SITE_URL } : {}),
+  }
 }

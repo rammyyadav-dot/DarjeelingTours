@@ -1,4 +1,4 @@
-import { origin } from "./search"
+import { SITE_URL as origin } from "@/lib/site"
 import { DESTINATIONS } from "@/lib/destinations"
 
 export const dynamic = "force-static"
