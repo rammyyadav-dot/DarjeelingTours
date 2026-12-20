@@ -17,6 +17,7 @@ const GROUPS = {
   international: ["lib/international-data.ts", "app/international"],
   tawang: ["lib/tawang-data.ts", "lib/destinations.ts", "lib/data", "app/tawang-meghalaya-tours"],
   assam: ["lib/assam-data.ts", "lib/destinations.ts", "lib/data", "app/assam-kaziranga-tours"],
+  sikkim: ["lib/sikkim-data.ts", "lib/destinations.ts", "lib/data", "app/north-sikkim-gangtok-tours"],
   intents: ["lib/intent-pages.ts", "app/intent-page.tsx"],
 }
 

@@ -1,10 +1,11 @@
 import { holidays, holiday } from "@/lib/holidays"
 import { ImageResponse } from "next/og"
 import { DESTINATIONS, bySlug } from "@/lib/destinations"
-import { sections, guideShareKey, guideShareLabel, intlShareKey, thingsShareKey, tmShareKey, akShareKey } from "@/lib/metadata"
+import { sections, guideShareKey, guideShareLabel, intlShareKey, thingsShareKey, tmShareKey, akShareKey, skShareKey } from "@/lib/metadata"
 import { THINGS } from "@/lib/things"
 import { TM } from "@/lib/tawang-data"
 import { AK } from "@/lib/assam-data"
+import { SK } from "@/lib/sikkim-data"
 import { INTL } from "@/lib/international-data"
 import { GUIDES } from "@/lib/guides-data"
 import { card } from "../card"
@@ -12,7 +13,7 @@ import { card } from "../card"
 export const dynamic = "force-static"
 export const dynamicParams = false
 export const generateStaticParams = () =>
-  [...Object.keys(sections), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey)].map(key => ({ file: key + ".png" }))
+  [...Object.keys(sections), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey)].map(key => ({ file: key + ".png" }))
 
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const key = (await params).file.replace(/\.png$/, "")
@@ -20,10 +21,12 @@ export async function GET(_: Request, { params }: { params: Promise<{ file: stri
   const g = GUIDES.find(x => guideShareKey(x) === key)
   const h = key.startsWith("trip-") ? holiday(key.slice(5)) : undefined
   const t = THINGS.find(x => thingsShareKey(x) === key)
+  const k = SK.find(x => skShareKey(x) === key)
   const a = AK.find(x => akShareKey(x) === key)
   const m = TM.find(x => tmShareKey(x) === key)
   const i = INTL.find(x => intlShareKey(x) === key)
   const info = t ? { heading: "Things to do in " + t.name, label: t.state + "  /  Travel guide" }
+    : k ? { heading: k.name, label: "From " + k.origin + "  /  " + k.duration }
     : a ? { heading: a.name, label: "From " + a.origin + "  /  " + a.duration }
     : m ? { heading: m.name, label: "From " + m.origin + "  /  " + m.duration }
     : i ? { heading: i.name, label: i.local ? "Day tour  /  " + i.duration : "From " + i.origin + "  /  " + i.duration }
