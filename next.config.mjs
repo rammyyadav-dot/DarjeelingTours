@@ -2,9 +2,6 @@
 const nextConfig = {
   output: "export",
   trailingSlash: false,
-  typescript: {
-    ignoreBuildErrors: true,
-  },
   images: {
     unoptimized: true,
   },

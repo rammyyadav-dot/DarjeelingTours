@@ -31,3 +31,25 @@ nav{gap:18px;font-size:14px}
 .hero{background-size:auto 350px;background-position:78% bottom;padding:42px 6% 290px;background-image:linear-gradient(#f7edcf,transparent 30%),url(/hills.svg)}
 .hero p{max-width:380px;font-size:17px}
 }
+
+:focus-visible { outline: 3px solid #99401e; outline-offset: 4px }
+.skip { position:absolute; top:-100px; background:white; padding:14px }
+.skip:focus { top:8px }
+nav a,.link,footer a { display:inline-flex; align-items:center; min-height:44px }
+.link { text-decoration:underline; text-underline-offset:4px }
+footer { display:flex; flex-wrap:wrap; justify-content:space-between; padding:24px 7%; background:#103f38; color:#faf6e9 }
+footer a:focus-visible { outline-color:white }
+footer a:first-child { font: bold 20px Georgia }
+details { align-self:start; background:#fffbef }
+details:hover,details[open] { border-color:#196450 }
+.inner h2 { font-size:36px; margin:48px 0 0 }
+form label { font-size:16px; font-weight:bold; min-width:0 }
+input,select,textarea { display:block; width:100%; padding:12px; border:1px solid #487164; border-radius:10px; background:#fffdf5; font-weight:400; margin:10px 0 20px }
+input,select { height:48px }
+input::placeholder { color:#58655f }
+@media(max-width:800px) {
+  .hero { background-size:100% 350px,700px 350px }
+  #experiences,.inner { padding:40px 6% }
+  form label { margin:0 }
+  nav { gap:12px }
+}
