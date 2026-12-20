@@ -4,6 +4,7 @@ import { holidays } from "@/lib/holidays"
 import { INTENT_PAGES } from "@/lib/intent-pages"
 import { GUIDES } from "@/lib/guides-data"
 import { TM } from "@/lib/tawang-data"
+import { AK } from "@/lib/assam-data"
 import { INTL } from "@/lib/international-data"
 import { THINGS } from "@/lib/things"
 import lastmod from "@/lib/lastmod.json"
@@ -23,6 +24,7 @@ export default function sitemap() {
     ...GUIDES.map(g => entry(`/guides/${g.slug}`, "guides")),
     entry("/places-to-visit-in-north-east-india", "things"), ...THINGS.map(d => entry(`/things-to-do/${d.slug}`, "things")),
     entry("/tawang-meghalaya-tours", "tawang"), ...TM.map(p => entry(`/tawang-meghalaya-tours/${p.slug}`, "tawang")),
+    entry("/assam-kaziranga-tours", "assam"), ...AK.map(p => entry(`/assam-kaziranga-tours/${p.slug}`, "assam")),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),
   ]
 }

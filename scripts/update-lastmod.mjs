@@ -16,6 +16,7 @@ const GROUPS = {
   things: ["lib/things.ts", "lib/destinations.ts", "lib/data", "app/things-to-do", "app/places-to-visit-in-north-east-india"],
   international: ["lib/international-data.ts", "app/international"],
   tawang: ["lib/tawang-data.ts", "lib/destinations.ts", "lib/data", "app/tawang-meghalaya-tours"],
+  assam: ["lib/assam-data.ts", "lib/destinations.ts", "lib/data", "app/assam-kaziranga-tours"],
   intents: ["lib/intent-pages.ts", "app/intent-page.tsx"],
 }
 

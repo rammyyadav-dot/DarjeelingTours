@@ -5,6 +5,7 @@ import { CLUSTERS, type Guide } from "./guides-data"
 import { INTENT_PAGES } from "./intent-pages"
 import type { IntlPage } from "./international-data"
 import type { TmPage } from "./tawang-data"
+import type { AkPage } from "./assam-data"
 import { thingsTitle } from "./things"
 
 const intentSections = Object.fromEntries(INTENT_PAGES.map(p => [p.slug, { title: p.title, description: p.description, heading: p.h1, label: p.label, tags: p.tags }]))
@@ -52,6 +53,12 @@ export const sections = {
     description: "Fifty places to visit in North East India, by state, interest and month: hills, waterfalls, wildlife, monasteries and festivals, with the best time for each.",
     heading: "Places to visit in North East India", label: "50 places by state, interest and month",
     tags: ["Places to visit in North East India", "Northeast India tourist places", "Best time to visit Northeast India"],
+  },
+  "assam-kaziranga-tours": {
+    title: "Assam and Kaziranga Tours: 100 Trip Ideas | Darjeeling Tours",
+    description: "Sample Kaziranga safari, Majuli, Manas and Assam tea trips from Indian cities and abroad, with permit guidance and a written quote on WhatsApp.",
+    heading: "Assam & Kaziranga tours", label: "Kaziranga, Majuli, Manas & Assam tea",
+    tags: ["Kaziranga tour packages", "Assam tour packages", "Majuli island tour"],
   },
   "tawang-meghalaya-tours": {
     title: "Tawang and Meghalaya Tours: 100 Trip Ideas | Darjeeling Tours",
@@ -152,6 +159,20 @@ export function tmMetadata(p: TmPage) {
   const title = p.short + " | Darjeeling Tours"
   return metadata("/tawang-meghalaya-tours/" + p.slug, tmShareKey(p), title.length <= 65 ? title : p.short, description,
     [p.theme, `${p.theme} from ${p.origin}`, "Tawang tour packages", "Laitlum Canyon and Cherrapunji tours"], p.name + " — " + p.duration, true)
+}
+
+export const akShareKey = (p: AkPage) => "ak-" + p.slug
+
+export function akMetadata(p: AkPage) {
+  const options = [
+    `${p.name}: a sample ${p.duration} trip for travellers from ${p.origin}. Permit guidance, private transfers and a written quote.`,
+    `${p.name}: a sample ${p.duration} trip for travellers from ${p.origin}. Guidance and a written quote.`,
+    `${p.name}: a ${p.duration} trip idea. Ask for a written quote.`,
+  ]
+  const description = options.find(o => o.length <= 160) ?? clip(options[options.length - 1], 160)
+  const title = p.short + " | Darjeeling Tours"
+  return metadata("/assam-kaziranga-tours/" + p.slug, akShareKey(p), title.length <= 65 ? title : p.short, description,
+    [p.theme, `${p.theme} from ${p.origin}`, "Kaziranga tour packages", "Assam tour packages"], p.name + " — " + p.duration, true)
 }
 
 export const thingsShareKey = (d: Dest) => "t-" + d.slug
