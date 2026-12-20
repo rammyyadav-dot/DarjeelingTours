@@ -30,8 +30,8 @@ const graph = {
 
 export const metadata = {
   metadataBase: new URL(origin),
-  title: "Darjeeling Tours | Northeast India travel guide",
-  description: "Discover 64 destinations across Sikkim, Meghalaya, Assam, Arunachal, Nagaland, Manipur, Mizoram, Tripura and the hills of North Bengal.",
+  title: "Darjeeling Tours | Northeast India, Tailor-Made for You Since 1988",
+  description: "Northeast India, tailor-made for you since 1988. Trips across Darjeeling, Sikkim, Meghalaya, Assam, Arunachal, Nagaland, Manipur, Mizoram and Tripura.",
   openGraph: { siteName: "Darjeeling Tours", type: "website" },
 }
 

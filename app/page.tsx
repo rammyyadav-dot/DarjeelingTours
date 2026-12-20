@@ -31,7 +31,7 @@ export default function Home() {
       <div className="hero-copy">
         <div className="label rise" style={{"--d": "0.1s"} as React.CSSProperties}>Darjeeling to Tripura</div>
         <h1 className="rise" style={{"--d": "0.25s"} as React.CSSProperties}>Discover<br/><em>Northeast India</em></h1>
-        <p className="rise" style={{"--d": "0.45s"} as React.CSSProperties}>Sixty-four destinations from Darjeeling to Tripura: monasteries, rhino grasslands, living root bridges and high Himalayan lakes.</p>
+        <p className="rise" style={{"--d": "0.45s"} as React.CSSProperties}>Northeast India, tailor-made for you since 1988: monasteries, rhino grasslands, living root bridges and high Himalayan lakes.</p>
         <form className="hsearch rise" style={{"--d": "0.6s"} as React.CSSProperties} action="/destinations" method="get" role="search">
           <label>Where<input name="q" placeholder="Try Kaziranga or Sikkim"/></label>
           <label>State<select name="state" defaultValue=""><option value="">All states</option>{STATES.map(st => <option key={st}>{st}</option>)}</select></label>
