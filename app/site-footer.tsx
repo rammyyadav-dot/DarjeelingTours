@@ -1,5 +1,4 @@
 import { ArrowUp, Mail, MapPin, MountainSnow, Phone } from "lucide-react"
-import type { NavData } from "@/lib/nav"
 import Concierge from "./home/concierge"
 
 const g = (slug: string) => `/guides/${slug}`
@@ -21,7 +20,7 @@ const COLS: { h: string; links: [string, string][] }[] = [
     ["About us", "/about"], ["Travel partners", "/about#partners"], ["Contact us", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
 ]
 
-export default function SiteFooter({ nav }: { nav: NavData }) {
+export default function SiteFooter() {
   const year = new Date().getFullYear()
   return <footer>
     <Concierge/>
@@ -35,7 +34,7 @@ export default function SiteFooter({ nav }: { nav: NavData }) {
           <li><Mail size={15}/><a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></li>
           <li><MapPin size={15}/>Darjeeling and Northeast India</li>
         </ul>
-        <p className="fsmall">{nav.total} destination guides across 9 regions.</p>
+        <p className="footer-positioning">North East&apos;s <span className="whitespace-nowrap">Tailor-made</span> Destination Management Company</p>
       </div>
       {COLS.map(c => <nav key={c.h} aria-label={c.h}><h3>{c.h}</h3>
         <ul>{c.links.map(([label, href]) => <li key={label}><a href={href}>{label}</a></li>)}</ul></nav>)}

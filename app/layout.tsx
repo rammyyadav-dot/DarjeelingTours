@@ -41,7 +41,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <a className="skip" href="#content">Skip to content</a>
       <SiteHeader nav={nav}/>
       {children}
-      <SiteFooter nav={nav}/>
+      <SiteFooter/>
     </StoreProvider>
     <Motion/>
     <WhatsApp/>
