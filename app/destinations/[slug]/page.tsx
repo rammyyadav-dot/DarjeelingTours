@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { ArrowUpRight, BedDouble, CalendarDays, Car, Clock, MapPin, Plane, ShieldCheck, TrainFront } from "lucide-react"
 import Card from "../card"
 import { DESTINATIONS, bySlug, pic, related } from "@/lib/destinations"
+import { SITE_URL } from "@/lib/site"
 
 export const dynamicParams = false
 export const generateStaticParams = () => DESTINATIONS.map(d => ({ slug: d.slug }))
@@ -17,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const img = pic(d, 1200).src
   return {
     title, description,
+    ...(SITE_URL ? { alternates: { canonical: `/destinations/${d.slug}` } } : {}),
     keywords: [d.name, d.state, `${d.name} travel guide`, `${d.name} tour`, "Northeast India travel", ...d.interests],
     openGraph: { title, description, type: "article", images: [{ url: img, width: 1200, height: 800, alt: pic(d, 1200).alt }] },
     twitter: { card: "summary_large_image", title, description, images: [img] },

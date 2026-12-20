@@ -3,12 +3,13 @@ import Motion from "./motion"
 import SiteHeader from "./site-header"
 import SiteFooter from "./site-footer"
 import { navData } from "@/lib/nav"
+import { SITE_URL } from "@/lib/site"
 import "./globals.css"
 
 const display = Outfit({ subsets: ["latin"], variable: "--font-display", display: "swap" })
 const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" })
 
-const site = process.env.NEXT_PUBLIC_SITE_URL
+const site = SITE_URL
 
 export const metadata = {
   ...(site ? { metadataBase: new URL(site) } : {}),
