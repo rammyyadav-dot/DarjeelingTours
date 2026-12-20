@@ -12,7 +12,7 @@ export default function SiteFooter({ nav }: { nav: NavData }) {
     <div className="fgrid">
       <div className="fbrand">
         <a href="/" className="brand"><MountainSnow size={28} strokeWidth={1.5}/>Darjeeling Tours</a>
-        <p>A guide to {nav.total} destinations across Northeast India and the hills of North Bengal.</p>
+        <p>Northeast India, Tailor-Made for You Since 1988.</p>
         <ul className="fcontact">
           <li><Phone size={15}/><a href="tel:+919172712982">+91 91727 12982</a></li>
           <li><Mail size={15}/><a href="mailto:rammy.yadav@gmail.com">rammy.yadav@gmail.com</a></li>
