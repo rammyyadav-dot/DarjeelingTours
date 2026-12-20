@@ -101,6 +101,11 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
       </aside>
     </div>
 
+    <div className="mbar">
+      <div><small>{d.state}</small><b>{d.name}</b></div>
+      <a className="pill" href={`/contact?destination=${d.slug}`}>Enquire <ArrowUpRight size={16}/></a>
+    </div>
+
     <section className="more">
       <div className="label" data-reveal>Keep exploring</div>
       <h2 data-reveal>Related destinations</h2>
