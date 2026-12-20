@@ -20,6 +20,8 @@ const facts = [
 
 const featured = ["darjeeling", "gangtok", "kaziranga", "cherrapunji", "tawang", "dzukou-valley", "loktak-lake", "unakoti"]
 
+export const metadata = { alternates: { canonical: "/" } }
+
 export default function Home() {
   return <main id="content">
     <section className="hero">

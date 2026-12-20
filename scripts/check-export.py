@@ -1,0 +1,24 @@
+import re,json,xml.etree.ElementTree as ET
+from pathlib import Path
+from urllib.parse import urljoin,urlsplit
+urls=[e.text for e in ET.parse('out/sitemap.xml').findall('.//{*}loc')]
+assert len(set(urls))==len(urls)>0
+assert "Sitemap: "+urls[0]+"sitemap.xml" in Path("out/robots.txt").read_text()
+seen=set()
+links=set()
+for u in urls:
+ path=urlsplit(u).path
+ s=Path('out'+('/index' if path=='/' else path)+'.html').read_text()
+ canonical=re.findall('<link rel="canonical" href="([^"]+)"',s)
+ assert len(canonical)==1 and canonical[0].rstrip("/")==u.rstrip("/"),u
+ assert s.count('<h1')==1 and 'noindex' not in s,u
+ for pat in ['<title>(.*?)</title>','<meta name="description" content="([^"]+)"']:
+  v=re.findall(pat,s)
+  assert len(v)==1 and v[0] not in seen,(u,v)
+  seen.add(v[0])
+ blocks=[json.loads(x) for x in re.findall('<script type="application/ld\\+json">(.*?)</script>',s)]
+ assert len(blocks)==1+int('/destinations/' in path),u
+ for href in re.findall('<a [^>]*?href="(/[^"]*)"',s):
+  links.add(urljoin(u,urlsplit(href).path))
+print(len(urls),'valid', 'unlinked',set(urls)-links,'broken',links-set(urls))
+assert set(urls)==links

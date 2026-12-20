@@ -1,20 +1,35 @@
-import { Outfit, Inter } from "next/font/google"
+import { SITE_URL as origin } from "@/lib/site"
+import localFont from "next/font/local"
 import Motion from "./motion"
 import Analytics from "./analytics"
 import WhatsApp from "./whatsapp"
 import SiteHeader from "./site-header"
 import SiteFooter from "./site-footer"
 import { navData } from "@/lib/nav"
-import { SITE_URL } from "@/lib/site"
 import "./globals.css"
 
-const display = Outfit({ subsets: ["latin"], variable: "--font-display", display: "swap" })
-const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" })
+const display = localFont({ src: "./fonts/outfit.woff2", weight: "100 900", variable: "--font-display", display: "swap" })
+const body = localFont({ src: "./fonts/inter.woff2", weight: "100 900", variable: "--font-body", display: "swap" })
 
-const site = SITE_URL
+
+const graph = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization", "@id": origin + "/#operator",
+      name: "Darjeeling Tours", url: origin + "/",
+      parentOrganization: { "@type": "Organization", name: "JobReady Business OS Private Limited" },
+      areaServed: ["Darjeeling", "Northeast India"]
+    },
+    {
+      "@type": "WebSite", name: "Darjeeling Tours", url: origin + "/",
+      publisher: { "@id": origin + "/#operator" }
+    }
+  ]
+}
 
 export const metadata = {
-  ...(site ? { metadataBase: new URL(site) } : {}),
+  metadataBase: new URL(origin),
   title: "Darjeeling Tours | Northeast India travel guide",
   description: "Discover 64 destinations across Sikkim, Meghalaya, Assam, Arunachal, Nagaland, Manipur, Mizoram, Tripura and the hills of North Bengal.",
   openGraph: { siteName: "Darjeeling Tours", type: "website" },
@@ -23,6 +38,7 @@ export const metadata = {
 export default function Layout({ children }: { children: React.ReactNode }) {
   const nav = navData()
   return <html lang="en" className={`${display.variable} ${body.variable}`}><body id="top">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}/>
     <a className="skip" href="#content">Skip to content</a>
     <SiteHeader nav={nav}/>
     {children}
