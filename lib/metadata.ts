@@ -99,9 +99,9 @@ export function holidayMetadata(h: Holiday) {
   const branded = h.title + " | Darjeeling Tours"
   const route = h.route.replace(/ → /g, " to ")
   const options = [
-    `${h.duration} ${h.theme.toLowerCase()} idea from ${h.city}. Sample route ${route}. ${h.hook}. Tailor-made, with a written quote.`,
-    `${h.duration} ${h.theme.toLowerCase()} idea from ${h.city}. ${h.hook}. Tailor-made, with a written quote.`,
-    `${h.duration} trip idea from ${h.city}. ${h.hook}. Ask for a written quote.`,
+    `${h.theme}: a ${h.duration} idea from ${h.city}. Sample route ${route}. ${h.hook}. Written quote, tailor-made.`,
+    `${h.theme}: a ${h.duration} idea from ${h.city}. ${h.hook}. Written quote, tailor-made.`,
+    `${h.theme}: a ${h.duration} idea from ${h.city}. Ask for a written quote.`,
   ]
   return metadata("/holidays/" + h.slug, holidayShareKey(h), branded.length <= 65 ? branded : h.title,
     options.find(o => o.length <= 160) ?? clip(options[2], 160), [...h.keywords, h.title], h.title + " — " + h.duration, true)
