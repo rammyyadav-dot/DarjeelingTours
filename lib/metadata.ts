@@ -12,6 +12,12 @@ import { thingsTitle } from "./things"
 const intentSections = Object.fromEntries(INTENT_PAGES.map(p => [p.slug, { title: p.title, description: p.description, heading: p.h1, label: p.label, tags: p.tags }]))
 
 export const sections = {
+  dmc: {
+    title: "Northeast India DMC | B2B Ground Handling",
+    description: "Plan transfers, hotel contracts, group travel and local operations across Northeast India and North Bengal. Request an itemised travel agent quote.",
+    heading: "Northeast India DMC", label: "B2B ground handling",
+    tags: ["Northeast India DMC", "B2B ground handling", "Travel agents"],
+  },
   ...intentSections,
   holidays: {
     title: "Northeast India Tour Packages by Departure City",

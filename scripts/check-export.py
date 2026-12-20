@@ -21,7 +21,10 @@ for u in urls:
   assert len(v)==1 and v[0] not in seen,(u,v)
   seen.add(v[0])
  blocks=[json.loads(x) for x in re.findall('<script type="application/ld\\+json">(.*?)</script>',s)]
- assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path or '/holidays/' in path or path in FAQ_PATHS),u
+ assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path or '/holidays/' in path or '/dmc/' in path or path in FAQ_PATHS),u
+ if path.startswith('/dmc/'):
+  nodes=next(b['@graph'] for b in blocks if b.get('@graph') and b['@graph'][0]['@type']=='Service')
+  assert nodes[0]['url']==u==nodes[1]['itemListElement'][-1]['item'],u
  if path.startswith('/holidays/'):
   entities={item['@type']:item for block in blocks if isinstance(block,list) for item in block}
   assert entities['TouristTrip']['url']==u==entities['BreadcrumbList']['itemListElement'][-1]['item'],u

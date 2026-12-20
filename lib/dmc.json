@@ -1,0 +1,1066 @@
+{
+  "groups": [
+    {
+      "name": "Airport and rail transfers",
+      "summary": "Compare vehicle requirements, meeting points and onward connections.",
+      "inputs": "Arrival terminal, scheduled time and baggage count",
+      "quote": "Vehicle class, parking, waiting allowance and delayed arrival charges"
+    },
+    {
+      "name": "North Bengal circuits",
+      "summary": "Build hill stays around railway reservations, road access and estate hours.",
+      "inputs": "Hotel areas, preferred activities and arrival gateway",
+      "quote": "Room categories, hill vehicles, guide days and ticket handling"
+    },
+    {
+      "name": "Sikkim operations",
+      "summary": "Coordinate mountain routes with vehicle changes, rest days and access checks.",
+      "inputs": "Travel month, route preferences and traveller nationality mix",
+      "quote": "Local vehicle sectors, permit assistance and weather alternatives"
+    },
+    {
+      "name": "Meghalaya ground services",
+      "summary": "Plan flexible outdoor days around trail conditions, water levels and local hosts.",
+      "inputs": "Walking tolerance, preferred excursions and hotel base",
+      "quote": "Local guide, entrance charges, transfer hours and rain options"
+    },
+    {
+      "name": "Assam wildlife and culture",
+      "summary": "Connect park visits, river crossings and cultural appointments with the right overnight base.",
+      "inputs": "Park dates, guest interests and preferred entry points",
+      "quote": "Range-specific vehicle fees, naturalist services and lodge transfers"
+    },
+    {
+      "name": "Arunachal road operations",
+      "summary": "Plan staged drives, border formalities and contingency nights for remote valleys.",
+      "inputs": "Entry route, passport country and buffer nights",
+      "quote": "Driver allowances, overnight stops and conditional excursions"
+    },
+    {
+      "name": "Other Northeast circuits",
+      "summary": "Coordinate specialist stays across Nagaland, Manipur, Mizoram and Tripura.",
+      "inputs": "Entry documents, local hosting needs and arrival hubs",
+      "quote": "Local escorts, road sectors and any venue-specific tickets"
+    },
+    {
+      "name": "Hotel contracting",
+      "summary": "Give hotel partners the information needed to compare accommodation on equal terms.",
+      "inputs": "Room split, meal plan, dates and cancellation window",
+      "quote": "Net room costs, taxes, supplements and release dates"
+    },
+    {
+      "name": "Groups and events",
+      "summary": "Match venue and transport decisions to the organiser’s running order.",
+      "inputs": "Delegate count, venue, event times and accessibility needs",
+      "quote": "Venue hire, equipment, crew, shuttles and overtime"
+    },
+    {
+      "name": "Agency operations",
+      "summary": "Set responsibilities before confirming a white-label or multi-supplier departure.",
+      "inputs": "Agency contact, travel window and approval process",
+      "quote": "Service responsibilities, payment deadlines and exception costs"
+    }
+  ],
+  "records": [
+    {
+      "name": "Bagdogra airport to Darjeeling",
+      "place": "darjeeling",
+      "summary": "Arrange a hill transfer from IXB with a final drop near the guest’s hotel.",
+      "route": "Meet outside arrivals → Check the hill road → Hand over luggage at the hotel access point",
+      "q": "Can the vehicle reach the lobby?",
+      "a": "Some pedestrian areas need a separate porter arrangement. Confirm the nearest legal drop with the hotel.",
+      "group": 0,
+      "slug": "bagdogra-airport-to-darjeeling"
+    },
+    {
+      "name": "NJP station to Gangtok",
+      "place": "gangtok",
+      "summary": "Coordinate train arrivals and the final taxi connection to MG Marg.",
+      "route": "Confirm train status → Meet at the agreed exit → Arrange the Gangtok drop",
+      "q": "What if the train runs late?",
+      "a": "Specify how long the driver waits and who approves an overnight stop if a late climb is unsuitable.",
+      "group": 0,
+      "slug": "njp-station-to-gangtok"
+    },
+    {
+      "name": "Guwahati airport to Shillong",
+      "place": "shillong",
+      "summary": "Group airport arrivals into departures that leave enough time for the hill drive.",
+      "route": "Track landing times → Consolidate bags → Travel via Umiam",
+      "q": "Should the group wait for the last flight?",
+      "a": "Compare a second vehicle with the waiting cost and the effect on hotel check-in.",
+      "group": 0,
+      "slug": "guwahati-airport-to-shillong"
+    },
+    {
+      "name": "Guwahati to Kaziranga lodge transfer",
+      "place": "kaziranga",
+      "summary": "Match the drop to the booked lodge and safari range before dispatch.",
+      "route": "Collect at GAU → Schedule a meal stop → Verify the lodge entrance",
+      "q": "Which gate should the driver use?",
+      "a": "Use the lodge map pin rather than the park name. Kohora and Bagori pickups can involve different drives.",
+      "group": 0,
+      "slug": "guwahati-to-kaziranga-lodge-transfer"
+    },
+    {
+      "name": "Dibrugarh airport tea estate pickup",
+      "place": "dibrugarh",
+      "summary": "Coordinate the airport arrival with a tea bungalow host and estate gate.",
+      "route": "Confirm flight → Call the estate manager → Meet at the guest entrance",
+      "q": "What should the estate receive?",
+      "a": "Send an approved guest count, vehicle details and arrival window through the agreed channel.",
+      "group": 0,
+      "slug": "dibrugarh-airport-tea-estate-pickup"
+    },
+    {
+      "name": "Dimapur to Kohima group transfer",
+      "place": "kohima",
+      "summary": "Plan a station or airport pickup and onward hill transport to Kohima.",
+      "route": "Check entry requirements → Split vehicles by luggage → Confirm hotel unloading",
+      "q": "Can a coach reach the stay?",
+      "a": "Ask the hotel about turning space and arrange smaller vehicles if the approach is narrow.",
+      "group": 0,
+      "slug": "dimapur-to-kohima-group-transfer"
+    },
+    {
+      "name": "Agartala airport city transfer",
+      "place": "agartala",
+      "summary": "Set up separate hotel drops for delegates arriving on one flight.",
+      "route": "Meet at IXA → Sort bags by hotel → Follow the drop sequence",
+      "q": "How should multiple drops be priced?",
+      "a": "Ask for a base transfer and a separate amount for each additional hotel or return movement.",
+      "group": 0,
+      "slug": "agartala-airport-city-transfer"
+    },
+    {
+      "name": "Bagdogra to Pelling private transfer",
+      "place": "pelling",
+      "summary": "Plan a long arrival-day road journey with a fallback overnight stop.",
+      "route": "Review arrival time → Confirm road status → Call the Pelling property",
+      "q": "What if the landing is late?",
+      "a": "Ask for a plains hotel option and a revised morning start before confirming the last flight.",
+      "group": 0,
+      "slug": "bagdogra-to-pelling-private-transfer"
+    },
+    {
+      "name": "Silchar to Haflong rail connection",
+      "place": "haflong",
+      "summary": "Coordinate a connecting rail journey with luggage and a station pickup in the hills.",
+      "route": "Check current service → Confirm boarding station → Meet at New Haflong",
+      "q": "What if trains are disrupted?",
+      "a": "Check current rail notices and request a separate road alternative only after confirming route safety.",
+      "group": 0,
+      "slug": "silchar-to-haflong-rail-connection"
+    },
+    {
+      "name": "Jorhat airport to Majuli ferry",
+      "place": "majuli",
+      "summary": "Connect arriving passengers with a river crossing and island transport.",
+      "route": "Collect at Jorhat → Recheck Nimati Ghat sailings → Arrange island pickup",
+      "q": "Can guests cross after a late flight?",
+      "a": "Never assume the last sailing will operate. Keep a Jorhat overnight option until the ferry is confirmed.",
+      "group": 0,
+      "slug": "jorhat-airport-to-majuli-ferry"
+    },
+    {
+      "name": "Darjeeling heritage rail groups",
+      "place": "darjeeling",
+      "summary": "Build a group sightseeing day around a confirmed mountain railway departure.",
+      "route": "Hotel pickup → Darjeeling station → Ghum loop → Town walk",
+      "q": "How should seats be handled?",
+      "a": "Check the train number, coach type and seat availability before issuing a timed voucher.",
+      "group": 1,
+      "slug": "darjeeling-heritage-rail-groups"
+    },
+    {
+      "name": "Darjeeling and Mirik hill circuit",
+      "place": "mirik",
+      "summary": "Combine a Darjeeling stay with a lake break on the return to the plains.",
+      "route": "Darjeeling checkout → Mirik lake walk → Plains hotel",
+      "q": "Can the lake stop fit before a flight?",
+      "a": "Time the road journey backwards from airport reporting and drop the stop if the margin is too small.",
+      "group": 1,
+      "slug": "darjeeling-and-mirik-hill-circuit"
+    },
+    {
+      "name": "Kalimpong nursery and monastery visits",
+      "place": "kalimpong",
+      "summary": "Pair a specialist nursery visit with a quiet monastic stop for small groups.",
+      "route": "Nursery appointment → Deolo viewpoint → Durpin area",
+      "q": "Are demonstrations included?",
+      "a": "Agree on the host fee and what is in bloom. A nursery visit does not automatically include a workshop.",
+      "group": 1,
+      "slug": "kalimpong-nursery-and-monastery-visits"
+    },
+    {
+      "name": "Darjeeling first-light photography",
+      "place": "darjeeling",
+      "summary": "Plan a dawn outing with a flexible weather window for photographers.",
+      "route": "Check cloud cover → Tiger Hill approach → Breakfast in Ghum",
+      "q": "What if visibility is poor?",
+      "a": "Offer a later town photography walk and check any non-refundable early vehicle charge.",
+      "group": 1,
+      "slug": "darjeeling-first-light-photography"
+    },
+    {
+      "name": "Kurseong tea factory visits",
+      "place": "darjeeling",
+      "summary": "Coordinate a production-day excursion between the plains and Darjeeling.",
+      "route": "Confirm factory operations → Meet the estate guide → Continue uphill",
+      "q": "Can the group photograph processing?",
+      "a": "Request permission from the estate and brief the group on restricted work areas.",
+      "group": 1,
+      "slug": "kurseong-tea-factory-visits"
+    },
+    {
+      "name": "Dooars twin forest itinerary",
+      "place": "dooars",
+      "summary": "Split a wildlife programme between Gorumara and Jaldapara with separate lodge bases.",
+      "route": "Lataguri stay → Transfer through the Dooars → Madarihat stay",
+      "q": "Can one permit cover both parks?",
+      "a": "Check each park’s current booking process and carry separate confirmations for the selected activities.",
+      "group": 1,
+      "slug": "dooars-twin-forest-itinerary"
+    },
+    {
+      "name": "Mirik lakeside group retreat",
+      "place": "mirik",
+      "summary": "Plan gentle group activities around Sumendu Lake with a nearby lunch stop.",
+      "route": "Reserve drop point → Lakeside walk → Group lunch",
+      "q": "Is boating a fixed inclusion?",
+      "a": "Keep it optional until the local operator confirms conditions, capacity and safety equipment.",
+      "group": 1,
+      "slug": "mirik-lakeside-group-retreat"
+    },
+    {
+      "name": "Kalimpong to Darjeeling school groups",
+      "place": "kalimpong",
+      "summary": "Organise an educational hill transfer with supervised activity stops.",
+      "route": "Check attendance → Depart Kalimpong → Museum session → Darjeeling hotel",
+      "q": "What should teachers confirm?",
+      "a": "Name an adult lead per vehicle and agree on headcounts, meal needs and emergency contacts.",
+      "group": 1,
+      "slug": "kalimpong-to-darjeeling-school-groups"
+    },
+    {
+      "name": "Lava and Lolegaon forest extension",
+      "place": "kalimpong",
+      "summary": "Add a forest village stay to a Kalimpong programme without a rushed return.",
+      "route": "Kalimpong departure → Lava overnight → Lolegaon excursion",
+      "q": "How should the forest walk be scheduled?",
+      "a": "Check local access, fog and trail condition first. Keep a shorter village walk available.",
+      "group": 1,
+      "slug": "lava-and-lolegaon-forest-extension"
+    },
+    {
+      "name": "Darjeeling step-free access planning",
+      "place": "darjeeling",
+      "summary": "Assess gradients, porter needs and vehicle access for guests with reduced mobility.",
+      "route": "Review hotel entrance → Check lift access → Select low-walking stops",
+      "q": "What evidence should an agent request?",
+      "a": "Ask for current entrance photos, step counts and bathroom measurements before describing a room as accessible.",
+      "group": 1,
+      "slug": "darjeeling-step-free-access-planning"
+    },
+    {
+      "name": "Gangtok city ground handling",
+      "place": "gangtok",
+      "summary": "Sequence city visits around taxi access and venue closing days.",
+      "route": "Hotel collection → Enchey area → Museum district → MG Marg",
+      "q": "What limits the sightseeing count?",
+      "a": "Allow for queues and hillside traffic. Confirm actual stops instead of selling an undefined point count.",
+      "group": 2,
+      "slug": "gangtok-city-ground-handling"
+    },
+    {
+      "name": "North Sikkim Lachung circuit",
+      "place": "lachung-yumthang",
+      "summary": "Plan a Lachung overnight with a flexible valley excursion from Gangtok.",
+      "route": "Gangtok checks → Lachung stay → Yumthang excursion → Gangtok",
+      "q": "What if the upper road closes?",
+      "a": "Agree on a lower-valley substitute and ask how vehicle and room charges change.",
+      "group": 2,
+      "slug": "north-sikkim-lachung-circuit"
+    },
+    {
+      "name": "Lachen and Gurudongmar logistics",
+      "place": "lachen-gurudongmar",
+      "summary": "Review altitude, entry eligibility and road status before offering a lake excursion.",
+      "route": "Gangtok briefing → Lachen rest → Conditional lake drive → Descent",
+      "q": "Can the lake visit be guaranteed?",
+      "a": "No. Local restrictions and altitude concerns can require an earlier turnaround or a different itinerary.",
+      "group": 2,
+      "slug": "lachen-and-gurudongmar-logistics"
+    },
+    {
+      "name": "Pelling and Yuksom heritage route",
+      "place": "yuksom",
+      "summary": "Connect the monastery circuit with the historic coronation site at Yuksom.",
+      "route": "Pelling base → Pemayangtse → Yuksom heritage walk",
+      "q": "How much walking is involved?",
+      "a": "Ask the guide about steps and path condition and separate longer walks from vehicle-accessible stops.",
+      "group": 2,
+      "slug": "pelling-and-yuksom-heritage-route"
+    },
+    {
+      "name": "Zuluk Silk Route departures",
+      "place": "zuluk",
+      "summary": "Prepare small-vehicle movements and homestay arrivals along the old trading road.",
+      "route": "Rongli checks → Lower overnight → Zuluk → Conditional viewpoint run",
+      "q": "What changes in poor visibility?",
+      "a": "Defer the upper bends and agree on a safe lower stay with the local operator.",
+      "group": 2,
+      "slug": "zuluk-silk-route-departures"
+    },
+    {
+      "name": "Namchi and Ravangla pilgrim groups",
+      "place": "namchi",
+      "summary": "Link the Namchi temple complex with Buddha Park at a manageable group pace.",
+      "route": "Namchi visit → Lunch break → Ravangla overnight → Buddha Park",
+      "q": "What should the group leader check?",
+      "a": "Confirm footwear arrangements, walking distances and vegetarian meal requirements.",
+      "group": 2,
+      "slug": "namchi-and-ravangla-pilgrim-groups"
+    },
+    {
+      "name": "Tsomgo Lake day vehicles",
+      "place": "gangtok",
+      "summary": "Separate the Gangtok lake excursion from additional restricted-area stops.",
+      "route": "Document check → Approved vehicle pickup → Lake visit → Gangtok",
+      "q": "Does a lake booking include Nathula?",
+      "a": "No. Confirm the pass separately for eligible travellers and record how unused charges are treated.",
+      "group": 2,
+      "slug": "tsomgo-lake-day-vehicles"
+    },
+    {
+      "name": "Gangtok to Pelling via Ravangla",
+      "place": "ravangla",
+      "summary": "Turn a hotel change into a sightseeing transfer with a timed stop.",
+      "route": "Gangtok checkout → Ravangla visit → Pelling check-in",
+      "q": "How does the detour affect the quote?",
+      "a": "Compare the direct sector with the extra mileage, waiting time and attraction fees.",
+      "group": 2,
+      "slug": "gangtok-to-pelling-via-ravangla"
+    },
+    {
+      "name": "Sikkim family base stays",
+      "place": "gangtok",
+      "summary": "Build a lower-travel family programme around predictable overnight bases.",
+      "route": "Gangtok stay → Local half-day outings → Optional second base",
+      "q": "How should family rooms be specified?",
+      "a": "State children’s ages, bedding and meal needs so suppliers can distinguish shared beds from extra beds.",
+      "group": 2,
+      "slug": "sikkim-family-base-stays"
+    },
+    {
+      "name": "Yuksom trekking support",
+      "place": "yuksom",
+      "summary": "Coordinate road transfers, kit staging and return pickups for a trekking operator.",
+      "route": "Trailhead delivery → Equipment handover → Flexible return pickup",
+      "q": "Who manages the mountain section?",
+      "a": "Identify the qualified trek operator and document responsibility for permits, safety and evacuation separately.",
+      "group": 2,
+      "slug": "yuksom-trekking-support"
+    },
+    {
+      "name": "Shillong and Umiam stopover",
+      "place": "shillong",
+      "summary": "Arrange a lake break between Guwahati and a Shillong hotel.",
+      "route": "Check arrival → Umiam viewpoint → Shillong room handover",
+      "q": "When should the stop be skipped?",
+      "a": "Prioritise hotel arrival if flight delays or fog leave little daylight.",
+      "group": 3,
+      "slug": "shillong-and-umiam-stopover"
+    },
+    {
+      "name": "Cherrapunji waterfall circuit",
+      "place": "cherrapunji",
+      "summary": "Prioritise waterfall viewpoints by visibility and walking difficulty.",
+      "route": "Sohra base → Nohkalikai lookout → Seasonal cascade stop",
+      "q": "What is a useful rainy-day backup?",
+      "a": "Check safe indoor options locally and avoid substituting a cave when water levels are unsafe.",
+      "group": 3,
+      "slug": "cherrapunji-waterfall-circuit"
+    },
+    {
+      "name": "Laitlum Canyon group excursion",
+      "place": "shillong",
+      "summary": "Coordinate a Shillong return trip with a weather check before the ridge road.",
+      "route": "Check visibility → Agree a meeting point → Supervised ridge visit",
+      "q": "How should fog affect the plan?",
+      "a": "Stay back from the edge and switch to a city visit if the guide cannot confirm safe visibility.",
+      "group": 3,
+      "slug": "laitlum-canyon-group-excursion"
+    },
+    {
+      "name": "Nongriat bridge trek support",
+      "place": "nongriat",
+      "summary": "Arrange a Tyrna drop and return for a guided stair trek to Nongriat.",
+      "route": "Early departure → Guide handover → Bridge walk → Tyrna pickup",
+      "q": "What should the driver wait for?",
+      "a": "Set a check-in time with the guide and agree on a late return protocol before descent.",
+      "group": 3,
+      "slug": "nongriat-bridge-trek-support"
+    },
+    {
+      "name": "Dawki and Shnongpdeng river day",
+      "place": "dawki",
+      "summary": "Compare boat landing options and a riverside lunch for a private group.",
+      "route": "Dawki approach → Check river conditions → Lunch → Return",
+      "q": "Are water activities prepaid?",
+      "a": "Request a separate conditional line for each activity and verify safety equipment before participation.",
+      "group": 3,
+      "slug": "dawki-and-shnongpdeng-river-day"
+    },
+    {
+      "name": "Mawlynnong village hosting",
+      "place": "mawlynnong",
+      "summary": "Arrange a hosted village visit with a local meal and a nearby bridge walk.",
+      "route": "Meet host → Village walk → Lunch → Optional Riwai steps",
+      "q": "How should guests approach photography?",
+      "a": "Ask residents before taking portraits and avoid entering homes without an invitation.",
+      "group": 3,
+      "slug": "mawlynnong-village-hosting"
+    },
+    {
+      "name": "Mawphlang sacred grove guides",
+      "place": "shillong",
+      "summary": "Build a locally led forest visit into a Shillong group itinerary.",
+      "route": "Meet community guide → Select trail length → Return to village",
+      "q": "What should the agency brief guests on?",
+      "a": "Follow the guide’s rules and leave plants, stones and other objects inside the grove.",
+      "group": 3,
+      "slug": "mawphlang-sacred-grove-guides"
+    },
+    {
+      "name": "Jaintia Hills waterfall transfers",
+      "place": "jowai",
+      "summary": "Plan a Jowai-based excursion with realistic walking and changing time.",
+      "route": "Jowai pickup → Check falls access → Guided descent → Return",
+      "q": "What happens after heavy rain?",
+      "a": "Request a local trail update and choose a roadside viewpoint if the steps are unsafe.",
+      "group": 3,
+      "slug": "jaintia-hills-waterfall-transfers"
+    },
+    {
+      "name": "Mawsynram monsoon programme",
+      "place": "mawsynram",
+      "summary": "Prepare a flexible wet-season outing with shelter and vehicle contingency.",
+      "route": "Shillong departure → Plateau stops → Covered meal break",
+      "q": "How should equipment be handled?",
+      "a": "Allow covered luggage space and dry storage for cameras, with time to change before the return drive.",
+      "group": 3,
+      "slug": "mawsynram-monsoon-programme"
+    },
+    {
+      "name": "Garo Hills field visits",
+      "place": "tura",
+      "summary": "Coordinate a Tura base for small natural history and research groups.",
+      "route": "Tura arrival → Local briefing → Authorised field visit → Debrief",
+      "q": "Can visitors collect samples?",
+      "a": "A sightseeing arrangement grants no collection rights. Obtain applicable permissions separately before any fieldwork.",
+      "group": 3,
+      "slug": "garo-hills-field-visits"
+    },
+    {
+      "name": "Kaziranga jeep safari groups",
+      "place": "kaziranga",
+      "summary": "Allocate safari vehicles by range and group size before issuing guest lists.",
+      "route": "Lodge assembly → Gate reporting → Jeep allocation → Lodge return",
+      "q": "How are large groups split?",
+      "a": "Check current vehicle limits with the park and keep a nominated lead in every jeep.",
+      "group": 4,
+      "slug": "kaziranga-jeep-safari-groups"
+    },
+    {
+      "name": "Kaziranga birding departures",
+      "place": "kaziranga",
+      "summary": "Prioritise wetland habitats and patient observation for birdwatching clients.",
+      "route": "Naturalist briefing → Approved range drive → Species review",
+      "q": "Can a specific sighting be promised?",
+      "a": "No. Agree on target habitats and time in the field rather than promising any species.",
+      "group": 4,
+      "slug": "kaziranga-birding-departures"
+    },
+    {
+      "name": "Manas lodge and safari handling",
+      "place": "manas",
+      "summary": "Coordinate a Bansbari stay with a confirmed park entry window.",
+      "route": "Lodge check-in → Range briefing → Reserved drive",
+      "q": "What if a range is closed?",
+      "a": "Confirm an open alternative with the park before reallocating transport or taking payment.",
+      "group": 4,
+      "slug": "manas-lodge-and-safari-handling"
+    },
+    {
+      "name": "Guwahati temple group visits",
+      "place": "guwahati",
+      "summary": "Plan a Kamakhya visit with queue time, meal breaks and a meeting point.",
+      "route": "Hill approach → Temple visit → Regroup → Lunch",
+      "q": "Should a cruise follow immediately?",
+      "a": "Allow a generous buffer. Avoid a fixed sailing when the temple queue is unpredictable.",
+      "group": 4,
+      "slug": "guwahati-temple-group-visits"
+    },
+    {
+      "name": "Brahmaputra dinner cruise groups",
+      "place": "guwahati",
+      "summary": "Match coach arrival, boarding cutoffs and group dining requirements.",
+      "route": "Hotel collection → Jetty check-in → Sailing → Return pickup",
+      "q": "How should cancellations be handled?",
+      "a": "Agree on the operator’s weather terms and identify a shore-based dinner alternative.",
+      "group": 4,
+      "slug": "brahmaputra-dinner-cruise-groups"
+    },
+    {
+      "name": "Majuli satra and mask workshops",
+      "place": "majuli",
+      "summary": "Coordinate a monastery visit and artisan appointment around island travel.",
+      "route": "Island pickup → Satra visit → Mask workshop → Homestay",
+      "q": "What is included in a workshop?",
+      "a": "Separate a demonstration from a hands-on session and confirm materials and host fees.",
+      "group": 4,
+      "slug": "majuli-satra-and-mask-workshops"
+    },
+    {
+      "name": "Sivasagar heritage groups",
+      "place": "sivasagar",
+      "summary": "Build an Ahom history programme around a specialist local guide.",
+      "route": "Rang Ghar → Palace remains → Tank precinct",
+      "q": "What should a study group request?",
+      "a": "Provide the syllabus and preferred language so the guide can select relevant sites and reading breaks.",
+      "group": 4,
+      "slug": "sivasagar-heritage-groups"
+    },
+    {
+      "name": "Dibrugarh plantation circuits",
+      "place": "dibrugarh",
+      "summary": "Compare Upper Assam tea bungalow stays with guided garden visits.",
+      "route": "Estate arrival → Garden walk → Factory session → Tasting",
+      "q": "When is a factory visit uncertain?",
+      "a": "Processing depends on production schedules. Ask for a separate tasting when machinery is idle.",
+      "group": 4,
+      "slug": "dibrugarh-plantation-circuits"
+    },
+    {
+      "name": "Nameri nature camp operations",
+      "place": "tezpur",
+      "summary": "Plan a field base near the Jia Bhoroli with separately confirmed outdoor activities.",
+      "route": "Camp check-in → Guide briefing → Authorised walk or river outing",
+      "q": "Can rafting replace a closed trail?",
+      "a": "Only if an authorised provider independently confirms river conditions and equipment.",
+      "group": 4,
+      "slug": "nameri-nature-camp-operations"
+    },
+    {
+      "name": "Guwahati to Shillong and Kaziranga",
+      "place": "kaziranga",
+      "summary": "Connect Assam wildlife and Meghalaya sightseeing without placing a safari after a long drive.",
+      "route": "Guwahati → Kaziranga nights → Transfer day → Shillong base",
+      "q": "Where does a spare night help?",
+      "a": "Stay near the park before an early safari and keep the transfer to Shillong free of fixed attractions.",
+      "group": 4,
+      "slug": "guwahati-to-shillong-and-kaziranga"
+    },
+    {
+      "name": "Tawang monastery circuit",
+      "place": "tawang",
+      "summary": "Stage the western Arunachal route with rest stops before reaching Tawang.",
+      "route": "Tezpur → Dirang → Tawang stay → Bomdila return",
+      "q": "How should the return flight be timed?",
+      "a": "Keep a final night near the departure airport instead of connecting directly from the mountains.",
+      "group": 5,
+      "slug": "tawang-monastery-circuit"
+    },
+    {
+      "name": "Dirang valley acclimatisation stop",
+      "place": "dirang",
+      "summary": "Arrange a quieter intermediate stay before the climb towards the Sela corridor.",
+      "route": "Dirang arrival → Rest → Optional village walk",
+      "q": "Does a night in Dirang guarantee readiness?",
+      "a": "No. Discuss individual health concerns with a clinician and keep the onward drive flexible.",
+      "group": 5,
+      "slug": "dirang-valley-acclimatisation-stop"
+    },
+    {
+      "name": "Bomdila monastery stopover",
+      "place": "bomdila",
+      "summary": "Fit an evening or morning monastery appointment into the return road programme.",
+      "route": "Hotel arrival → Check visitor hours → Monastery visit",
+      "q": "What if the group reaches town after closing?",
+      "a": "Hold the next morning open or remove the stop before confirming the onward transfer.",
+      "group": 5,
+      "slug": "bomdila-monastery-stopover"
+    },
+    {
+      "name": "Sangti Valley homestay groups",
+      "place": "dirang",
+      "summary": "Distribute a small group across village hosts while keeping meals coordinated.",
+      "route": "Dirang pickup → Room assignments → Village walk → Shared dinner",
+      "q": "How do split stays affect the group?",
+      "a": "Confirm distance between houses and choose a central meeting place before sending room lists.",
+      "group": 5,
+      "slug": "sangti-valley-homestay-groups"
+    },
+    {
+      "name": "Ziro Valley cultural immersion",
+      "place": "ziro",
+      "summary": "Organise locally hosted walks around Apatani villages and paddy landscapes.",
+      "route": "Host briefing → Village paths → Local lunch → Craft visit",
+      "q": "Which permissions matter for portraits?",
+      "a": "Ask each subject for consent and use a separate agreement for commercial photography.",
+      "group": 5,
+      "slug": "ziro-valley-cultural-immersion"
+    },
+    {
+      "name": "Ziro festival campsite logistics",
+      "place": "ziro",
+      "summary": "Coordinate tents, festival transfers and baggage for a multi-day group.",
+      "route": "Arrival desk → Tent assignment → Venue shuttles → Departure count",
+      "q": "Does the camp rate include entry?",
+      "a": "List festival passes separately unless the supplier confirms entry in writing.",
+      "group": 5,
+      "slug": "ziro-festival-campsite-logistics"
+    },
+    {
+      "name": "Mechuka remote road itinerary",
+      "place": "mechuka",
+      "summary": "Split a remote valley journey into manageable road sectors with contingency time.",
+      "route": "Aalo halt → Mechuka stay → Local touring → Return halt",
+      "q": "What if the road becomes impassable?",
+      "a": "Identify the last suitable overnight stop and agree who can approve extra nights.",
+      "group": 5,
+      "slug": "mechuka-remote-road-itinerary"
+    },
+    {
+      "name": "Pasighat Siang river programme",
+      "place": "pasighat",
+      "summary": "Arrange a riverfront base and transfers to an approved activity operator.",
+      "route": "Pasighat stay → Operator handover → Return collection",
+      "q": "Who decides whether the activity runs?",
+      "a": "The authorised activity leader must assess river conditions and may cancel independently of the transport plan.",
+      "group": 5,
+      "slug": "pasighat-siang-river-programme"
+    },
+    {
+      "name": "Namdapha forest entry support",
+      "place": "namdapha",
+      "summary": "Prepare transfers towards Miao and Deban with advance checks on forest access.",
+      "route": "Miao staging → Entry verification → Approved forest programme",
+      "q": "Is state entry permission enough?",
+      "a": "Confirm separate forest permissions, local escorts and route restrictions with the responsible authorities.",
+      "group": 5,
+      "slug": "namdapha-forest-entry-support"
+    },
+    {
+      "name": "Itanagar capital stopover",
+      "place": "itanagar",
+      "summary": "Combine a capital stay and heritage stops before an onward valley transfer.",
+      "route": "Arrival → Museum visit → Ita Fort area → Hotel",
+      "q": "What if the museum is closed?",
+      "a": "Confirm the opening calendar and switch the order of outdoor visits before dispatch.",
+      "group": 5,
+      "slug": "itanagar-capital-stopover"
+    },
+    {
+      "name": "Hornbill Festival agency handling",
+      "place": "kohima",
+      "summary": "Plan Kisama transfers and evening returns for festival groups staying around Kohima.",
+      "route": "Hotel briefing → Venue drop → Agreed evening pickup",
+      "q": "How should a group reunite after performances?",
+      "a": "Agree on a landmark outside crowded areas and give leaders a backup contact before arrival.",
+      "group": 6,
+      "slug": "hornbill-festival-agency-handling"
+    },
+    {
+      "name": "Khonoma conservation village visits",
+      "place": "khonoma",
+      "summary": "Arrange community-guided walks with time for terraced fields and local history.",
+      "route": "Village reception → Guided walk → Hosted meal",
+      "q": "What should guests contribute?",
+      "a": "Confirm community fees, meal arrangements and guide costs before collecting guest payments.",
+      "group": 6,
+      "slug": "khonoma-conservation-village-visits"
+    },
+    {
+      "name": "Dzükou Valley trek transfers",
+      "place": "dzukou-valley",
+      "summary": "Coordinate the approach and return of a trekking party based in Kohima.",
+      "route": "Select trailhead → Guide handover → Return check-in → Vehicle collection",
+      "q": "Can the exit differ from the start?",
+      "a": "Confirm both roadheads with the guide and cost the repositioning before departure.",
+      "group": 6,
+      "slug": "dz-kou-valley-trek-transfers"
+    },
+    {
+      "name": "Mon and Longwa village circuit",
+      "place": "mon",
+      "summary": "Arrange a local escort for village visits near the international boundary.",
+      "route": "Mon stay → Authorised village visit → Return to Mon",
+      "q": "Can an itinerary include crossing the border?",
+      "a": "No border crossing is assumed. Follow local security guidance and remain within permitted areas.",
+      "group": 6,
+      "slug": "mon-and-longwa-village-circuit"
+    },
+    {
+      "name": "Imphal city and market groups",
+      "place": "imphal",
+      "summary": "Check current travel advisories before arranging a guided market and heritage day.",
+      "route": "Local clearance check → Market walk → Museum stop",
+      "q": "When should the programme be deferred?",
+      "a": "Defer if official advice, restrictions or local safety conditions prevent reliable movement.",
+      "group": 6,
+      "slug": "imphal-city-and-market-groups"
+    },
+    {
+      "name": "Loktak Lake local boat visits",
+      "place": "loktak-lake",
+      "summary": "Coordinate lakeside transfers and a community operator subject to access and weather.",
+      "route": "Check local advice → Meet boat operator → Approved lake route",
+      "q": "What must be verified before boarding?",
+      "a": "Confirm a safe landing point, passenger capacity and life jackets for every traveller.",
+      "group": 6,
+      "slug": "loktak-lake-local-boat-visits"
+    },
+    {
+      "name": "Aizawl and Reiek ridge circuit",
+      "place": "reiek",
+      "summary": "Link Aizawl accommodation with a guided hillside outing and local lunch.",
+      "route": "Aizawl → Reiek village → Optional ridge walk → Return",
+      "q": "Can non-walkers join?",
+      "a": "Offer a village-based visit and confirm a sheltered meeting place for the group.",
+      "group": 6,
+      "slug": "aizawl-and-reiek-ridge-circuit"
+    },
+    {
+      "name": "Champhai valley stays",
+      "place": "champhai",
+      "summary": "Plan an overnight valley programme with permitted viewpoints and local hosts.",
+      "route": "Aizawl departure → Champhai stay → Valley visit",
+      "q": "How should border areas be addressed?",
+      "a": "Verify current restrictions and keep the itinerary within approved domestic areas.",
+      "group": 6,
+      "slug": "champhai-valley-stays"
+    },
+    {
+      "name": "Agartala and Neermahal excursion",
+      "place": "neermahal",
+      "summary": "Connect the road transfer to Melaghar with the boat to the lake palace.",
+      "route": "Agartala → Rudrasagar landing → Palace visit → Return",
+      "q": "What if the ferry stops running?",
+      "a": "Treat the palace crossing as conditional and arrange an alternative shore excursion.",
+      "group": 6,
+      "slug": "agartala-and-neermahal-excursion"
+    },
+    {
+      "name": "Unakoti heritage route",
+      "place": "unakoti",
+      "summary": "Plan a rock-carving visit with a local base and enough time for the steps.",
+      "route": "Kailashahar stay → Site entrance → Guided descent → Return",
+      "q": "What should guests know about access?",
+      "a": "Request a current assessment of the stairways and identify an alternative for guests unable to descend.",
+      "group": 6,
+      "slug": "unakoti-heritage-route"
+    },
+    {
+      "name": "Darjeeling hotel net rates",
+      "place": "darjeeling",
+      "summary": "Compare agent room rates by exact category, view and access from the vehicle drop.",
+      "route": "Shortlist neighbourhoods → Match category codes → Check release dates",
+      "q": "What makes two room quotes comparable?",
+      "a": "Match occupancy, meal plan, heating and view category before comparing the nightly totals.",
+      "group": 7,
+      "slug": "darjeeling-hotel-net-rates"
+    },
+    {
+      "name": "Gangtok group room blocks",
+      "place": "gangtok",
+      "summary": "Request enough rooms on shared dates and clarify when provisional space expires.",
+      "route": "Send room matrix → Review availability → Set release reminder",
+      "q": "Is a provisional block confirmed?",
+      "a": "No. Obtain written confirmation of deposit terms and the number of rooms actually secured.",
+      "group": 7,
+      "slug": "gangtok-group-room-blocks"
+    },
+    {
+      "name": "Shillong peak weekend inventory",
+      "place": "shillong",
+      "summary": "Check event dates and minimum stays before offering a short weekend package.",
+      "route": "Check city calendar → Compare stay rules → Agree fallback area",
+      "q": "What if the hotel requires two nights?",
+      "a": "Compare the total stay cost with another property that accepts the requested dates.",
+      "group": 7,
+      "slug": "shillong-peak-weekend-inventory"
+    },
+    {
+      "name": "Kaziranga lodge meal contracts",
+      "place": "kaziranga",
+      "summary": "Align meal service with early jeep departures and late group arrivals.",
+      "route": "Send safari schedule → Request packed meals → Confirm service times",
+      "q": "Can a missed breakfast be carried forward?",
+      "a": "Ask the lodge to approve a packed alternative before the kitchen cutoff.",
+      "group": 7,
+      "slug": "kaziranga-lodge-meal-contracts"
+    },
+    {
+      "name": "Lachung winter room specifications",
+      "place": "lachung-yumthang",
+      "summary": "Confirm heating type, operating hours and backup arrangements for cold nights.",
+      "route": "Check room facilities → Price supplements → Review road closure terms",
+      "q": "What does heated room mean?",
+      "a": "Ask whether heating is central or portable, which hours are covered and whether electricity has a backup.",
+      "group": 7,
+      "slug": "lachung-winter-room-specifications"
+    },
+    {
+      "name": "Kalimpong boutique hotel buyout",
+      "place": "kalimpong",
+      "summary": "Scope exclusive use for a private group while identifying shared facilities.",
+      "route": "Count usable rooms → Define exclusive spaces → Confirm public access",
+      "q": "Does a buyout include the restaurant?",
+      "a": "Only when listed in the contract. Confirm private dining and any minimum spend separately.",
+      "group": 7,
+      "slug": "kalimpong-boutique-hotel-buyout"
+    },
+    {
+      "name": "Darjeeling family bedding contracts",
+      "place": "darjeeling",
+      "summary": "Separate twin rooms, extra beds and child sharing in an agency rooming list.",
+      "route": "Collect ages → Confirm bed types → Reconcile occupancy charges",
+      "q": "What can cause a rate mismatch?",
+      "a": "Child age bands and extra mattress rules differ by property. Confirm them for the travel dates.",
+      "group": 7,
+      "slug": "darjeeling-family-bedding-contracts"
+    },
+    {
+      "name": "Guwahati late checkout groups",
+      "place": "guwahati",
+      "summary": "Reserve luggage storage and a limited number of day rooms before evening departures.",
+      "route": "Confirm flight waves → Allocate day rooms → Schedule final pickups",
+      "q": "Is late checkout automatic?",
+      "a": "No. Request the exact extension time and cost or book a separate day-use room.",
+      "group": 7,
+      "slug": "guwahati-late-checkout-groups"
+    },
+    {
+      "name": "Tawang driver accommodation",
+      "place": "tawang",
+      "summary": "Include driver stays and meals when comparing multi-night vehicle contracts.",
+      "route": "Review night halts → Check parking → Confirm driver facilities",
+      "q": "What if the guest hotel lacks driver rooms?",
+      "a": "Arrange a separate nearby stay and record the cost outside the guest room allocation.",
+      "group": 7,
+      "slug": "tawang-driver-accommodation"
+    },
+    {
+      "name": "Pelling view room allocation",
+      "place": "pelling",
+      "summary": "Allocate mountain-facing rooms fairly across mixed guest categories.",
+      "route": "Request floor plan → Match party needs → Document room types",
+      "q": "Can mountain visibility be guaranteed?",
+      "a": "A room orientation can be confirmed in writing. Cloud and visibility remain weather dependent.",
+      "group": 7,
+      "slug": "pelling-view-room-allocation"
+    },
+    {
+      "name": "Guwahati conference arrivals",
+      "place": "guwahati",
+      "summary": "Build a movement plan for delegates arriving in several flight waves.",
+      "route": "Arrival desk → Batch transfers → Hotel registration",
+      "q": "How are late delegates tracked?",
+      "a": "Appoint one dispatcher to update the movement list and notify the registration team of changes.",
+      "group": 8,
+      "slug": "guwahati-conference-arrivals"
+    },
+    {
+      "name": "Shillong incentive group excursions",
+      "place": "shillong",
+      "summary": "Design parallel outings for active guests and delegates who prefer light sightseeing.",
+      "route": "Brief group leaders → Split by activity → Rejoin for dinner",
+      "q": "How should the organiser compare options?",
+      "a": "Cost each activity by minimum group size and specify the latest switch date.",
+      "group": 8,
+      "slug": "shillong-incentive-group-excursions"
+    },
+    {
+      "name": "Darjeeling wedding guest shuttles",
+      "place": "darjeeling",
+      "summary": "Coordinate hotel-to-venue movements where larger vehicles cannot reach the entrance.",
+      "route": "Hotel dispatch → Shuttle interchange → Venue welcome → Return waves",
+      "q": "How can late departures be covered?",
+      "a": "Reserve a final standby vehicle and agree on the hours included before the event.",
+      "group": 8,
+      "slug": "darjeeling-wedding-guest-shuttles"
+    },
+    {
+      "name": "Gangtok board retreat logistics",
+      "place": "gangtok",
+      "summary": "Protect meeting time with short transfers and an independent plan for accompanying guests.",
+      "route": "Airport transfers → Meeting day → Optional city programme",
+      "q": "What equipment needs a backup?",
+      "a": "Check projector inputs, power and alternative internet arrangements with the venue before arrival.",
+      "group": 8,
+      "slug": "gangtok-board-retreat-logistics"
+    },
+    {
+      "name": "Kaziranga corporate wildlife groups",
+      "place": "kaziranga",
+      "summary": "Rotate small safari groups around a shared workshop without exceeding vehicle limits.",
+      "route": "Workshop briefing → Staggered safari slots → Team dinner",
+      "q": "What if all delegates cannot enter together?",
+      "a": "Confirm separate slots and a parallel lodge activity before announcing a single group departure.",
+      "group": 8,
+      "slug": "kaziranga-corporate-wildlife-groups"
+    },
+    {
+      "name": "Assam riverfront event transfers",
+      "place": "guwahati",
+      "summary": "Plan the last road segment and venue handover for an evening by the Brahmaputra.",
+      "route": "Stagger hotel pickups → Venue entry desk → Post-event cars",
+      "q": "How should river conditions affect the plan?",
+      "a": "Confirm a land-based venue alternative for programmes dependent on a vessel or landing.",
+      "group": 8,
+      "slug": "assam-riverfront-event-transfers"
+    },
+    {
+      "name": "Kalimpong educational field trips",
+      "place": "kalimpong",
+      "summary": "Prepare learning visits with teacher-led groups, meal counts and attendance checks.",
+      "route": "School briefing → Host visit → Lunch register → Return count",
+      "q": "Who should hold emergency details?",
+      "a": "The appointed school lead should retain confidential information and share only what suppliers need.",
+      "group": 8,
+      "slug": "kalimpong-educational-field-trips"
+    },
+    {
+      "name": "Meghalaya film crew transport",
+      "place": "cherrapunji",
+      "summary": "Separate passenger movement from equipment loads for a location production.",
+      "route": "Recce → Equipment drop → Crew shuttle → Wrap collection",
+      "q": "Does transport include filming permission?",
+      "a": "No. Location consent, filming permissions and any drone approvals must be arranged independently.",
+      "group": 8,
+      "slug": "meghalaya-film-crew-transport"
+    },
+    {
+      "name": "Sikkim cycling team support",
+      "place": "gangtok",
+      "summary": "Plan luggage transfers, rider pickup points and mechanical support between approved stages.",
+      "route": "Bike check → Support vehicle dispatch → Regroup → Hotel delivery",
+      "q": "What should the vehicle carry?",
+      "a": "Specify bike dimensions, racks, spare capacity and luggage before selecting the vehicle.",
+      "group": 8,
+      "slug": "sikkim-cycling-team-support"
+    },
+    {
+      "name": "Northeast multi-city coach planning",
+      "place": "guwahati",
+      "summary": "Compare long-distance coach movements with smaller vehicles for narrow hill approaches.",
+      "route": "Review coach route → Mark vehicle changes → Reconcile luggage",
+      "q": "How are changeovers costed?",
+      "a": "List each feeder vehicle and the coach waiting time so neither is hidden in a per-seat rate.",
+      "group": 8,
+      "slug": "northeast-multi-city-coach-planning"
+    },
+    {
+      "name": "White-label guest reception",
+      "place": "darjeeling",
+      "summary": "Coordinate a welcome under the selling agency’s name at the agreed arrival point.",
+      "route": "Approve placard → Brief representative → Notify agency after meeting",
+      "q": "Which brand appears on the sign?",
+      "a": "Agree on the authorised agency name and a group reference without exposing unnecessary personal information.",
+      "group": 9,
+      "slug": "white-label-guest-reception"
+    },
+    {
+      "name": "B2B itinerary costing",
+      "place": "gangtok",
+      "summary": "Request a net land quote with separate fixed and passenger-based costs.",
+      "route": "List sectors → Separate shared costs → Compare headcount scenarios",
+      "q": "Which costs change with group size?",
+      "a": "Vehicle hire may stay fixed within capacity while meals and admissions usually change per traveller.",
+      "group": 9,
+      "slug": "b2b-itinerary-costing"
+    },
+    {
+      "name": "Sikkim permit document coordination",
+      "place": "gangtok",
+      "summary": "Screen route eligibility and document deadlines before quoting restricted-area visits.",
+      "route": "Identify route → Check official requirements → Agree secure submission",
+      "q": "Should identity documents go in the first enquiry?",
+      "a": "No. Start with nationality and route details and request a secure channel if documents are required.",
+      "group": 9,
+      "slug": "sikkim-permit-document-coordination"
+    },
+    {
+      "name": "Arunachal entry permit planning",
+      "place": "itanagar",
+      "summary": "Separate entry requirements by nationality, itinerary and point of arrival.",
+      "route": "Check traveller category → Confirm route → Verify documents before dispatch",
+      "q": "Does approval cover every location?",
+      "a": "Check the authorised area and validity period. Additional local restrictions can apply.",
+      "group": 9,
+      "slug": "arunachal-entry-permit-planning"
+    },
+    {
+      "name": "Multilingual guide allocation",
+      "place": "shillong",
+      "summary": "Match language, subject expertise and group size to a guide request.",
+      "route": "Share language needs → Confirm specialism → Agree meeting point",
+      "q": "Can one guide cover two language groups?",
+      "a": "Check the time needed for interpretation and request separate guides for parallel visits.",
+      "group": 9,
+      "slug": "multilingual-guide-allocation"
+    },
+    {
+      "name": "Northeast hotel voucher control",
+      "place": "guwahati",
+      "summary": "Reconcile hotel names, stay dates and inclusions before guest vouchers are issued.",
+      "route": "Match confirmations → Remove internal rates → Check final voucher",
+      "q": "Which details belong on the guest copy?",
+      "a": "Show confirmed services and support contacts while keeping confidential agency rates on the trade copy.",
+      "group": 9,
+      "slug": "northeast-hotel-voucher-control"
+    },
+    {
+      "name": "Hill road disruption planning",
+      "place": "darjeeling",
+      "summary": "Prepare alternate stops and approval limits for closures on the hill approach.",
+      "route": "Check official updates → Pause dispatch if unsafe → Seek written changes",
+      "q": "Who approves a replacement hotel?",
+      "a": "Name a duty contact and set a spending limit for emergency accommodation before departure.",
+      "group": 9,
+      "slug": "hill-road-disruption-planning"
+    },
+    {
+      "name": "Split arrival family reunions",
+      "place": "shillong",
+      "summary": "Bring guests arriving by air and rail together without holding every vehicle.",
+      "route": "Create arrival groups → Assign pickup leads → Meet at the hotel",
+      "q": "How should missing passengers be handled?",
+      "a": "Agree on a check-in method and a cutoff for each group before releasing the vehicle.",
+      "group": 9,
+      "slug": "split-arrival-family-reunions"
+    },
+    {
+      "name": "Cross-state vehicle handovers",
+      "place": "gangtok",
+      "summary": "Coordinate drivers and luggage when a route requires two different vehicles.",
+      "route": "Agree meeting point → Verify vehicle contacts → Count bags at transfer",
+      "q": "What prevents guests being stranded?",
+      "a": "Require the receiving driver to confirm arrival before the first driver leaves.",
+      "group": 9,
+      "slug": "cross-state-vehicle-handovers"
+    },
+    {
+      "name": "Post-tour supplier reconciliation",
+      "place": "guwahati",
+      "summary": "Review additional kilometres, changed room counts and guest-paid extras with the selling agency.",
+      "route": "Collect service records → Match signed changes → Review final statement",
+      "q": "What evidence supports additional costs?",
+      "a": "Ask for dated approvals, supplier receipts and vehicle logs before passing a charge to the client.",
+      "group": 9,
+      "slug": "post-tour-supplier-reconciliation"
+    }
+  ]
+}
