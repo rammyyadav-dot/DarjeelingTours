@@ -901,3 +901,17 @@ details.dayplan:hover, details.dayplan[open] { box-shadow: none; transform: none
   .pill { padding-inline: 16px }
 }
 @media (min-width: 1101px) and (max-width: 1230px) { .wa-ico.srch { display: none } }
+
+/* mobile menu drawer polish */
+body.menu-open .wa { display: none }
+.drawer summary { line-height: 1.2; min-height: 56px }
+.drawer summary::-webkit-details-marker { display: none }
+.dhead { align-items: center; min-height: 44px }
+.dhead small { font-size: 12px; opacity: .7 }
+.dlinks { gap: 8px }
+.dlinks a { min-height: 44px }
+.drawer .pill.ghost { margin-top: 12px; background: transparent; color: var(--ink); border: 1px solid var(--ice); box-shadow: none; justify-content: center; gap: 8px }
+.drawer .pill.ghost:hover { background: var(--ice); transform: none }
+.drawer { padding-bottom: calc(40px + env(safe-area-inset-bottom)); overscroll-behavior: contain }
+.drawer summary { padding: 8px 0 }
+.drawer summary > svg { margin: 0 4px 0 0; flex: none }

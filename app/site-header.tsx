@@ -23,7 +23,23 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
     document.addEventListener("keydown", esc); document.addEventListener("mousedown", out)
     return () => { document.removeEventListener("keydown", esc); document.removeEventListener("mousedown", out) }
   }, [])
-  useEffect(() => { document.body.style.overflow = drawer ? "hidden" : "" }, [drawer])
+  const burger = useRef<HTMLButtonElement>(null)
+  const panel = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    document.body.style.overflow = drawer ? "hidden" : ""
+    document.body.classList.toggle("menu-open", drawer)
+    if (drawer) panel.current?.querySelector<HTMLElement>("summary, a")?.focus()
+    return () => { document.body.classList.remove("menu-open") }
+  }, [drawer])
+  useEffect(() => { setDrawer(false) }, [path])
+  // Keep Tab inside the open menu; the burger stays reachable as the close control.
+  const trap = (e: React.KeyboardEvent) => {
+    if (e.key !== "Tab" || !panel.current) return
+    const items = [burger.current, ...panel.current.querySelectorAll<HTMLElement>("summary, a[href], button")].filter((x): x is HTMLElement => !!x && x.offsetParent !== null)
+    const first = items[0], last = items[items.length - 1]
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+  }
 
   const cur = (href: string, prefix = false) => (prefix ? path.startsWith(href) : path === href) ? "page" : undefined
   // Hover previews a menu; a click pins it open; a second click closes it.
@@ -84,13 +100,13 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
         <a className="pill" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Plan My Trip <ArrowUpRight size={17}/></a>
       </nav>
 
-      <button type="button" className="burger" aria-label={drawer ? "Close menu" : "Open menu"} aria-expanded={drawer} aria-controls="drawer" onClick={() => setDrawer(d => !d)}>
+      <button type="button" ref={burger} className="burger" aria-label={drawer ? "Close menu" : "Open menu"} aria-expanded={drawer} aria-controls="drawer" onClick={() => setDrawer(d => !d)}>
         {drawer ? <X size={24}/> : <Menu size={24}/>}</button>
     </header>
 
-    <div id="drawer" className="drawer" hidden={!drawer}>
+    <div id="drawer" ref={panel} className="drawer" role="dialog" aria-label="Site menu" hidden={!drawer} onKeyDown={trap}>
       <details><summary>Destinations <ChevronDown size={16}/></summary>
-        {nav.states.map(s => <div key={s.name} className="dsec"><a className="dhead" href={`/destinations?state=${enc(s.name)}`}>{s.name} <small>{s.count}</small></a>
+        {nav.states.map(s => <div key={s.name} className="dsec"><a className="dhead" href={`/destinations?state=${enc(s.name)}`}>{s.name} <small>{s.count} places</small></a>
           <div className="dlinks">{s.items.map(i => <a key={i.slug} href={`/destinations/${i.slug}`}>{i.name}</a>)}</div></div>)}
         <a className="dall" href="/destinations">All {nav.total} destinations →</a>
       </details>
@@ -98,11 +114,13 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       <a className="dplain" href="/#experiences">Experiences</a>
       <a className="dplain" href="/guides/luxury-hotels-in-darjeeling">Luxury Stays</a>
       <a className="dplain" href="/guides">Travel Guides</a>
+      <a className="dplain" href="/destinations#search"><Search size={20}/>&nbsp;Search destinations</a>
       <a className="dplain" href="/about">About</a>
       <div className="cur drawer-cur" role="group" aria-label="Currency">
         {(["INR", "USD"] as const).map(c => <button key={c} type="button" aria-pressed={currency === c} className={currency === c ? "on" : ""} onClick={() => setCurrency(c)}>{c === "INR" ? "INR ₹" : "USD $"}</button>)}
       </div>
       <a className="pill" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Plan My Trip <ArrowUpRight size={17}/></a>
+      <a className="pill ghost" href="tel:+919172712982"><Phone size={17}/> Call +91 91727 12982</a>
       <a className="dplain wa-line" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>WhatsApp Concierge</a>
       <p className="dcontact"><a href="tel:+919172712982">+91 91727 12982</a> · <a href="mailto:sales@darjeelingtours.in">sales@darjeelingtours.in</a></p>
     </div>
