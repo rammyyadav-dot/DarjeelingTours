@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react"
 import { usePathname } from "next/navigation"
 import { wa, WA_GENERAL } from "@/lib/whatsapp"
-import { ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, Phone, X, MountainSnow } from "lucide-react"
+import { ArrowUpRight, ChevronDown, Mail, Menu, MessageCircle, Phone, Search, X, MountainSnow } from "lucide-react"
 import type { NavData } from "@/lib/nav"
 import { useStore } from "./home/store"
 
@@ -78,7 +78,8 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div className="cur" role="group" aria-label="Currency">
             {(["INR", "USD"] as const).map(c => <button key={c} type="button" aria-pressed={currency === c} className={currency === c ? "on" : ""} onClick={() => setCurrency(c)}>{c === "INR" ? "INR ₹" : "USD $"}</button>)}
           </div>
-          <a className="wa-ico" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Concierge" title="WhatsApp Concierge"><MessageCircle size={20}/></a>
+          <a className="wa-ico srch" href="/destinations#search" aria-label="Search destinations" title="Search destinations"><Search size={19}/></a>
+          <a className="wa-ico" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer" aria-label="Chat with a specialist on WhatsApp" title="Chat with a specialist"><MessageCircle size={20}/></a>
         </span>
         <a className="pill" href={wa(WA_GENERAL)} target="_blank" rel="noopener noreferrer">Plan My Trip <ArrowUpRight size={17}/></a>
       </nav>

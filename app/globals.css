@@ -883,3 +883,21 @@ details.dayplan:hover, details.dayplan[open] { box-shadow: none; transform: none
 .dayplan ol { margin: 0 0 14px; padding-left: 1.2em; display: grid; gap: 8px; line-height: 1.55 }
 /* Keep the additional holiday collection navigation comfortable on desktop. */
 @media (min-width: 1101px) and (max-width: 1440px) { nav.primary { gap: 17px; } }
+
+/* header: one-line nav items, steady three-zone layout (brand | nav | actions) */
+.brand, nav.primary > a, .navbtn, .pill, .cur button { white-space: nowrap; flex-shrink: 0 }
+.pill { padding-inline: 22px; transition: transform .25s var(--ease), box-shadow .25s }
+.pill:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -12px rgb(37 99 235 / .6) }
+.wa-ico.srch { color: var(--ink) }
+.wa-ico.srch:hover { background: var(--ice) }
+@media (min-width: 1101px) and (max-width: 1360px) {
+  header { gap: 14px; padding-inline: 3% }
+  nav.primary { gap: 14px; font-size: 13.5px; letter-spacing: 0 }
+  .brand { font-size: 18px; gap: 6px }
+  .brand svg { width: 24px; height: 24px }
+  .hact { gap: 6px }
+  .cur button { padding: 0 9px }
+  .wa-ico { width: 40px; height: 40px }
+  .pill { padding-inline: 16px }
+}
+@media (min-width: 1101px) and (max-width: 1230px) { .wa-ico.srch { display: none } }

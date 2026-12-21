@@ -17,6 +17,7 @@ export default function Explorer({ items, states, interests }: { items: Item[]; 
   const [interest, setInterest] = useState("")
   const [dur, setDur] = useState("")
 
+  useEffect(() => { if (location.hash === "#search") document.getElementById("dest-search")?.focus({ preventScroll: false }) }, [])
   useEffect(() => {
     const p = new URLSearchParams(location.search)
     const s = p.get("state"), i = p.get("interest"), u = p.get("days"), t = p.get("q")
@@ -54,7 +55,7 @@ export default function Explorer({ items, states, interests }: { items: Item[]; 
   return <div>
     <div className="filters" role="search">
       <label className="searchbox"><Search size={18}/><span className="sr">Search destinations</span>
-        <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search places or interests"/></label>
+        <input id="dest-search" type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search places or interests"/></label>
 
       <fieldset><legend>State</legend><div className="chips">
         {chip(!state, "All", () => setState(""))}
