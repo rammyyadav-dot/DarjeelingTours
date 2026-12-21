@@ -9,7 +9,7 @@ import { AK } from "@/lib/assam-data"
 import { SK } from "@/lib/sikkim-data"
 import { INTL } from "@/lib/international-data"
 import { THINGS } from "@/lib/things"
-import { packageCatalogue, packagePath } from "@/lib/packages-catalogue"
+import { allHolidayProducts, packagePath } from "@/lib/packages-catalogue"
 import lastmod from "@/lib/lastmod.json"
 
 export const dynamic = "force-static"
@@ -21,7 +21,7 @@ export default function sitemap() {
   return [
     entry("/", "home"), entry("/about", "about"), entry("/contact", "contact"),
     entry("/destinations", "destinations"), ...DESTINATIONS.map(d => entry(`/destinations/${d.slug}`, "destination")),
-    entry("/packages", "holidayCollection"), ...packageCatalogue.map(p => entry(packagePath(p), "holidayCollection")),
+    entry("/packages", "holidayCollection"), entry("/packages/south-india", "southHolidays"), ...allHolidayProducts.map(p => entry(packagePath(p), p.origin ? "southHolidays" : "holidayCollection")),
     entry("/holidays", "holidays"), ...holidays.map(h => entry(h.path, "holidays")),
     entry("/guides", "guides"), entry("/northeast-india-tour-packages", "packages"),
     ...INTENT_PAGES.map(p => entry(`/${p.slug}`, "intents")),
