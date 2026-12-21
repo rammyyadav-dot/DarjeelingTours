@@ -49,6 +49,12 @@ export const sections = {
     heading: "About our team", label: "Travel planning & agency partnerships",
     tags: ["Darjeeling Tours", "Travel partnerships", "Ground handling"],
   },
+  "darjeeling-sikkim-tour-packages": {
+    title: "Darjeeling & Sikkim Tour Packages: 11 Sample Routes",
+    description: "Eleven Darjeeling, Gangtok, Pelling and North Sikkim routes with day-by-day plans, permit notes and departures from Indian cities. Ask for a written quote.",
+    heading: "Darjeeling & Sikkim tour packages", label: "11 sample routes with day-by-day plans",
+    tags: ["Darjeeling Sikkim tour packages", "Darjeeling Gangtok tour package", "Sikkim tour package", "North Sikkim tour package"],
+  },
   "northeast-india-tour-packages": {
     title: "Northeast India Tour Packages: Themes, Seasons & FAQs",
     description: "Plan Northeast India by theme: offbeat, wildlife, luxury, family or honeymoon. See the best months, gateway airports, permits and answers to common questions.",

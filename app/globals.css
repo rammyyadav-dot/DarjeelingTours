@@ -871,3 +871,13 @@ details.faq:hover,details.faq[open]{box-shadow:none;transform:none;border-color:
 @media (max-width: 800px) and (prefers-reduced-motion: no-preference) {
   .hub-grid, .pk-grid, .exp-row { scroll-behavior: smooth; overscroll-behavior-x: contain }
 }
+
+/* package route cards: day-by-day disclosure */
+details.dayplan { margin: 6px 0 12px; background: none; box-shadow: none; transform: none; border-radius: 0; padding: 0; border: 0; border-top: 1px solid var(--mist); border-bottom: 1px solid var(--mist) }
+details.dayplan:hover, details.dayplan[open] { box-shadow: none; transform: none }
+.rt-places { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: 14px; color: var(--ink); text-align: left }
+.dayplan summary { cursor: pointer; padding: 12px 0; min-height: 44px; display: flex; align-items: center; justify-content: space-between; font-weight: 600; color: var(--ink); list-style: none }
+.dayplan summary::-webkit-details-marker { display: none }
+.dayplan summary::after { content: "+"; font-size: 1.4rem; color: var(--accent); line-height: 1 }
+.dayplan[open] summary::after { content: "\2212" }
+.dayplan ol { margin: 0 0 14px; padding-left: 1.2em; display: grid; gap: 8px; line-height: 1.55 }

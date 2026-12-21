@@ -21,7 +21,7 @@ export default function sitemap() {
     entry("/", "home"), entry("/about", "about"), entry("/contact", "contact"),
     entry("/destinations", "destinations"), ...DESTINATIONS.map(d => entry(`/destinations/${d.slug}`, "destination")),
     entry("/holidays", "holidays"), ...holidays.map(h => entry(h.path, "holidays")),
-    entry("/guides", "guides"), entry("/northeast-india-tour-packages", "packages"),
+    entry("/guides", "guides"), entry("/northeast-india-tour-packages", "packages"), entry("/darjeeling-sikkim-tour-packages", "packages"),
     ...INTENT_PAGES.map(p => entry(`/${p.slug}`, "intents")),
     ...GUIDES.map(g => entry(`/guides/${g.slug}`, "guides")),
     entry("/places-to-visit-in-north-east-india", "things"), ...THINGS.map(d => entry(`/things-to-do/${d.slug}`, "things")),
