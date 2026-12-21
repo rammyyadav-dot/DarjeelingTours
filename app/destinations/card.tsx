@@ -1,3 +1,4 @@
+import { srcSet, SIZES } from "@/lib/images"
 import { ArrowUpRight, Clock, MapPin } from "lucide-react"
 
 export type CardData = {
@@ -8,7 +9,7 @@ export type CardData = {
 export default function Card({ d, eager }: { d: CardData; eager?: boolean }) {
   return <a className="dcard" href={`/destinations/${d.slug}`}>
     <div className="shot">
-      <img src={d.src} alt={d.alt} width={800} height={600} loading={eager ? "eager" : "lazy"}/>
+      <img src={d.src} srcSet={srcSet(d.src)} sizes={SIZES.card} alt={d.alt} width={800} height={600} loading={eager ? "eager" : "lazy"}/>
       <span className="chip"><Clock size={13}/>{d.days === 1 ? "1 day" : `${d.days} days`}</span>
     </div>
     <div className="dbody">

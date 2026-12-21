@@ -1,3 +1,4 @@
+import { srcSet, SIZES } from "@/lib/images"
 import Quote from "../quote"
 import { wa } from "@/lib/whatsapp"
 import { notFound } from "next/navigation"
@@ -44,7 +45,7 @@ export default async function Trip({params}: Props) {
   return <main id="content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify([schema,crumbs,faq]).replace(/</g,"\\u003c")}}/>
     <div className="page-hero holiday">
-      <img src={hero.src} alt={hero.alt} fetchPriority="high"/>
+      <img src={hero.src} srcSet={srcSet(hero.src)} sizes={SIZES.hero} alt={hero.alt} fetchPriority="high"/>
       <div className="hero-shade"/>
       <div className="hero-copy">
         <a className="crumbs" href={"/holidays?city="+encodeURIComponent(h.city)}>← Holidays from {h.city}</a>

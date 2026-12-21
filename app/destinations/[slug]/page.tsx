@@ -1,3 +1,4 @@
+import { srcSet, SIZES } from "@/lib/images"
 import { guideMetadata } from "@/lib/metadata"
 import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
@@ -40,7 +41,7 @@ export default async function Destination({ params }: { params: Promise<{ slug: 
         .map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item }))
     }]).replace(/</g, "\\u003c") }}/>
     <div className="page-hero tall">
-      <img src={hero.src} width={2000} height={1333} alt={hero.alt} fetchPriority="high"/>
+      <img src={hero.src} srcSet={srcSet(hero.src)} sizes={SIZES.hero} width={2000} height={1333} alt={hero.alt} fetchPriority="high"/>
       <div className="hero-shade"/>
       <div className="hero-copy">
         <nav aria-label="Breadcrumb" className="crumbs"><a href="/destinations">Destinations</a><span>/</span><a href={`/destinations?state=${encodeURIComponent(d.state)}`}>{d.state}</a></nav>

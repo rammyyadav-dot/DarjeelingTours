@@ -1,4 +1,5 @@
 "use client"
+import { srcSet, SIZES } from "@/lib/images"
 
 import { useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
@@ -33,7 +34,7 @@ export default function Regions() {
         {list.map((r, i) => { const ph = regionPhoto(r, 800); const on = circuit.includes(r.state)
           return <motion.article key={r.state} layout className="rcard" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: "some" }}
             exit={{ opacity: 0, scale: .96 }} transition={{ delay: i * 0.06 }}>
-            <img src={ph.src} alt={ph.alt} width={800} height={600} loading="lazy"/>
+            <img src={ph.src} srcSet={srcSet(ph.src)} sizes={SIZES.rail} alt={ph.alt} width={800} height={600} loading="lazy"/>
             <div className="scrim"/>
             <span className="season"><CalendarDays size={13}/>{r.season}</span>
             <div className="rbody">

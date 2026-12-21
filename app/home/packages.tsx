@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { ArrowRight, Heart, MapPin, X } from "lucide-react"
 import { PACKAGES, PACKAGE_TABS, MONTHS, money, regionOf, type Pkg } from "@/lib/home-data"
-import { POOLS, photo } from "@/lib/images"
+import { POOLS, photo, srcSet, SIZES } from "@/lib/images"
 import { useStore } from "./store"
 
 const shot = (p: Pkg, i: number, w = 800) => { const [st, k] = p.imgs[i]; const pool = POOLS[st]; const it = pool[k % pool.length]; return { src: photo(it.id, w), alt: it.alt } }
@@ -24,7 +24,7 @@ function PkgCard({ p, i, month }: { p: Pkg; i: number; month: number | null }) {
   return <motion.article layout className="pcard" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: "some" }} exit={{ opacity: 0, scale: .96 }} transition={{ delay: (i % 4) * 0.06 }}
     onMouseEnter={start} onMouseLeave={() => { stop(); setIdx(0) }}>
     <div className="pshot">
-      <AnimatePresence initial={false}><motion.img key={idx} src={cur.src} alt={idx === 0 ? cur.alt : ""} width={800} height={600} loading="lazy"
+      <AnimatePresence initial={false}><motion.img key={idx} src={cur.src} srcSet={srcSet(cur.src)} sizes={SIZES.rail} alt={idx === 0 ? cur.alt : ""} width={800} height={600} loading="lazy"
         initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: .5 }}/></AnimatePresence>
       <div className="scrim"/>
       <span className="pbadge">{p.badge}</span>

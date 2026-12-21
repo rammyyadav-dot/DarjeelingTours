@@ -81,3 +81,19 @@ export const POOLS: Record<string, { id: string; alt: string }[]> = {
 }
 
 export const photo = (id: string, w: number) => `https://images.unsplash.com/photo-${id}?w=${w}&q=70&auto=format&fit=crop`
+
+const SRCSET_WIDTHS = [320, 480, 640, 800, 1200, 1600, 2000]
+/** Responsive srcset for an Unsplash URL built by `photo()`: same photo at several widths, never above the base width. */
+export function srcSet(src: string) {
+  const m = src.match(/[?&]w=(\d+)/)
+  if (!m) return undefined
+  const max = Number(m[1])
+  const ws = SRCSET_WIDTHS.filter(w => w <= max)
+  if (!ws.includes(max)) ws.push(max)
+  return ws.map(w => `${src.replace(/([?&]w=)\d+/, "$1" + w)} ${w}w`).join(", ")
+}
+export const SIZES = {
+  card: "(max-width: 640px) 320px, (max-width: 1100px) 45vw, 400px",
+  rail: "(max-width: 800px) 82vw, (max-width: 1200px) 50vw, 33vw",
+  hero: "100vw",
+}
