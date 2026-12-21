@@ -9,13 +9,14 @@ import { AK } from "@/lib/assam-data"
 import { SK } from "@/lib/sikkim-data"
 import { INTL } from "@/lib/international-data"
 import { GUIDES } from "@/lib/guides-data"
+import { packageCatalogue, packageShareKey } from "@/lib/packages-catalogue"
 import { card } from "../card"
 import sharp from "sharp"
 
 export const dynamic = "force-static"
 export const dynamicParams = false
 export const generateStaticParams = () =>
-  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey)].map(key => ({ file: key + ".jpg" }))
+  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey), ...packageCatalogue.map(packageShareKey)].map(key => ({ file: key + ".jpg" }))
 
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const key = (await params).file.replace(/\.jpg$/, "")
@@ -27,8 +28,10 @@ export async function GET(_: Request, { params }: { params: Promise<{ file: stri
   const a = AK.find(x => akShareKey(x) === key)
   const m = TM.find(x => tmShareKey(x) === key)
   const i = INTL.find(x => intlShareKey(x) === key)
+  const pkg = packageCatalogue.find(p => packageShareKey(p) === key)
   const trade = records.find(s => "dmc-"+s.slug === key)
   const info = trade ? {heading: "B2B ground handling", label: trade.name}
+    : pkg ? { heading: pkg.name, label: pkg.region + "  /  " + pkg.days + " days" }
     : t ? { heading: "Things to do in " + t.name, label: t.state + "  /  Travel guide" }
     : k ? { heading: k.name, label: "From " + k.origin + "  /  " + k.duration }
     : a ? { heading: a.name, label: "From " + a.origin + "  /  " + a.duration }
