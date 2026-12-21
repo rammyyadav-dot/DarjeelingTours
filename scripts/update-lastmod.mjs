@@ -12,6 +12,8 @@ const GROUPS = {
   destinations: ["app/destinations/page.tsx"],
   destination: ["app/destinations/[slug]", "lib/destinations.ts", "lib/data", "lib/images.ts"],
   guides: ["lib/guides-data.ts", "lib/guides.ts", "app/guides"],
+  southHolidays: ["app/packages", "lib/south-holidays.ts", "lib/south-holiday-selections.json"],
+  holidayCollection: ["app/packages", "lib/packages-catalogue.json", "lib/packages-catalogue.ts"],
   holidays: ["lib/holidays.json", "lib/holidays.ts", "app/holidays"],
   packages: ["app/northeast-india-tour-packages", "app/darjeeling-sikkim-tour-packages", "lib/home-data.ts"],
   things: ["lib/things.ts", "lib/destinations.ts", "lib/data", "app/things-to-do", "app/places-to-visit-in-north-east-india"],

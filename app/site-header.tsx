@@ -70,6 +70,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div id="m-dest" className="mega" hidden={open !== "dest"}>{destMenu}
             <div className="mfoot"><a href="/destinations">Browse all {nav.total} destinations <ArrowUpRight size={15}/></a></div></div>
         </div>
+        <a href="/packages" aria-current={cur("/packages", true)}>Holiday Packages</a>
         <a href="/#experiences">Experiences</a>
         <a href="/guides/luxury-hotels-in-darjeeling">Luxury Stays</a>
         <a href="/guides" aria-current={cur("/guides", true)}>Travel Guides</a>
@@ -92,6 +93,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <div className="dlinks">{s.items.map(i => <a key={i.slug} href={`/destinations/${i.slug}`}>{i.name}</a>)}</div></div>)}
         <a className="dall" href="/destinations">All {nav.total} destinations →</a>
       </details>
+      <a className="dplain" href="/packages">Holiday Packages</a>
       <a className="dplain" href="/#experiences">Experiences</a>
       <a className="dplain" href="/guides/luxury-hotels-in-darjeeling">Luxury Stays</a>
       <a className="dplain" href="/guides">Travel Guides</a>
