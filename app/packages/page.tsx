@@ -1,0 +1,23 @@
+import Catalogue from "./catalogue"
+import { sectionMetadata } from "@/lib/metadata"
+import { packagePhotos,packageCatalogue } from "@/lib/packages-catalogue"
+import { srcSet } from "@/lib/images"
+import { ArrowDown, ArrowUpRight, Compass, MapPin, CalendarDays } from "lucide-react"
+import "./packages.css"
+
+export const metadata=sectionMetadata("holiday-collection")
+export default function PackagesPage(){
+  const hero=packagePhotos(packageCatalogue[2],2000)[0]
+  return <main id="content" className="package-collection">
+    <section className="pcat-hero">
+      {hero&&<img src={hero.src} srcSet={srcSet(hero.src)} sizes="100vw" alt={hero.alt} fetchPriority="high" width={2000} height={850}/>}
+      <div className="pcat-hero-copy"><span className="pcat-eyebrow">Tailor-made holidays · India</span><h1>Go where the hills call.</h1><p>100 original journeys across Darjeeling, Sikkim, Assam, Meghalaya and Arunachal. Find the right itinerary, then make it yours.</p><a className="pill" href="#browse">Explore holiday packages <ArrowDown size={17}/></a></div>
+    </section>
+    <section className="pcat-wrap">
+      <div className="pcat-facts"><div><Compass size={22}/><b>100 curated trips</b><span>Five destination collections</span></div><div><MapPin size={22}/><b>100 departure cities</b><span>Gujarat, Maharashtra & beyond</span></div><div><CalendarDays size={22}/><b>Flexible dates</b><span>Private, family and group quotes</span></div></div>
+      <div className="pcat-intro"><span className="label">Find your holiday</span><h2>Pick the trip. We plan the details.</h2><p>Compare exact overnight routes, durations, travel styles, seasonal access and quote inclusions. Departing from Ahmedabad, Surat, Vadodara, Mumbai, Pune or elsewhere? Choose your home city to see suggested trips first. Each itinerary begins at its stated regional gateway and can be tailored.</p></div>
+      <Catalogue/>
+      <section className="pcat-section pcat-hub-links"><h2>Already know where you want to go?</h2><p>Browse our existing destination collections and departure-city itineraries for more travel ideas.</p><div><a href="/holidays">Holidays by city <ArrowUpRight size={16}/></a><a href="/north-sikkim-gangtok-tours">North Sikkim &amp; Gangtok <ArrowUpRight size={16}/></a><a href="/assam-kaziranga-tours">Assam &amp; Kaziranga <ArrowUpRight size={16}/></a><a href="/tawang-meghalaya-tours">Tawang &amp; Meghalaya <ArrowUpRight size={16}/></a></div></section>
+    </section>
+  </main>
+}

@@ -19,6 +19,12 @@ export const sections = {
     tags: ["Northeast India DMC", "B2B ground handling", "Travel agents"],
   },
   ...intentSections,
+  "holiday-collection": {
+    title: "100 Darjeeling & Northeast India Holiday Packages",
+    description: "Compare 100 tailor-made Darjeeling, Sikkim, Assam, Meghalaya and Tawang holiday itineraries from 100 Indian cities. Request a personalised quote.",
+    heading: "Darjeeling & Northeast holidays", label: "100 tailor-made trips",
+    tags: ["Darjeeling holiday packages", "Northeast India tour packages", "Meghalaya tours", "Assam tours", "Tawang tours"],
+  },
   holidays: {
     title: "Northeast India Tour Packages by Departure City",
     description: "Compare Darjeeling, Sikkim and Northeast India holidays from Indian cities. Find a route by departure point, trip length and activities, then ask for a quote.",
@@ -126,7 +132,7 @@ export function metadata(path: string, key: string, title: string, rawDescriptio
 
 export function sectionMetadata(key: string) {
   const s = (sections as Record<string, (typeof sections)["home"]>)[key]
-  return metadata(key === "home" ? "/" : "/" + key, key, s.title, s.description, s.tags, s.heading + " — " + s.label)
+  return metadata(key === "home" ? "/" : key === "holiday-collection" ? "/packages" : "/" + key, key, s.title, s.description, s.tags, s.heading + " — " + s.label)
 }
 
 export function guideMetadata(d: Dest) {
