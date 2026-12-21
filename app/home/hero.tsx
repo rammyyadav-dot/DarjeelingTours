@@ -21,6 +21,7 @@ export default function Hero() {
     <section className="h3" aria-label="Introduction">
       <div className="h3-card">
         <video ref={video} className="h3-video" autoPlay muted loop playsInline preload="metadata" poster="/media/north-east-hero.jpg" aria-hidden="true" tabIndex={-1}>
+          <source src="/media/north-east-hero-sm.mp4" type="video/mp4" media="(max-width: 800px)"/>
           <source src="/media/north-east-hero.mp4" type="video/mp4"/>
         </video>
         <div className="h3-scrim"/>

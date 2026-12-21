@@ -135,11 +135,11 @@ footer a:focus-visible { outline-color: var(--snow) }
 /* Motion */
 .rise { animation: rise 1.1s var(--ease) both; animation-delay: var(--d, 0s) }
 @media (scripting: enabled) {
-  [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--d, 0s) }
+  [data-reveal] { opacity: .001; transform: translateY(28px); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--d, 0s) }
   [data-reveal].in { opacity: 1; transform: none }
   details[data-reveal].in:hover, details[data-reveal].in[open] { transform: translateY(-4px) }
 }
-@keyframes rise { from { opacity: 0; transform: translateY(34px) } to { opacity: 1; transform: none } }
+@keyframes rise { from { opacity: .001; transform: translateY(34px) } to { opacity: 1; transform: none } }
 @keyframes drift { from { transform: scale(1.12) } to { transform: scale(1) } }
 @keyframes fog { from { transform: translateX(-6%) } to { transform: translateX(8%) } }
 @keyframes cue { 0% { opacity: 0; transform: translateY(0) } 30% { opacity: 1 } 80% { opacity: 0; transform: translateY(18px) } 100% { opacity: 0 } }
