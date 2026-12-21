@@ -3,17 +3,17 @@ import { useEffect,useState } from "react"
 import { departureCities } from "@/lib/packages-catalogue"
 import { wa } from "@/lib/whatsapp"
 
-export default function PackageQuote({topic}:{topic:string}){
- const [from,setFrom]=useState("")
+export default function PackageQuote({topic,departure}:{topic:string,departure?:string}){
+ const [from,setFrom]=useState(departure??"")
  const [date,setDate]=useState("")
  const [today,setToday]=useState("")
  const [travellers,setTravellers]=useState("2")
  const [comfort,setComfort]=useState("Flexible")
  useEffect(()=>{
    const city=new URLSearchParams(window.location.search).get("from")
-   if(city&&departureCities.some(c=>c.city===city))setFrom(city)
+   if(!departure&&city&&departureCities.some(c=>c.city===city))setFrom(city)
    setToday(new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Kolkata"}))
- },[])
+ },[departure])
  const msg=`Hello Darjeeling Tours, please quote ${topic}.\nDeparture city: ${from||"Flexible / to confirm"}\nArrival date: ${date||"Flexible"}\nTravellers: ${travellers}\nStay preference: ${comfort}\nPlease itemise hotels, transfers, meals, activities, permits, arrival travel and cancellation terms.`
  return <form className="pcat-quote-form" onSubmit={e=>{e.preventDefault();window.location.assign(wa(msg))}}>
   <label>Departure city<select value={from} onChange={e=>setFrom(e.target.value)}><option value="">Select your city</option>{["Gujarat","Maharashtra","Other Indian cities"].map(state=><optgroup key={state} label={state}>{departureCities.filter(c=>state==="Other Indian cities"?!["Gujarat","Maharashtra"].includes(c.state):c.state===state).map(c=><option key={c.city} value={c.city}>{c.city}</option>)}</optgroup>)}</select></label>

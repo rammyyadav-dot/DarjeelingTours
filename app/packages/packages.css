@@ -122,3 +122,16 @@
 @media(max-width:640px){.pcat-grid{grid-template-columns:1fr;gap:15px}.pcat-card-body{padding:15px}.pcat-filters{grid-template-columns:1fr;padding:14px;gap:11px}.pcat-tabs{gap:6px}.pcat-tabs button{padding:7px 12px}.pcat-hero h1{font-size:52px}.pcat-product-meta{font-size:12px;gap:9px 14px}.pcat-meta span{margin-left:0}.pcat-hero p{line-height:1.45}}
 @media(max-height:780px){.pcat-booking{position:static}}
 @media(prefers-reduced-motion:reduce){.pcat-card,.pcat-image img{transition:none}.pcat-card:hover .pcat-image img{transform:none}}
+
+/* South India origin collection */
+.pcat-origin-promo{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px;margin:24px 0;border:1px solid var(--ice);border-radius:16px;background:var(--cloud)}
+.pcat-origin-promo h3{font-size:27px;font-weight:500;margin:8px 0}
+.pcat-origin-promo p{font-size:14px;color:#40596b;margin:0;max-width:62ch}
+.pcat-origin-promo .pill{flex:none}
+.pcat-city-shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}
+.pcat-city-shortcuts a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ice);border-radius:999px;padding:10px 13px;min-height:44px;color:var(--accent-hover);font-weight:600;font-size:13px}
+.pcat-card-body .pcat-origin-tag{font-weight:700;color:var(--accent-hover);font-size:12px;margin:1px 0 8px}
+.pcat-origin-info{border:1px solid var(--ice);padding:17px;border-radius:12px;background:var(--cloud);margin:20px 0}
+.pcat-origin-info h3{margin:0 0 8px}
+.pcat-origin-info p{margin:8px 0}
+@media(max-width:640px){.pcat-origin-promo{align-items:start;flex-direction:column}.pcat-origin-promo .pill{width:100%;justify-content:center}.pcat-city-shortcuts{gap:5px}.pcat-city-shortcuts a{font-size:12px;padding:8px 10px}}

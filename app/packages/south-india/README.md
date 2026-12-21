@@ -1,0 +1,12 @@
+# South India departure collection
+
+100 city-specific trips from 20 cities in Tamil Nadu, Karnataka, Telangana, Kerala and Andhra Pradesh. Each city has a different Darjeeling/Sikkim, Assam, Meghalaya, broader Northeast and Tripura route. The 80 established regional journeys are each used once in this collection; 20 newly curated Tripura products cover different interests and overnight patterns. Products receive city-specific search titles, gateway guidance, modified arrival/return descriptions and quote context. Existing generic regional routes remain canonical for their generic search intent; only these curated city-specific packages are indexed.
+
+Market evidence consulted 21 December 2026:
+
+- [Hurun wealth report coverage](https://www.ibef.org/news/india-adds-4-1-lakh-new-millionaires-since-2021-mumbai-delhi-lead-charge) identifies Bengaluru, Chennai and Hyderabad as major affluent markets. Other southern cities are commercial/airport-access proxies, not an asserted official wealth rank.
+- MakeMyTrip's visible catalogue: [Chennai Darjeeling](https://www.makemytrip.com/holidays-india/darjeeling-packages-from-chennai.html), [Bengaluru Darjeeling](https://www.makemytrip.com/holidays-india/darjeeling-packages-from-bangalore.html), [Hyderabad Meghalaya](https://www.makemytrip.com/holidays-india/meghalaya-packages-from-hyderabad.html), [Coimbatore Assam](https://www.makemytrip.com/holidays-india/assam-packages-from-coimbatore.html), [Kochi Meghalaya](https://www.makemytrip.com/holidays-india/meghalaya-packages-from-cochin.html). Listing counts are market signals, not verified sales or keyword volumes.
+- [Tripura district official packages](https://westtripura.nic.in/tourist-packages/) describes sample routes for Agartala, Neermahal, Tripura Sundari, Unakoti, Jampui Hills and Dumboor.
+- Airline route information: [Bagdogra](https://www.goindigo.in/domestic-flights/flights-to-bagdogra.html), [Guwahati](https://www.goindigo.in/domestic-flights/flights-to-guwahati.html), [Agartala](https://www.goindigo.in/domestic-flights/flights-to-agartala.html). Actual schedules and fares depend on dates, connections and supply. Avoid promising direct flights or live rates.
+
+Run `pnpm build`, `python scripts/check-south-holidays.py`, `python scripts/check-export.py` and `python scripts/check-metadata.py`. The dedicated hub is `/packages/south-india`. Product paths use the full city-specific title under `/packages/` and quotation forms preselect the stated origin.
