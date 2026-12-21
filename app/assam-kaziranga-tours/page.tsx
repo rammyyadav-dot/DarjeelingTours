@@ -1,6 +1,7 @@
+import Hero from "./Hero"
 import { sectionMetadata } from "@/lib/metadata"
-import { MessageCircle } from "lucide-react"
-import { AK, AK_CLUSTERS } from "@/lib/assam-data"
+
+import Finder from "./Finder"
 import { wa, WA_GENERAL } from "@/lib/whatsapp"
 import { SITE_URL as origin } from "@/lib/site"
 import { ASSAM_INTENTS } from "@/lib/assam-intents"
@@ -20,13 +21,9 @@ export default function AssamKaziranga() {
       "@context": "https://schema.org", "@type": "FAQPage", "@id": origin + "/assam-kaziranga-tours#faq",
       mainEntity: QA.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })),
     }).replace(/</g, "\\u003c") }}/>
-    <section className="pagehead" data-reveal>
-      <div className="label">Kaziranga · Majuli · Manas · Assam tea</div>
-      <h1>Assam and Kaziranga tours</h1>
-      <p>One hundred sample trips to Kaziranga National Park, Majuli, Manas, Guwahati and Upper Assam, for travellers from Indian cities and from abroad. Quotes are given in writing on WhatsApp.</p>
-      <p className="permit"><b>Safari season: typically November to April.</b> Kaziranga is closed in the monsoon, so for May to October we suggest Majuli, tea bungalows, Shillong or Darjeeling. Assam needs no Inner Line Permit, but Arunachal Pradesh and Nagaland do. We help with the paperwork, and you should confirm current rules with official sources.</p>
-      <p><a className="pill" href={wa("Hello Darjeeling Tours, I’d like a quote for an Assam and Kaziranga trip. Starting city: ... Dates: ... Travellers: ...")} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>Get a quote on WhatsApp</a></p>
-    </section>
+    <Hero chat={wa("Hello Darjeeling Tours, I’d like an Assam quote. Starting city: ... Dates: ... Travellers: ...")}/>
+    <p className="ak-season"><strong>Safari season</strong> Kaziranga typically opens from November to April. Check park dates before booking.</p>
+    <Finder/>
     <div className="gindex">
       <section data-reveal>
         <h2>Assam trip questions, answered</h2>
@@ -36,13 +33,6 @@ export default function AssamKaziranga() {
         <h2>Popular Assam searches</h2>
         <ul className="glinks">{ASSAM_INTENTS.map(o => <li key={o.slug}><a href={`/${o.slug}`}>{o.h1}<small>{o.label}</small></a></li>)}</ul>
       </section>
-      {(["India", "Abroad"] as const).map(a => <div key={a}>
-        <h2>{a === "India" ? "From Indian cities" : "For international travellers"}</h2>
-        {AK_CLUSTERS.filter(c => c.audience === a).map(c => <section key={c.id} data-reveal>
-          <h3>{c.name}</h3>
-          <ul className="glinks">{AK.filter(p => p.cluster === c.id).map(p => <li key={p.slug}><a href={`/assam-kaziranga-tours/${p.slug}`}>{p.name}<small>{p.duration}</small></a></li>)}</ul>
-        </section>)}
-      </div>)}
       <section data-reveal>
         <h2>Keep planning</h2>
         <ul className="glinks">

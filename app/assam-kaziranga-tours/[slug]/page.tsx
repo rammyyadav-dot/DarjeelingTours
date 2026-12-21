@@ -1,8 +1,9 @@
+import Hero from "../Hero"
 import { akMetadata } from "@/lib/metadata"
 import { SITE_URL as origin } from "@/lib/site"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
-import { ArrowUpRight, MessageCircle } from "lucide-react"
+import { ArrowUpRight } from "lucide-react"
 import Card from "../../destinations/card"
 import { bySlug, pic } from "@/lib/destinations"
 import type { Dest } from "@/lib/types"
@@ -98,18 +99,11 @@ export default async function AkPageView({ params }: { params: Promise<{ slug: s
       mainEntity: faqs.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })),
     }).replace(/</g, "\\u003c") }}/>
 
-    <section className="pagehead" data-reveal>
-      <div className="label">{startsHere ? `${p.duration} · starts in Guwahati` : `${p.duration} · from ${p.origin}`}</div>
-      <h1>{p.name}</h1>
-      <p>A sample {p.duration} trip {startsHere ? "starting in Guwahati" : `for travellers from ${p.origin}`}. We arrange permits, private transfers, stays and local guides, and send a written quote.</p>
-      {p.park && <p className="permit"><b>Safari season: typically November to April.</b> The park is closed in the monsoon. If you travel between May and October, ask us about Majuli, Upper Assam tea bungalows, Shillong or Darjeeling instead.</p>}
-      {permit.slice(0, 2).map(t => <p key={t} className="permit">{t}</p>)}
-      <p><a className="pill" href={chat} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>Get a quote on WhatsApp</a></p>
-    </section>
-
+    <Hero trip={p} chat={chat}/>
     <div className="gindex">
       <section data-reveal>
         <h2>About this trip</h2>
+        {permit.slice(0, 2).map(t => <p key={t} className="permit">{t}</p>)}
         <p>{STYLE[p.cluster]}</p>
         {extra && <p>{extra}</p>}
         <ul className="plan">

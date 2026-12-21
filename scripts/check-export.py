@@ -1,12 +1,23 @@
 import re,json,xml.etree.ElementTree as ET
+from datetime import date
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit
 tree=ET.parse('out/sitemap.xml')
-urls=[e.text for e in tree.findall('.//{*}loc')]
-mods=[e.text for e in tree.findall('.//{*}lastmod')]
-assert len(mods)==len(urls) and all(re.fullmatch(r'\d{4}-\d{2}-\d{2}(T.*)?',m) for m in mods),'every sitemap URL needs a lastmod date'
-assert len(set(urls))==len(urls)>0
-assert "Sitemap: "+urls[0]+"sitemap.xml" in Path("out/robots.txt").read_text()
+root = tree.getroot()
+ns = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+assert root.tag == ns + 'urlset'
+urls = []
+for entry in root:
+ assert entry.tag == ns + 'url'
+ assert len(entry.findall(ns + 'loc')) == len(entry.findall(ns + 'lastmod')) == 1
+ url = entry.findtext(ns + 'loc')
+ assert url.startswith('https://darjeelingtours.in/') and '?' not in url and '#' not in url, url
+ stamp = entry.findtext(ns + 'lastmod')
+ assert date.fromisoformat(stamp).isoformat() == stamp, url
+ urls.append(url)
+assert 0 < len(urls) == len(set(urls)) <= 50000
+robots = Path('out/robots.txt').read_text().lower().splitlines()
+assert 'allow: /' in robots and 'sitemap: https://darjeelingtours.in/sitemap.xml' in robots
 FAQ_PATHS={'/northeast-india-tour-packages'}|{u for u in [urlsplit(x).path for x in urls] if u.startswith(('/international/','/things-to-do/','/tawang-meghalaya-tours/','/assam-kaziranga-tours/','/north-sikkim-gangtok-tours/'))}|{'/places-to-visit-in-north-east-india','/assam-kaziranga-tours'}|{'/'+m for m in re.findall(r'slug: "([a-z0-9-]+)"',Path('lib/intent-pages.ts').read_text()+Path('lib/assam-intents.ts').read_text())}
 seen=set()
 links=set()
