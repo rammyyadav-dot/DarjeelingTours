@@ -56,9 +56,9 @@ export const sections = {
     tags: ["Darjeeling travel guide", "Sikkim travel guide", "Northeast India guides"],
   },
   about: {
-    title: "About Darjeeling Tours | Northeast India Travel Partners",
-    description: "Meet the Darjeeling Tours team and find contacts for custom holidays, hotel contracting, transfers and local support for travel agencies in Northeast India.",
-    heading: "About our team", label: "Travel planning & agency partnerships",
+    title: "About Darjeeling Tours | Northeast India DMC Since 1988",
+    description: "Meet Darjeeling Tours—Northeast India's tailor-made DMC since 1988. Led by Founder & CEO Ram Kumar, crafting bespoke Darjeeling, Sikkim & Northeast itineraries.",
+    heading: "About Darjeeling Tours", label: "Northeast India DMC since 1988",
     tags: ["Darjeeling Tours", "Travel partnerships", "Ground handling"],
   },
   "darjeeling-sikkim-tour-packages": {

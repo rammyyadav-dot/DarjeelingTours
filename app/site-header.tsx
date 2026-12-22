@@ -69,7 +69,10 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
 
   return <>
     <div className="topbar">
-      <span>Free itinerary quote within one working day</span>
+      <div className="tb-copy">
+        <strong>Local experts · Bespoke routes · Quote in 24 hrs</strong>
+        <span>Handcrafted Eastern Himalaya &amp; Northeast itineraries</span>
+      </div>
       <span className="tb-links">
         <a href="tel:+919172712982"><Phone size={13}/>+91 91727 12982</a>
         <a href="mailto:sales@darjeelingtours.in"><Mail size={13}/>Email us</a>

@@ -22,7 +22,7 @@ export default function Regions() {
   return <section className="hub" id="regions">
     <div className="sec-head">
       <div className="label">Browse by region</div>
-      <h2>Nine regions, one seamless journey</h2>
+      <h2>Your private pass to the Eastern Himalaya</h2>
     </div>
     <div className="pills" role="group" aria-label="Filter regions by theme">
       {THEMES.map(t => <button key={t.id} type="button" className={"fpill" + (theme === t.id ? " on" : "")} aria-pressed={theme === t.id} onClick={() => setTheme(t.id)}>
