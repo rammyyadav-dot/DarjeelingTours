@@ -67,6 +67,12 @@ export const sections = {
     heading: "Darjeeling & Sikkim tour packages", label: "11 sample routes with day-by-day plans",
     tags: ["Darjeeling Sikkim tour packages", "Darjeeling Gangtok tour package", "Sikkim tour package", "North Sikkim tour package"],
   },
+  "darjeeling-trip-ideas": {
+    title: "Darjeeling Trip Ideas: 65 Guides by Length, City & Season",
+    description: "Plan Darjeeling by trip length, traveller, route, departure city and season. 65 short guides with sample plans, what to check and a written quote.",
+    heading: "Darjeeling trip ideas", label: "65 guides by length, city & season",
+    tags: ["Darjeeling trip ideas", "Darjeeling tour packages", "Darjeeling itinerary", "Darjeeling from my city"],
+  },
   "northeast-india-tour-packages": {
     title: "Northeast India Tour Packages: Themes, Seasons & FAQs",
     description: "Plan Northeast India by theme: offbeat, wildlife, luxury, family or honeymoon. See the best months, gateway airports, permits and answers to common questions.",

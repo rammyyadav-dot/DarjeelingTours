@@ -18,7 +18,7 @@ for entry in root:
 assert 0 < len(urls) == len(set(urls)) <= 50000
 robots = Path('out/robots.txt').read_text().lower().splitlines()
 assert 'allow: /' in robots and 'sitemap: https://darjeelingtours.in/sitemap.xml' in robots
-FAQ_PATHS={'/northeast-india-tour-packages','/darjeeling-sikkim-tour-packages'}|{u for u in [urlsplit(x).path for x in urls] if u.startswith(('/international/','/things-to-do/','/tawang-meghalaya-tours/','/assam-kaziranga-tours/','/north-sikkim-gangtok-tours/'))}|{'/places-to-visit-in-north-east-india','/assam-kaziranga-tours'}|{'/'+m for m in re.findall(r'slug: "([a-z0-9-]+)"',Path('lib/intent-pages.ts').read_text()+Path('lib/assam-intents.ts').read_text())}
+FAQ_PATHS={'/northeast-india-tour-packages','/darjeeling-sikkim-tour-packages'}|{u for u in [urlsplit(x).path for x in urls] if u.startswith(('/international/','/things-to-do/','/tawang-meghalaya-tours/','/assam-kaziranga-tours/','/north-sikkim-gangtok-tours/'))}|{'/places-to-visit-in-north-east-india','/assam-kaziranga-tours'}|{'/'+m for m in re.findall(r'"?slug"?: "([a-z0-9-]+)"',Path('lib/intent-pages.ts').read_text()+Path('lib/assam-intents.ts').read_text()+Path('lib/seo-pages-data.ts').read_text())}
 seen=set()
 links=set()
 for u in urls:

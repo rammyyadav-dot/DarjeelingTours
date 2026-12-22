@@ -74,7 +74,7 @@ export default function Packages() {
 
       <section data-reveal>
         <h2>Popular Darjeeling package searches</h2>
-        <ul className="glinks">{INTENT_PAGES.map(o => <li key={o.slug}><a href={`/${o.slug}`}>{o.h1}<small>{o.label}</small></a></li>)}</ul>
+        <ul className="glinks">{INTENT_PAGES.filter(o => !o.cluster).map(o => <li key={o.slug}><a href={`/${o.slug}`}>{o.h1}<small>{o.label}</small></a></li>)}</ul>
       </section>
 
       <section data-reveal>
