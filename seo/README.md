@@ -5,3 +5,11 @@
 **Search volume, competition and bid columns are intentionally blank.** They come from Google Keyword Planner, which needs a Google Ads account. Paste a Keyword Planner export next to this file, then sort by volume to finalise the build order.
 
 Do not put prices, EMI or "free cancellation" claims in titles or taglines unless they are confirmed terms.
+
+## Generated pages
+
+The 65 "New page" rows are built by `scripts/gen-seo-pages.py`, which writes `lib/seo-pages-data.ts`. They render through `app/[slug]/page.tsx` using the shared intent-page layout, are listed on `/darjeeling-trip-ideas`, and appear in the sitemap. Re-run the script after editing it:
+
+```bash
+python3 scripts/gen-seo-pages.py
+```

@@ -4,6 +4,7 @@ import { wa } from "@/lib/whatsapp"
 import { INTENT_PAGES, type IntentPage } from "@/lib/intent-pages"
 
 const MORE: [string, string][] = [
+  ["All Darjeeling trip ideas", "/darjeeling-trip-ideas"],
   ["Darjeeling honeymoon packages", "/guides/darjeeling-honeymoon-package"],
   ["Darjeeling trip cost guide", "/guides/darjeeling-trip-cost"],
   ["Best time to visit Darjeeling", "/guides/best-time-to-visit-darjeeling"],
@@ -15,7 +16,9 @@ const MORE: [string, string][] = [
 export default function IntentPageView({ page: p }: { page: IntentPage }) {
   const url = `${origin}/${p.slug}`
   const chat = wa(p.wa)
-  const others = INTENT_PAGES.filter(o => o.slug !== p.slug && o.group === p.group)
+  const others = p.cluster
+    ? INTENT_PAGES.filter(o => o.slug !== p.slug && o.cluster === p.cluster).slice(0, 6)
+    : INTENT_PAGES.filter(o => o.slug !== p.slug && o.group === p.group && !o.cluster)
   const more = p.more ?? MORE
   return <main id="content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({

@@ -8,7 +8,7 @@ export type IntentPage = {
   tipsTitle: string; tips: string[]
   faqs: [string, string][]
   wa: string
-  group?: "assam"; more?: [string, string][]
+  group?: "assam"; more?: [string, string][]; cluster?: string
 }
 
 const ARRIVE = "Arrive at Bagdogra (IXB) or New Jalpaiguri (NJP) and transfer to Darjeeling, about three to four hours by road."
@@ -237,4 +237,5 @@ const DARJEELING: IntentPage[] = [
 ]
 
 import { ASSAM_INTENTS } from "./assam-intents"
-export const INTENT_PAGES: IntentPage[] = [...DARJEELING, ...ASSAM_INTENTS]
+import { SEO_PAGES } from "./seo-pages-data"
+export const INTENT_PAGES: IntentPage[] = [...DARJEELING, ...ASSAM_INTENTS, ...SEO_PAGES]
