@@ -950,3 +950,6 @@ body.menu-open .wa { display: none }
 .drawer { padding-bottom: calc(40px + env(safe-area-inset-bottom)); overscroll-behavior: contain }
 .drawer summary { padding: 8px 0 }
 .drawer summary > svg { margin: 0 4px 0 0; flex: none }
+
+.trip-planning p { max-width: 68ch; margin: 1em auto; line-height: 1.75; color: var(--ink) }
+.trip-planning a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: .2em }
