@@ -20,6 +20,17 @@ const COLS: { h: string; links: [string, string][] }[] = [
     ["About us", "/about"], ["DMC", "/dmc"], ["Travel partners", "/about#partners"], ["Contact us", "/contact"], ["Signature experiences", "/#experiences"], ["Browse by state", "/destinations"] ] },
 ]
 
+const offices = [
+  ["Siliguri · HQ Office", "Baghajatin Road, Ward 17, Subhas Pally, Siliguri, West Bengal 734001"],
+  ["Darjeeling · West Bengal Office", "304, Chowks Bazar, Darjeeling, West Bengal 734014"],
+  ["Guwahati · Assam Office", "5th Floor, Chatribari, Guwahati, Assam 781001"],
+  ["Gangtok · Sikkim Office", "Enchey Compound, Tibet Road, Gangtok"],
+  ["Tawang · Arunachal Pradesh Office", "GS Road Rukminigaon, Tawang, Arunachal Pradesh – 790104"],
+  ["New Delhi · Delhi Office", "Mehrauli-Gurgaon Rd, Ghitorni, New Delhi, Delhi 110030"],
+  ["Shillong · Meghalaya Office", "MG Road, Shillong, Meghalaya 793001"],
+  ["Imphal · Manipur Office", "Sanakhwa Yaima Kollup, Imphal, Manipur 795001"],
+]
+
 export default function SiteFooter() {
   const year = new Date().getFullYear()
   return <footer>
@@ -39,6 +50,17 @@ export default function SiteFooter() {
       {COLS.map(c => <nav key={c.h} aria-label={c.h}><h3>{c.h}</h3>
         <ul>{c.links.map(([label, href]) => <li key={label}><a href={href}>{label}</a></li>)}</ul></nav>)}
     </div>
+
+    <section className="footer-offices" aria-label="Our offices">
+      {offices.map(([office, address]) => (
+        <address key={office}>
+          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`}>
+            <strong>{office}</strong>
+            <span>{address}</span>
+          </a>
+        </address>
+      ))}
+    </section>
 
     <div className="fbase">
       <span>© {year} Darjeeling Tours, part of JobReady Business OS Private Limited.</span>
