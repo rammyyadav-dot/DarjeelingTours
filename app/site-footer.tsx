@@ -25,7 +25,7 @@ const offices = [
   ["Darjeeling · West Bengal Office", "304, Chowks Bazar, Darjeeling, West Bengal 734014"],
   ["Guwahati · Assam Office", "5th Floor, Chatribari, Guwahati, Assam 781001"],
   ["Gangtok · Sikkim Office", "Enchey Compound, Tibet Road, Gangtok"],
-  ["Tawang · Arunachal Pradesh Office", "GS Road Rukminigaon, Tawang, Arunachal Pradesh – 790104"],
+  ["Tawang · Arunachal Pradesh", "Contact our team to confirm your meeting location.", "/contact"],
   ["New Delhi · Delhi Office", "Mehrauli-Gurgaon Rd, Ghitorni, New Delhi, Delhi 110030"],
   ["Shillong · Meghalaya Office", "MG Road, Shillong, Meghalaya 793001"],
   ["Imphal · Manipur Office", "Sanakhwa Yaima Kollup, Imphal, Manipur 795001"],
@@ -52,9 +52,9 @@ export default function SiteFooter() {
     </div>
 
     <section className="footer-offices" aria-label="Our offices">
-      {offices.map(([office, address]) => (
+      {offices.map(([office, address, contact]) => (
         <address key={office}>
-          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`}>
+          <a href={contact ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`}>
             <strong>{office}</strong>
             <span>{address}</span>
           </a>
