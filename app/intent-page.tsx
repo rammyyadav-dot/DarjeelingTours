@@ -20,6 +20,9 @@ export default function IntentPageView({ page: p }: { page: IntentPage }) {
     ? INTENT_PAGES.filter(o => o.slug !== p.slug && o.cluster === p.cluster).slice(0, 6)
     : INTENT_PAGES.filter(o => o.slug !== p.slug && o.group === p.group && !o.cluster)
   const more = p.more ?? MORE
+  const shortTripOrigin = p.slug === "darjeeling-tour-package-from-pune" ? "Pune"
+    : p.slug === "darjeeling-tour-package-from-ahmedabad" ? "Ahmedabad" : null
+
   return <main id="content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       "@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq",
@@ -46,6 +49,7 @@ export default function IntentPageView({ page: p }: { page: IntentPage }) {
       <section data-reveal>
         <h2>{p.daysTitle}</h2>
         <ul className="plan">{p.days.map(d => <li key={d}>{d}</li>)}</ul>
+        {shortTripOrigin && <p className="gnote">Short on time? <a className="link" href={`/packages/darjeeling-heritage-toy-train?from=${encodeURIComponent(shortTripOrigin)}#quote`}>Request a quote for the 4-day Heritage Toy Train alternative</a> with {shortTripOrigin} preselected. Gateway travel is quoted separately.</p>}
       </section>
 
       <section data-reveal>

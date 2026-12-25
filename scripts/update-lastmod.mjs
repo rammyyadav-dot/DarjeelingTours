@@ -6,7 +6,7 @@ import { writeFileSync } from "node:fs"
 
 const GROUPS = {
   dmc: ["app/dmc", "lib/dmc.json"],
-  home: ["app/page.tsx", "app/home", "lib/home-data.ts"],
+  home: ["app/page.tsx", "app/site-footer.tsx", "app/home", "lib/home-data.ts"],
   about: ["app/about"],
   contact: ["app/contact"],
   destinations: ["app/destinations/page.tsx"],

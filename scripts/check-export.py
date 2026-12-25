@@ -25,7 +25,7 @@ for u in urls:
  path=urlsplit(u).path
  s=Path('out'+('/index' if path=='/' else path)+'.html').read_text()
  canonical=re.findall('<link rel="canonical" href="([^"]+)"',s)
- assert len(canonical)==1 and canonical[0].rstrip("/")==u.rstrip("/"),u
+ assert len(canonical)==1 and (canonical[0]==u or path=="/" and canonical[0]==u.rstrip("/")),u
  assert s.count('<h1')==1 and 'noindex' not in s,u
  for pat in ['<title>(.*?)</title>','<meta name="description" content="([^"]+)"']:
   v=re.findall(pat,s)
@@ -47,3 +47,20 @@ for u in urls:
   links.add(urljoin(u,urlsplit(href).path))
 print(len(urls),'valid', 'unlinked',set(urls)-links,'broken',links-set(urls))
 assert set(urls)==links
+
+# The actual 404 document must remain outside the sitemap and help travellers
+# recover without a catch-all redirect or misleading searchable soft 404.
+not_found=Path("out/404.html").read_text()
+assert "noindex" in not_found and "Page not found" in not_found
+for href in ["/packages", "/destinations", "/contact", "/packages/south-india"]:
+ assert f'href="{href}"' in not_found, href
+ assert 'https://darjeelingtours.in'+href in urls, href
+assert 'https://darjeelingtours.in/404' not in urls
+assert 'https://darjeelingtours.in/404.html' not in urls
+home=Path("out/index.html").read_text()
+assert "Rukminigaon" not in home
+assert "Contact our team to confirm your meeting location." in home
+for city in ["Pune", "Ahmedabad"]:
+ guide=Path(f'out/darjeeling-tour-package-from-{city.lower()}.html').read_text()
+ assert f'href="/packages/darjeeling-heritage-toy-train?from={city}#quote"' in guide
+print("404 recovery, office contact link and city-specific package links validated")

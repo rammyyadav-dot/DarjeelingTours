@@ -36,6 +36,8 @@ export default function Page() {
         <ul className="glinks">
           <li><a href="/darjeeling-sikkim-tour-packages">Darjeeling &amp; Sikkim tour packages<small>11 sample routes</small></a></li>
           <li><a href="/holidays">Holidays from your city<small>Pick your departure point</small></a></li>
+          <li><a href="/packages">Compare holiday packages<small>Tailor-made itineraries across Northeast India</small></a></li>
+          <li><a href="/packages/south-india">South India departures<small>100 itineraries from 20 cities</small></a></li>
           <li><a href="/guides">Travel guides<small>Seasons, permits and planning</small></a></li>
         </ul>
       </section>
