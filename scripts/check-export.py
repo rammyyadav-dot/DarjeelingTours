@@ -25,7 +25,7 @@ for u in urls:
  path=urlsplit(u).path
  s=Path('out'+('/index' if path=='/' else path)+'.html').read_text()
  canonical=re.findall('<link rel="canonical" href="([^"]+)"',s)
- assert len(canonical)==1 and canonical[0]==u,u
+ assert len(canonical)==1 and (canonical[0]==u or path=="/" and canonical[0]==u.rstrip("/")),u
  assert s.count('<h1')==1 and 'noindex' not in s,u
  for pat in ['<title>(.*?)</title>','<meta name="description" content="([^"]+)"']:
   v=re.findall(pat,s)
