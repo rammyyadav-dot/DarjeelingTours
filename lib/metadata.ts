@@ -105,7 +105,7 @@ export const sections = {
   },
   "nepal-tour-packages": {
     title: "200 Nepal Tour Packages & Holidays | Darjeeling Tours",
-    description: "Explore 200 Nepal holidays, including 100 India departures: Kathmandu, Pokhara, Everest treks, Chitwan safaris, Lumbini and luxury tours. Compare itineraries and request a quote.",
+    description: "Explore 200 Nepal holidays, including 100 India departures. Compare Kathmandu, Pokhara, Everest, Chitwan, Lumbini and luxury trips. Request a quote.",
     heading: "Nepal Tour Packages", label: "200 tailor-made Himalayan holidays",
     tags: ["Nepal tour packages", "Nepal holidays", "Everest Base Camp trek", "Kathmandu Pokhara tours", "Chitwan safari", "Lumbini pilgrimage"],
   },
