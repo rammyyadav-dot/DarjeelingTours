@@ -1,0 +1,1463 @@
+[
+  {
+    "capability": "trends/interest_over_time",
+    "data": {
+      "averages": [
+        16,
+        33,
+        0,
+        1,
+        3
+      ],
+      "category": 0,
+      "data_status": "ok",
+      "geo": "IN",
+      "keywords": [
+        "Kailash Mansarovar Yatra",
+        "Kailash Yatra",
+        "Kailash Mansarovar helicopter",
+        "Kailash parikrama",
+        "Adi Kailash Yatra"
+      ],
+      "observed_at_ms": 1798324250245,
+      "points": [
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Dec 21 – 27, 2025",
+          "partial": false,
+          "time": "2025-12-21T00:00:00Z",
+          "timestamp": 1766275200,
+          "values": [
+            10,
+            19,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Dec 28, 2025 – Jan 3, 2026",
+          "partial": false,
+          "time": "2025-12-28T00:00:00Z",
+          "timestamp": 1766880000,
+          "values": [
+            12,
+            23,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Jan 4 – 10, 2026",
+          "partial": false,
+          "time": "2026-01-04T00:00:00Z",
+          "timestamp": 1767484800,
+          "values": [
+            16,
+            22,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Jan 11 – 17, 2026",
+          "partial": false,
+          "time": "2026-01-11T00:00:00Z",
+          "timestamp": 1768089600,
+          "values": [
+            14,
+            23,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Jan 18 – 24, 2026",
+          "partial": false,
+          "time": "2026-01-18T00:00:00Z",
+          "timestamp": 1768694400,
+          "values": [
+            13,
+            23,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Jan 25 – 31, 2026",
+          "partial": false,
+          "time": "2026-01-25T00:00:00Z",
+          "timestamp": 1769299200,
+          "values": [
+            13,
+            21,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Feb 1 – 7, 2026",
+          "partial": false,
+          "time": "2026-02-01T00:00:00Z",
+          "timestamp": 1769904000,
+          "values": [
+            11,
+            22,
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Feb 8 – 14, 2026",
+          "partial": false,
+          "time": "2026-02-08T00:00:00Z",
+          "timestamp": 1770508800,
+          "values": [
+            15,
+            25,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Feb 15 – 21, 2026",
+          "partial": false,
+          "time": "2026-02-15T00:00:00Z",
+          "timestamp": 1771113600,
+          "values": [
+            20,
+            35,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "label": "Feb 22 – 28, 2026",
+          "partial": false,
+          "time": "2026-02-22T00:00:00Z",
+          "timestamp": 1771718400,
+          "values": [
+            18,
+            32,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Mar 1 – 7, 2026",
+          "partial": false,
+          "time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200,
+          "values": [
+            14,
+            24,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Mar 8 – 14, 2026",
+          "partial": false,
+          "time": "2026-03-08T00:00:00Z",
+          "timestamp": 1772928000,
+          "values": [
+            15,
+            26,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Mar 15 – 21, 2026",
+          "partial": false,
+          "time": "2026-03-15T00:00:00Z",
+          "timestamp": 1773532800,
+          "values": [
+            15,
+            36,
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Mar 22 – 28, 2026",
+          "partial": false,
+          "time": "2026-03-22T00:00:00Z",
+          "timestamp": 1774137600,
+          "values": [
+            15,
+            27,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Mar 29 – Apr 4, 2026",
+          "partial": false,
+          "time": "2026-03-29T00:00:00Z",
+          "timestamp": 1774742400,
+          "values": [
+            13,
+            28,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Apr 5 – 11, 2026",
+          "partial": false,
+          "time": "2026-04-05T00:00:00Z",
+          "timestamp": 1775347200,
+          "values": [
+            18,
+            29,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Apr 12 – 18, 2026",
+          "partial": false,
+          "time": "2026-04-12T00:00:00Z",
+          "timestamp": 1775952000,
+          "values": [
+            18,
+            37,
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Apr 19 – 25, 2026",
+          "partial": false,
+          "time": "2026-04-19T00:00:00Z",
+          "timestamp": 1776556800,
+          "values": [
+            17,
+            31,
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Apr 26 – May 2, 2026",
+          "partial": false,
+          "time": "2026-04-26T00:00:00Z",
+          "timestamp": 1777161600,
+          "values": [
+            31,
+            59,
+            0,
+            0,
+            7
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "May 3 – 9, 2026",
+          "partial": false,
+          "time": "2026-05-03T00:00:00Z",
+          "timestamp": 1777766400,
+          "values": [
+            32,
+            59,
+            0,
+            0,
+            7
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "May 10 – 16, 2026",
+          "partial": false,
+          "time": "2026-05-10T00:00:00Z",
+          "timestamp": 1778371200,
+          "values": [
+            22,
+            41,
+            0,
+            0,
+            9
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "May 17 – 23, 2026",
+          "partial": false,
+          "time": "2026-05-17T00:00:00Z",
+          "timestamp": 1778976000,
+          "values": [
+            26,
+            51,
+            0,
+            3,
+            9
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "May 24 – 30, 2026",
+          "partial": false,
+          "time": "2026-05-24T00:00:00Z",
+          "timestamp": 1779580800,
+          "values": [
+            21,
+            50,
+            0,
+            3,
+            7
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "May 31 – Jun 6, 2026",
+          "partial": false,
+          "time": "2026-05-31T00:00:00Z",
+          "timestamp": 1780185600,
+          "values": [
+            23,
+            55,
+            0,
+            3,
+            9
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Jun 7 – 13, 2026",
+          "partial": false,
+          "time": "2026-06-07T00:00:00Z",
+          "timestamp": 1780790400,
+          "values": [
+            28,
+            61,
+            0,
+            6,
+            6
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Jun 14 – 20, 2026",
+          "partial": false,
+          "time": "2026-06-14T00:00:00Z",
+          "timestamp": 1781395200,
+          "values": [
+            25,
+            67,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Jun 21 – 27, 2026",
+          "partial": false,
+          "time": "2026-06-21T00:00:00Z",
+          "timestamp": 1782000000,
+          "values": [
+            27,
+            67,
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Jun 28 – Jul 4, 2026",
+          "partial": false,
+          "time": "2026-06-28T00:00:00Z",
+          "timestamp": 1782604800,
+          "values": [
+            28,
+            70,
+            0,
+            5,
+            6
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Jul 5 – 11, 2026",
+          "partial": false,
+          "time": "2026-07-05T00:00:00Z",
+          "timestamp": 1783209600,
+          "values": [
+            27,
+            54,
+            0,
+            4,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Jul 12 – 18, 2026",
+          "partial": false,
+          "time": "2026-07-12T00:00:00Z",
+          "timestamp": 1783814400,
+          "values": [
+            17,
+            47,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Jul 19 – 25, 2026",
+          "partial": false,
+          "time": "2026-07-19T00:00:00Z",
+          "timestamp": 1784419200,
+          "values": [
+            16,
+            37,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Jul 26 – Aug 1, 2026",
+          "partial": false,
+          "time": "2026-07-26T00:00:00Z",
+          "timestamp": 1785024000,
+          "values": [
+            14,
+            41,
+            0,
+            0,
+            5
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Aug 2 – 8, 2026",
+          "partial": false,
+          "time": "2026-08-02T00:00:00Z",
+          "timestamp": 1785628800,
+          "values": [
+            13,
+            39,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "label": "Aug 9 – 15, 2026",
+          "partial": false,
+          "time": "2026-08-09T00:00:00Z",
+          "timestamp": 1786233600,
+          "values": [
+            17,
+            38,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Aug 16 – 22, 2026",
+          "partial": false,
+          "time": "2026-08-16T00:00:00Z",
+          "timestamp": 1786838400,
+          "values": [
+            12,
+            36,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Aug 23 – 29, 2026",
+          "partial": false,
+          "time": "2026-08-23T00:00:00Z",
+          "timestamp": 1787443200,
+          "values": [
+            49,
+            100,
+            0,
+            4,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "label": "Aug 30 – Sep 5, 2026",
+          "partial": false,
+          "time": "2026-08-30T00:00:00Z",
+          "timestamp": 1788048000,
+          "values": [
+            28,
+            63,
+            3,
+            6,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Sep 6 – 12, 2026",
+          "partial": false,
+          "time": "2026-09-06T00:00:00Z",
+          "timestamp": 1788652800,
+          "values": [
+            11,
+            34,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Sep 13 – 19, 2026",
+          "partial": false,
+          "time": "2026-09-13T00:00:00Z",
+          "timestamp": 1789257600,
+          "values": [
+            7,
+            23,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Sep 20 – 26, 2026",
+          "partial": false,
+          "time": "2026-09-20T00:00:00Z",
+          "timestamp": 1789862400,
+          "values": [
+            7,
+            17,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Sep 27 – Oct 3, 2026",
+          "partial": false,
+          "time": "2026-09-27T00:00:00Z",
+          "timestamp": 1790467200,
+          "values": [
+            7,
+            18,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Oct 4 – 10, 2026",
+          "partial": false,
+          "time": "2026-10-04T00:00:00Z",
+          "timestamp": 1791072000,
+          "values": [
+            5,
+            13,
+            0,
+            4,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Oct 11 – 17, 2026",
+          "partial": false,
+          "time": "2026-10-11T00:00:00Z",
+          "timestamp": 1791676800,
+          "values": [
+            6,
+            15,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Oct 18 – 24, 2026",
+          "partial": false,
+          "time": "2026-10-18T00:00:00Z",
+          "timestamp": 1792281600,
+          "values": [
+            6,
+            14,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "label": "Oct 25 – 31, 2026",
+          "partial": false,
+          "time": "2026-10-25T00:00:00Z",
+          "timestamp": 1792886400,
+          "values": [
+            8,
+            13,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Nov 1 – 7, 2026",
+          "partial": false,
+          "time": "2026-11-01T00:00:00Z",
+          "timestamp": 1793491200,
+          "values": [
+            4,
+            10,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Nov 8 – 14, 2026",
+          "partial": false,
+          "time": "2026-11-08T00:00:00Z",
+          "timestamp": 1794096000,
+          "values": [
+            5,
+            8,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Nov 15 – 21, 2026",
+          "partial": false,
+          "time": "2026-11-15T00:00:00Z",
+          "timestamp": 1794700800,
+          "values": [
+            5,
+            11,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Nov 22 – 28, 2026",
+          "partial": false,
+          "time": "2026-11-22T00:00:00Z",
+          "timestamp": 1795305600,
+          "values": [
+            5,
+            9,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Nov 29 – Dec 5, 2026",
+          "partial": false,
+          "time": "2026-11-29T00:00:00Z",
+          "timestamp": 1795910400,
+          "values": [
+            6,
+            15,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "label": "Dec 6 – 12, 2026",
+          "partial": false,
+          "time": "2026-12-06T00:00:00Z",
+          "timestamp": 1796515200,
+          "values": [
+            6,
+            14,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "label": "Dec 13 – 19, 2026",
+          "partial": false,
+          "time": "2026-12-13T00:00:00Z",
+          "timestamp": 1797120000,
+          "values": [
+            6,
+            12,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "label": "Dec 20 – 26, 2026",
+          "partial": true,
+          "time": "2026-12-20T00:00:00Z",
+          "timestamp": 1797724800,
+          "values": [
+            5,
+            12,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "property": "web",
+      "resolution": "WEEK",
+      "source_url": "https://trends.firecrawl.dev/explore?q=Kailash+Mansarovar+Yatra%2CKailash+Yatra%2CKailash+Mansarovar+helicopter%2CKailash+parikrama%2CAdi+Kailash+Yatra&geo=IN&date=today+12-m",
+      "time": "today 12-m",
+      "warnings": [
+        {
+          "code": "partial_search_volume",
+          "keyword": "Kailash Mansarovar helicopter",
+          "message": "Google Trends has too little search volume for `Kailash Mansarovar helicopter` in IN, today 12-m in 51 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        },
+        {
+          "code": "partial_search_volume",
+          "keyword": "Kailash parikrama",
+          "message": "Google Trends has too little search volume for `Kailash parikrama` in IN, today 12-m in 37 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        },
+        {
+          "code": "partial_search_volume",
+          "keyword": "Adi Kailash Yatra",
+          "message": "Google Trends has too little search volume for `Adi Kailash Yatra` in IN, today 12-m in 21 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        }
+      ]
+    }
+  },
+  {
+    "capability": "trends/related_queries",
+    "data": {
+      "category": 0,
+      "data_status": "ok",
+      "geo": "IN",
+      "keyword": "Kailash Mansarovar Yatra",
+      "observed_at_ms": 1798324250447,
+      "property": "web",
+      "rising": [
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+by+indian+govt+cheap+cost&date=today+12-m&geo=IN",
+          "formatted_value": "+2,000%",
+          "query": "kailash mansarovar yatra 2026 by indian govt cheap cost",
+          "value": 2000
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026&date=today+12-m&geo=IN",
+          "formatted_value": "+1,200%",
+          "query": "kailash mansarovar yatra 2026",
+          "value": 1200
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+registration&date=today+12-m&geo=IN",
+          "formatted_value": "+750%",
+          "query": "kailash mansarovar yatra 2026 registration",
+          "value": 750
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+ki+yatra&date=today+12-m&geo=IN",
+          "formatted_value": "+80%",
+          "query": "kailash mansarovar ki yatra",
+          "value": 80
+        }
+      ],
+      "source_url": "https://trends.firecrawl.dev/explore?q=Kailash+Mansarovar+Yatra&geo=IN&date=today+12-m",
+      "time": "today 12-m",
+      "top": [
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026&date=today+12-m&geo=IN",
+          "formatted_value": "100",
+          "query": "kailash mansarovar yatra 2026",
+          "value": 100
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+cost&date=today+12-m&geo=IN",
+          "formatted_value": "40",
+          "query": "kailash mansarovar yatra cost",
+          "value": 40
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+ki+yatra&date=today+12-m&geo=IN",
+          "formatted_value": "23",
+          "query": "kailash mansarovar ki yatra",
+          "value": 23
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+package&date=today+12-m&geo=IN",
+          "formatted_value": "17",
+          "query": "kailash mansarovar yatra package",
+          "value": 17
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+registration&date=today+12-m&geo=IN",
+          "formatted_value": "16",
+          "query": "kailash mansarovar yatra registration",
+          "value": 16
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+route&date=today+12-m&geo=IN",
+          "formatted_value": "16",
+          "query": "kailash mansarovar yatra route",
+          "value": 16
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+price&date=today+12-m&geo=IN",
+          "formatted_value": "13",
+          "query": "kailash mansarovar yatra price",
+          "value": 13
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+registration&date=today+12-m&geo=IN",
+          "formatted_value": "12",
+          "query": "kailash mansarovar yatra 2026 registration",
+          "value": 12
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+subsidy&date=today+12-m&geo=IN",
+          "formatted_value": "9",
+          "query": "kailash mansarovar yatra subsidy",
+          "value": 9
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2025&date=today+12-m&geo=IN",
+          "formatted_value": "9",
+          "query": "kailash mansarovar yatra 2025",
+          "value": 9
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+map&date=today+12-m&geo=IN",
+          "formatted_value": "6",
+          "query": "kailash mansarovar yatra map",
+          "value": 6
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+mea&date=today+12-m&geo=IN",
+          "formatted_value": "6",
+          "query": "kailash mansarovar yatra mea",
+          "value": 6
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=cost+of+kailash+mansarovar+yatra&date=today+12-m&geo=IN",
+          "formatted_value": "6",
+          "query": "cost of kailash mansarovar yatra",
+          "value": 6
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+by+indian+govt+cheap+cost&date=today+12-m&geo=IN",
+          "formatted_value": "5",
+          "query": "kailash mansarovar yatra 2026 by indian govt cheap cost",
+          "value": 5
+        }
+      ],
+      "warnings": []
+    }
+  },
+  {
+    "capability": "trends/related_queries",
+    "data": {
+      "category": 0,
+      "data_status": "ok",
+      "geo": "",
+      "keyword": "Kailash Mansarovar Yatra",
+      "observed_at_ms": 1798324250647,
+      "property": "web",
+      "rising": [
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+registration&date=today+12-m",
+          "formatted_value": "+1,000%",
+          "query": "kailash mansarovar yatra 2026 registration",
+          "value": 1000
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026&date=today+12-m",
+          "formatted_value": "+750%",
+          "query": "kailash mansarovar yatra 2026",
+          "value": 750
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+by+indian+govt+cheap+cost&date=today+12-m",
+          "formatted_value": "+700%",
+          "query": "kailash mansarovar yatra 2026 by indian govt cheap cost",
+          "value": 700
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=nepal+kailash+mansarovar+yatra&date=today+12-m",
+          "formatted_value": "+130%",
+          "query": "nepal kailash mansarovar yatra",
+          "value": 130
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+price&date=today+12-m",
+          "formatted_value": "+70%",
+          "query": "kailash mansarovar yatra price",
+          "value": 70
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+ki+yatra&date=today+12-m",
+          "formatted_value": "+50%",
+          "query": "kailash mansarovar ki yatra",
+          "value": 50
+        },
+        {
+          "breakout": false,
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+route&date=today+12-m",
+          "formatted_value": "+40%",
+          "query": "kailash mansarovar yatra route",
+          "value": 40
+        }
+      ],
+      "source_url": "https://trends.firecrawl.dev/explore?q=Kailash+Mansarovar+Yatra&date=today+12-m",
+      "time": "today 12-m",
+      "top": [
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026&date=today+12-m",
+          "formatted_value": "100",
+          "query": "kailash mansarovar yatra 2026",
+          "value": 100
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+cost&date=today+12-m",
+          "formatted_value": "44",
+          "query": "kailash mansarovar yatra cost",
+          "value": 44
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=nepal+kailash+mansarovar+yatra&date=today+12-m",
+          "formatted_value": "28",
+          "query": "nepal kailash mansarovar yatra",
+          "value": 28
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2025&date=today+12-m",
+          "formatted_value": "25",
+          "query": "kailash mansarovar yatra 2025",
+          "value": 25
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+price&date=today+12-m",
+          "formatted_value": "23",
+          "query": "kailash mansarovar yatra price",
+          "value": 23
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+route&date=today+12-m",
+          "formatted_value": "21",
+          "query": "kailash mansarovar yatra route",
+          "value": 21
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+package&date=today+12-m",
+          "formatted_value": "17",
+          "query": "kailash mansarovar yatra package",
+          "value": 17
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+registration&date=today+12-m",
+          "formatted_value": "15",
+          "query": "kailash mansarovar yatra registration",
+          "value": 15
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+ki+yatra&date=today+12-m",
+          "formatted_value": "14",
+          "query": "kailash mansarovar ki yatra",
+          "value": 14
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=what+is+kailash+mansarovar+yatra&date=today+12-m",
+          "formatted_value": "12",
+          "query": "what is kailash mansarovar yatra",
+          "value": 12
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+news&date=today+12-m",
+          "formatted_value": "12",
+          "query": "kailash mansarovar yatra news",
+          "value": 12
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+registration&date=today+12-m",
+          "formatted_value": "11",
+          "query": "kailash mansarovar yatra 2026 registration",
+          "value": 11
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=cost+of+kailash+mansarovar+yatra&date=today+12-m",
+          "formatted_value": "9",
+          "query": "cost of kailash mansarovar yatra",
+          "value": 9
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+subsidy&date=today+12-m",
+          "formatted_value": "8",
+          "query": "kailash mansarovar yatra subsidy",
+          "value": 8
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=cost+for+kailash+mansarovar+yatra&date=today+12-m",
+          "formatted_value": "8",
+          "query": "cost for kailash mansarovar yatra",
+          "value": 8
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+map&date=today+12-m",
+          "formatted_value": "7",
+          "query": "kailash mansarovar yatra map",
+          "value": 7
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=kailash+mansarovar+yatra+2026+by+indian+govt+cheap+cost&date=today+12-m",
+          "formatted_value": "3",
+          "query": "kailash mansarovar yatra 2026 by indian govt cheap cost",
+          "value": 3
+        }
+      ],
+      "warnings": []
+    }
+  }
+]

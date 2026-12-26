@@ -141,3 +141,9 @@
 .pcat-india-filters{grid-template-columns:repeat(4,minmax(0,1fr)) auto}
 @media(max-width:1024px){.pcat-india-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.pcat-india-filters{grid-template-columns:minmax(0,1fr)}}
+.pcat-gallery-duo{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr)}
+.pcat-gallery-duo figure:first-child{grid-row:span 1}
+.kailash-product .pcat-day{overflow-wrap:anywhere;line-height:1.3}
+.kailash-product .pcat-timeline li{grid-template-columns:112px minmax(0,1fr)}
+.kailash-product .pcat-timeline li:not(:last-child)::before{left:55px}
+@media(max-width:760px){.pcat-gallery-duo{grid-template-columns:1fr 1fr;grid-template-rows:185px}.pcat-gallery-duo figure:first-child{grid-column:span 1;grid-row:span 1}.kailash-product .pcat-timeline li{grid-template-columns:80px minmax(0,1fr);gap:10px}.kailash-product .pcat-timeline li:not(:last-child)::before{left:39px}.kailash-product .pcat-day{font-size:11px}}

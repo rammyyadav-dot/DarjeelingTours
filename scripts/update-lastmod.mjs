@@ -20,6 +20,7 @@ const GROUPS = {
   international: ["lib/international-data.ts", "app/international"],
   nepal: ["lib/nepal-plans.ts", "lib/nepal-india-plans.ts", "lib/nepal-holidays.ts", "lib/nepal-photos.json", "app/nepal-tour-packages"],
   bhutan: ["lib/bhutan-plans.ts", "lib/bhutan-india-plans.ts", "lib/bhutan-holidays.ts", "lib/bhutan-photos.json", "app/bhutan-tour-packages"],
+  kailash: ["lib/kailash-plans.ts","lib/kailash-india-plans.ts","lib/kailash-holidays.ts","lib/kailash-photos.json","app/kailash-mansarovar-yatra"],
   tawang: ["lib/tawang-data.ts", "lib/destinations.ts", "lib/data", "app/tawang-meghalaya-tours"],
   assam: ["lib/assam-data.ts", "lib/destinations.ts", "lib/data", "app/assam-kaziranga-tours"],
   sikkim: ["lib/sikkim-data.ts", "lib/destinations.ts", "lib/data", "app/north-sikkim-gangtok-tours"],

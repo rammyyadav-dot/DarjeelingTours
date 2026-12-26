@@ -12,7 +12,7 @@ export const journeys = [
     check: "Share your nationality and travel dates so the quote can separate entry formalities, applicable sustainable development fees, guides and transport. Allow extra time if arriving by road through Phuentsholing."
   },
   {
-    name: "Kailash Mansarovar", path: "kailash-mansarovar-yatra", route: "Lake Manasarovar and Mount Kailash",
+    name: "Kailash Mansarovar", path: "kailash-mansarovar-yatra", route: "200 pilgrimage planning options · Kailash, Mansarovar, aerial darshan and official-route information",
     plan: "Start by checking which pilgrimage routes are open to your passport holders. A visit to the lake and the high-altitude trek around Mount Kailash are different commitments. Tell us whether you are considering the lake alone or the full parikrama.",
     check: "Enquiries only. No departure is confirmed. Verify current official permissions, medical eligibility and route access before paying. Discuss altitude risks with a doctor and request a written acclimatisation, evacuation and insurance plan."
   }

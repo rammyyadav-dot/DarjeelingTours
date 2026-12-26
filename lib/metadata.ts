@@ -128,10 +128,16 @@ export const sections = {
     tags: ["Bhutan tour package from India", "Bhutan tour package from Surat", "Bhutan package cost", "Bhutan tour package from Kolkata", "Bhutan from Siliguri"],
   },
   "kailash-mansarovar-yatra": {
-    title: "Kailash Mansarovar Yatra | Darjeeling Tours",
-    description: "Plan a visit to Lake Manasarovar and Mount Kailash. Check travel requirements, route options and what to confirm before booking.",
-    heading: "Kailash Mansarovar Yatra", label: "Lake Manasarovar and Mount Kailash",
-    tags: ["Kailash Mansarovar Yatra", "Lake Manasarovar and Mount Kailash", "Himalayan journeys"],
+    title: "Kailash Mansarovar Yatra: 200 Plans | Darjeeling Tours",
+    description: "Explore 200 Kailash Mansarovar pilgrimage planning concepts, Indian departures, aerial darshan, permits, route status and official MEA guidance.",
+    heading: "Kailash Mansarovar Yatra", label: "200 global and Indian pilgrimage plans",
+    tags: ["Kailash Mansarovar Yatra","Kailash Yatra 2027","Kailash Yatra route","Kailash aerial darshan","Kailash registration and cost"],
+  },
+  "kailash-from-india": {
+    title: "100 Kailash Yatra Plans from India | Darjeeling Tours",
+    description: "Compare 100 Kailash Mansarovar Yatra plans from 20 Indian cities. Route status, aerial darshan, entry permits, MEA support and INR enquiries.",
+    heading: "Kailash Mansarovar Yatra from India", label: "100 plans · 20 departure cities",
+    tags: ["Kailash Mansarovar Yatra from India","Kailash Yatra from Surat","Kailash Yatra from Lucknow","Kailash aerial darshan","Kailash Mansarovar Yatra cost"],
   },
   international: {
     title: "Holidays for International Travellers | Darjeeling Tours",

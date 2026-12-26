@@ -1,0 +1,82 @@
+{
+  "kailash": {
+    "base": "https://images.unsplash.com/photo-1691166502012-5dc9c769a1d3",
+    "alt": "Mount Kailash in Tibet, China",
+    "source": "https://unsplash.com/photos/mount-kailash-in-tibet-jjr93dEketA"
+  },
+  "kailash2": {
+    "base": "https://images.unsplash.com/photo-1619879064240-8303d5181c19",
+    "alt": "Sacred Mount Kailash and snow-covered slopes",
+    "source": "https://unsplash.com/photos/rocky-mountain-under-cloudy-sky-during-daytime-TC_Wc80mN_A"
+  },
+  "kailash3": {
+    "base": "https://images.unsplash.com/photo-1619879062987-7fb6010aa177",
+    "alt": "Mount Kailash beneath high plateau skies",
+    "source": "https://unsplash.com/photos/brown-rocky-mountain-under-blue-sky-SA69d6PWMnQ"
+  },
+  "kailashroad": {
+    "base": "https://images.unsplash.com/photo-1735988720671-ea8e2e92b980",
+    "alt": "Distant Mount Kailash from the Tibetan plateau",
+    "source": "https://unsplash.com/photos/a-mountain-with-a-snow-covered-peak-in-the-distance-WeOY2mDVZ_A"
+  },
+  "lake": {
+    "base": "https://images.unsplash.com/photo-1619879064759-f8e0b40b87a3",
+    "alt": "Pilgrims near sacred Lake Manasarovar in Tibet",
+    "source": "https://unsplash.com/photos/people-standing-on-brown-field-near-mountain-under-white-clouds-during-daytime-8-a8QrUJQmU"
+  },
+  "lhasa": {
+    "base": "https://images.unsplash.com/photo-1703842079863-20413f288d03",
+    "alt": "Potala Palace in Lhasa, Tibet",
+    "source": "https://unsplash.com/photos/a-large-white-and-red-building-on-top-of-a-hill-swzAUmQ8hFg"
+  },
+  "lamps": {
+    "base": "https://images.unsplash.com/photo-1792929336324-e5188b5120db",
+    "alt": "Butter lamps at Jokhang Temple, Lhasa",
+    "source": "https://unsplash.com/photos/person-lighting-butter-lamps-in-temple-kJq5u-IaY6I"
+  },
+  "plateau": {
+    "base": "https://images.unsplash.com/photo-1764728276474-1bc3e0c77b41",
+    "alt": "Tibetan plateau lake and snow-capped mountains (regional scenery, not Mansarovar)",
+    "source": "https://unsplash.com/photos/turquoise-lake-with-snow-capped-mountains-and-rocky-shore-grl9e_wCCTk"
+  },
+  "adi": {
+    "base": "https://images.unsplash.com/photo-1718429205172-0d91b73ab23c",
+    "alt": "Adi Kailash region, Uttarakhand, India (distinct from Mount Kailash in Tibet)",
+    "source": "https://unsplash.com/photos/a-mountain-range-with-snow-capped-mountains-in-the-background-CS3hS-zvI_k"
+  },
+  "haridwar": {
+    "base": "https://images.unsplash.com/photo-1709140683704-96f4f9402b61",
+    "alt": "Ganga and Haridwar, Uttarakhand, India",
+    "source": "https://unsplash.com/photos/a-view-of-a-city-and-a-river-from-a-hill-f64-NxQJKa0"
+  },
+  "adi2": {
+    "base": "https://images.unsplash.com/photo-1685102552926-b676450a1a46",
+    "alt": "Mountains near Adi Kailash in India",
+    "source": "https://unsplash.com/photos/a-large-mountain-covered-in-snow-under-a-blue-sky-B1YOcsPEalo"
+  },
+  "ganga": {
+    "base": "https://images.unsplash.com/photo-1653392083932-d5e9e7d2ccd1",
+    "alt": "Har Ki Pauri ghats in Haridwar",
+    "source": "https://unsplash.com/photos/a-crowd-of-people-standing-on-top-of-a-bridge-MoKhIYds-6A"
+  },
+  "ganga2": {
+    "base": "https://images.unsplash.com/photo-1676744846995-16b700a00d57",
+    "alt": "Sunrise over the Ganga near Haridwar",
+    "source": "https://unsplash.com/photos/the-sun-is-setting-over-a-body-of-water-5FzLX0FJM40"
+  },
+  "kathmandu": {
+    "base": "https://images.unsplash.com/photo-1706188370039-e0cf9bd6ea16",
+    "alt": "Kathmandu Durbar Square",
+    "source": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-building-FTxTyNog7BY"
+  },
+  "boudha": {
+    "base": "https://images.unsplash.com/photo-1611516491426-03025e6043c8",
+    "alt": "Boudhanath Stupa in Kathmandu",
+    "source": "https://unsplash.com/photos/boudhanath-stupa-in-kathmandu-city-KKm1ua7MSf0"
+  },
+  "pashupati": {
+    "base": "https://images.unsplash.com/photo-1755010585956-d32a7036ea87",
+    "alt": "Pashupatinath Temple architecture, Kathmandu",
+    "source": "https://unsplash.com/photos/traditional-buildings-with-a-pagoda-roof-at-pashupatinath-6sEncajzmX4"
+  }
+}
