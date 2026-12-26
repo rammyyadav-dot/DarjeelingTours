@@ -135,3 +135,9 @@
 .pcat-origin-info h3{margin:0 0 8px}
 .pcat-origin-info p{margin:8px 0}
 @media(max-width:640px){.pcat-origin-promo{align-items:start;flex-direction:column}.pcat-origin-promo .pill{width:100%;justify-content:center}.pcat-city-shortcuts{gap:5px}.pcat-city-shortcuts a{font-size:12px;padding:8px 10px}}
+
+/* India departure catalogue retains the same brand and mobile grid. */
+.nepal-india-promo{background:var(--cloud);border:1px solid var(--ice);border-radius:16px;padding:24px;margin:22px 0 30px}
+.pcat-india-filters{grid-template-columns:repeat(4,minmax(0,1fr)) auto}
+@media(max-width:1024px){.pcat-india-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.pcat-india-filters{grid-template-columns:minmax(0,1fr)}}

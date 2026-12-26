@@ -104,10 +104,16 @@ export const sections = {
     tags: ["Tawang tour packages", "Laitlum Canyon tour", "Cherrapunji Sohra tour"],
   },
   "nepal-tour-packages": {
-    title: "100 Nepal Tour Packages & Holidays | Darjeeling Tours",
-    description: "Explore 100 Nepal holidays: Kathmandu, Pokhara, Everest treks, Chitwan safaris, Lumbini and luxury tours. Compare itineraries and request a quote.",
-    heading: "Nepal Tour Packages", label: "100 tailor-made Himalayan holidays",
+    title: "200 Nepal Tour Packages & Holidays | Darjeeling Tours",
+    description: "Explore 200 Nepal holidays, including 100 India departures. Compare Kathmandu, Pokhara, Everest, Chitwan, Lumbini and luxury trips. Request a quote.",
+    heading: "Nepal Tour Packages", label: "200 tailor-made Himalayan holidays",
     tags: ["Nepal tour packages", "Nepal holidays", "Everest Base Camp trek", "Kathmandu Pokhara tours", "Chitwan safari", "Lumbini pilgrimage"],
+  },
+  "nepal-from-india": {
+    title: "100 Nepal Tour Packages from India | Darjeeling Tours",
+    description: "Compare 100 Nepal tour packages from 20 Indian cities: Surat, Mumbai, Ahmedabad, Delhi and more. Tailored itineraries, entry guidance and INR quotes.",
+    heading: "Nepal Tour Packages from India", label: "100 holidays · 20 departure cities",
+    tags: ["Nepal tour packages from India","Nepal tour package from Surat","Nepal tours from Mumbai","Nepal Muktinath yatra","Nepal family holiday"],
   },
   "bhutan-tour-packages": {
     title: "Bhutan Tour Packages | Darjeeling Tours",

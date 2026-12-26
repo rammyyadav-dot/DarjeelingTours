@@ -12,7 +12,7 @@ rows = Path("lib/nepal-plans.ts").read_text().split("`")[1].strip().splitlines()
 photos = json.loads(Path("lib/nepal-photos.json").read_text())
 catalogue = Path("out/nepal-tour-packages.html").read_text()
 urls = [e.text for e in ET.parse("out/sitemap.xml").findall(".//{*}loc")]
-nepal = [u for u in urls if u.startswith(BASE + "/")]
+nepal = [u for u in urls if u.startswith(BASE + "/") and not re.search(r"/[^/]+-from-(?:surat|ahmedabad|mumbai|pune|new-delhi|bengaluru|hyderabad|chennai|kolkata|vadodara|rajkot|gurugram|noida|coimbatore|jaipur|nagpur|indore|lucknow|kochi|visakhapatnam)$",u) and u!=BASE+"/from-india"]
 assert len(rows) == len(nepal) == len(set(nepal)) == 100
 assert urls.count(BASE) == 1
 assert Counter(r.split("|")[0] for r in rows) == {"classic":20,"comfort":15,"trek":25,"wildlife":10,"spiritual":15,"adventure":15}

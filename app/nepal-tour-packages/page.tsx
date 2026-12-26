@@ -1,5 +1,5 @@
 import { sectionMetadata } from "@/lib/metadata"
-import { NEPAL_GUIDANCE, NEPAL_CATEGORIES, nepalPhoto, nepalProducts } from "@/lib/nepal-holidays"
+import { NEPAL_GUIDANCE, NEPAL_INDIA_HUB, nepalPhoto } from "@/lib/nepal-holidays"
 import { Globe2, MountainSnow, ShieldCheck, ArrowUpRight } from "lucide-react"
 import NepalCatalogue from "./catalogue"
 import "../packages/packages.css"
@@ -10,11 +10,12 @@ export default function Page(){
  return <main id="content" className="package-collection">
   <section className="pcat-hero">
    <img src={hero.src} srcSet={hero.srcSet} alt={hero.alt} sizes="100vw" width={1600} height={1000} fetchPriority="high"/>
-   <div className="pcat-hero-copy"><span className="pcat-eyebrow">Darjeeling Tours · Himalayan journeys</span><h1>Nepal tour packages.</h1><p>Beyond the ordinary: 100 tailor-made Nepal holidays. From Kathmandu's living heritage and Pokhara's lakes to Himalayan trekking, wildlife sanctuaries and the sacred gardens of Lumbini.</p><a className="pill warm" href="#browse">Discover Nepal holidays <ArrowUpRight size={18}/></a></div>
+   <div className="pcat-hero-copy"><span className="pcat-eyebrow">Darjeeling Tours · Himalayan journeys</span><h1>Nepal tour packages.</h1><p>Beyond the ordinary: 200 tailor-made Nepal holidays, including 100 departure editions for Indian travellers. From Kathmandu's living heritage and Pokhara's lakes to Himalayan trekking, wildlife sanctuaries and the sacred gardens of Lumbini.</p><a className="pill warm" href="#browse">Discover Nepal holidays <ArrowUpRight size={18}/></a></div>
   </section>
   <div className="pcat-wrap">
-   <div className="pcat-facts"><div><MountainSnow size={27}/><b>100 original itineraries</b><span>From short escapes to extended expeditions</span></div><div><Globe2 size={27}/><b>Global travellers welcome</b><span>Arrive via Kathmandu, transport quoted separately</span></div><div><ShieldCheck size={27}/><b>Tailor-made written quotes</b><span>Guides, permits and availability reconfirmed</span></div></div>
+   <div className="pcat-facts"><div><MountainSnow size={27}/><b>200 holiday products</b><span>From short escapes to extended expeditions</span></div><div><Globe2 size={27}/><b>Global travellers welcome</b><span>Arrive via Kathmandu, transport quoted separately</span></div><div><ShieldCheck size={27}/><b>Tailor-made written quotes</b><span>Guides, permits and availability reconfirmed</span></div></div>
    <section className="pcat-intro"><span className="label">Explore by experience</span><h2>Find your Nepal holiday</h2><p>Choose from classic cultural circuits, premium private journeys, family tours, trekking routes, lowland wildlife and pilgrimage experiences. Our recommended selection reflects widely offered tourism experiences, not an audited global booking ranking. All plans are illustrative and customisable.</p></section>
+   <section className="pcat-section nepal-india-promo"><span className="label">Departing from India?</span><h2>Find a Nepal trip from your city.</h2><p>100 tailored Nepal holidays from 20 Indian markets, including Surat, Ahmedabad, Mumbai, Pune, New Delhi, Bengaluru and Chennai. Compare flights, INR quotations and India-specific travel guidance.</p><a className="pill" href={NEPAL_INDIA_HUB}>Explore Nepal from India <ArrowUpRight size={18}/></a></section>
    <NepalCatalogue/>
    <section className="pcat-section"><span className="label">Travel essentials</span><h2>Plan your Himalayan journey</h2><div className="pcat-info-grid">
      <div><h3>Arrival & transport</h3><p>Most itineraries begin and end in Kathmandu (KTM). Domestic flights, mountain roads and border connections depend on schedules and conditions. Tell us your origin and citizenship for route-specific help.</p></div>
