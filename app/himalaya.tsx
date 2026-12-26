@@ -2,7 +2,7 @@ import { wa } from "@/lib/whatsapp"
 
 export const journeys = [
   {
-    name: "Nepal", path: "nepal-tour-packages", route: "Kathmandu, Bhaktapur and Pokhara",
+    name: "Nepal", path: "nepal-tour-packages", route: "100 holidays · Kathmandu, Pokhara, Everest, Chitwan and Lumbini",
     plan: "Start with two nights in Kathmandu for the old city and a day in Bhaktapur. Allow a travel day to Pokhara, then spend two nights near Phewa Lake. Return to Kathmandu the day before your onward flight.",
     check: "Compare a road transfer with a domestic flight. Ask for separate prices for heritage entry tickets, a local guide and the journey back to Kathmandu."
   },

@@ -1,0 +1,92 @@
+{
+  "kathmandu": {
+    "base": "https://images.unsplash.com/photo-1706188370039-e0cf9bd6ea16",
+    "alt": "Kathmandu Durbar Square",
+    "source": "https://unsplash.com/photos/a-group-of-people-standing-in-front-of-a-building-FTxTyNog7BY"
+  },
+  "boudha": {
+    "base": "https://images.unsplash.com/photo-1611516491426-03025e6043c8",
+    "alt": "Boudhanath Stupa in Kathmandu",
+    "source": "https://unsplash.com/photos/boudhanath-stupa-in-kathmandu-city-KKm1ua7MSf0"
+  },
+  "bhaktapur": {
+    "base": "https://images.unsplash.com/photo-1775707990710-c18a44fc519b",
+    "alt": "Traditional temple architecture in Nepal",
+    "source": "https://unsplash.com/photos/ancient-temple-complex-with-ornate-architecture-under-blue-sky-HVL8YtWpAq8"
+  },
+  "pokhara": {
+    "base": "https://images.unsplash.com/photo-1706187975952-33765f844667",
+    "alt": "Boats on Phewa Lake, Pokhara",
+    "source": "https://unsplash.com/photos/a-group-of-boats-sitting-on-top-of-a-lake-uz3u87NwS3s"
+  },
+  "fishtail": {
+    "base": "https://images.unsplash.com/photo-1770102209634-5c0a2a5c0622",
+    "alt": "Machhapuchhre near Pokhara",
+    "source": "https://unsplash.com/photos/snow-capped-mountain-peak-bathed-in-sunlight-YCja09OBTcA"
+  },
+  "chitwan": {
+    "base": "https://images.unsplash.com/photo-1763879182247-f1ef19317519",
+    "alt": "Rhino in Chitwan National Park",
+    "source": "https://unsplash.com/photos/a-rhinoceros-walks-through-a-grassy-field-Yq47MDLA-ik"
+  },
+  "everest": {
+    "base": "https://images.unsplash.com/photo-1755621089875-946937e8b609",
+    "alt": "Mountain scenery in the Everest Base Camp region",
+    "source": "https://unsplash.com/photos/snow-capped-mountains-under-a-clear-blue-sky-with-prayer-flags-dQ2Qkc8ke38"
+  },
+  "khumbu": {
+    "base": "https://images.unsplash.com/photo-1751566911145-a1b71fb77bbf",
+    "alt": "Hiker in the Khumbu region",
+    "source": "https://unsplash.com/photos/a-hiker-admiring-mountains-in-nepal-_NBnkp_uEpw"
+  },
+  "annapurna": {
+    "base": "https://images.unsplash.com/photo-1668402786143-1c81c818e315",
+    "alt": "Annapurna foothill scenery near Ghandruk",
+    "source": "https://unsplash.com/photos/a-valley-with-clouds-PNdGnNaz84I"
+  },
+  "langtang": {
+    "base": "https://images.unsplash.com/photo-1741755072624-7dffb6bed861",
+    "alt": "Hikers in the Langtang mountain valley",
+    "source": "https://unsplash.com/photos/hikers-trek-through-a-beautiful-mountain-valley-weo0tAmTJco"
+  },
+  "mustang": {
+    "base": "https://images.unsplash.com/photo-1773428050189-b0641c4a0313",
+    "alt": "Kagbeni village, Mustang",
+    "source": "https://unsplash.com/photos/terraced-fields-in-a-mountain-valley-with-a-village-NOmsqTRABvw"
+  },
+  "uppermustang": {
+    "base": "https://images.unsplash.com/photo-1758701320640-048f894e6639",
+    "alt": "Upper Mustang's dry mountain landscape",
+    "source": "https://unsplash.com/photos/mountain-village-nestled-in-dry-arid-landscape--Jd_T2flhQ0"
+  },
+  "lumbini": {
+    "base": "https://images.unsplash.com/photo-1754923472015-70559d5d37fb",
+    "alt": "Monastery walkway in Lumbini",
+    "source": "https://unsplash.com/photos/covered-walkway-with-red-pillars-and-green-garden-H7Gb_3guqlM"
+  },
+  "lumbini2": {
+    "base": "https://images.unsplash.com/photo-1754923471765-d69c1a01c8ed",
+    "alt": "Buddhist temple art in Lumbini",
+    "source": "https://unsplash.com/photos/golden-buddha-statue-in-ornate-temple-setting-btAGrzM4auU"
+  },
+  "manaslu": {
+    "base": "https://images.unsplash.com/photo-1747409601591-9e63a02c5396",
+    "alt": "Mountain landscape on the Manaslu Circuit",
+    "source": "https://unsplash.com/photos/mountains-rise-over-a-frozen-landscape-under-a-blue-sky-xfYDfsY0_P4"
+  },
+  "pashupati": {
+    "base": "https://images.unsplash.com/photo-1755010585956-d32a7036ea87",
+    "alt": "Pashupatinath Temple architecture, Kathmandu",
+    "source": "https://unsplash.com/photos/traditional-buildings-with-a-pagoda-roof-at-pashupatinath-6sEncajzmX4"
+  },
+  "janakpur": {
+    "base": "https://images.unsplash.com/photo-1785774134526-fa4de1aa6674",
+    "alt": "Janaki Mandir, Janakpur",
+    "source": "https://unsplash.com/photos/ornate-temple-with-people-gathered-in-a-large-open-area-ffCqcJrccJc"
+  },
+  "bardia": {
+    "base": "https://images.unsplash.com/photo-1742274608093-69322092f879",
+    "alt": "Lowland countryside in Bardiya, Nepal",
+    "source": "https://unsplash.com/photos/a-misty-landscape-with-green-fields-and-trees-lx_ZYNWfFgk"
+  }
+}
