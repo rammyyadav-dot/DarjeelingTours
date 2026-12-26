@@ -116,10 +116,16 @@ export const sections = {
     tags: ["Nepal tour packages from India","Nepal tour package from Surat","Nepal tours from Mumbai","Nepal Muktinath yatra","Nepal family holiday"],
   },
   "bhutan-tour-packages": {
-    title: "Bhutan Tour Packages | Darjeeling Tours",
-    description: "Plan a visit to Thimphu, Punakha and Paro. Check travel requirements, route options and what to confirm before booking.",
-    heading: "Bhutan Tour Packages", label: "Thimphu, Punakha and Paro",
+    title: "200 Bhutan Tour Packages & Holidays | Darjeeling Tours",
+    description: "Compare 200 Bhutan holidays, including 100 India departures. Explore Paro, Thimphu, Punakha, Tiger’s Nest, festivals and treks. Request a quote.",
+    heading: "Bhutan Tour Packages", label: "200 tailor-made Bhutan holidays",
     tags: ["Bhutan Tour Packages", "Thimphu, Punakha and Paro", "Himalayan journeys"],
+  },
+  "bhutan-from-india": {
+    title: "100 Bhutan Tour Packages from India | Darjeeling Tours",
+    description: "Compare 100 Bhutan holidays from 20 Indian cities, including Surat, Delhi, Mumbai, Kolkata and Bengaluru. Day-by-day itineraries, SDF and INR quotes.",
+    heading: "Bhutan Tour Packages from India", label: "100 holidays · 20 departure cities",
+    tags: ["Bhutan tour package from India", "Bhutan tour package from Surat", "Bhutan package cost", "Bhutan tour package from Kolkata", "Bhutan from Siliguri"],
   },
   "kailash-mansarovar-yatra": {
     title: "Kailash Mansarovar Yatra | Darjeeling Tours",

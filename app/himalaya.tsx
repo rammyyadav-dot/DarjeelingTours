@@ -7,7 +7,7 @@ export const journeys = [
     check: "Compare a road transfer with a domestic flight. Ask for separate prices for heritage entry tickets, a local guide and the journey back to Kathmandu."
   },
   {
-    name: "Bhutan", path: "bhutan-tour-packages", route: "Thimphu, Punakha and Paro",
+    name: "Bhutan", path: "bhutan-tour-packages", route: "200 holidays · Paro, Thimphu, Punakha, Phobjikha and Bumthang",
     plan: "From Paro airport, travel to Thimphu for two nights. Cross Dochula Pass to Punakha for a night by the valley, then return to Paro for two nights. Reserve a full day for the Tiger’s Nest hike or choose a gentler visit to the town and museum.",
     check: "Share your nationality and travel dates so the quote can separate entry formalities, applicable sustainable development fees, guides and transport. Allow extra time if arriving by road through Phuentsholing."
   },

@@ -1,0 +1,1290 @@
+[
+  {
+    "capability": "trends/interest_over_time",
+    "data": {
+      "averages": [
+        22,
+        0,
+        61,
+        2,
+        0
+      ],
+      "category": 0,
+      "data_status": "ok",
+      "geo": "IN",
+      "keywords": [
+        "Bhutan tour package",
+        "Bhutan honeymoon package",
+        "Bhutan trip",
+        "Tiger Nest Bhutan",
+        "Bhutan tour package from India"
+      ],
+      "observed_at_ms": 1798323103504,
+      "points": [
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Dec 21 – 27, 2025",
+          "partial": false,
+          "time": "2025-12-21T00:00:00Z",
+          "timestamp": 1766275200,
+          "values": [
+            29,
+            0,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "Dec 28, 2025 – Jan 3, 2026",
+          "partial": false,
+          "time": "2025-12-28T00:00:00Z",
+          "timestamp": 1766880000,
+          "values": [
+            24,
+            0,
+            58,
+            14,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jan 4 – 10, 2026",
+          "partial": false,
+          "time": "2026-01-04T00:00:00Z",
+          "timestamp": 1767484800,
+          "values": [
+            24,
+            0,
+            59,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jan 11 – 17, 2026",
+          "partial": false,
+          "time": "2026-01-11T00:00:00Z",
+          "timestamp": 1768089600,
+          "values": [
+            32,
+            0,
+            52,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jan 18 – 24, 2026",
+          "partial": false,
+          "time": "2026-01-18T00:00:00Z",
+          "timestamp": 1768694400,
+          "values": [
+            22,
+            0,
+            58,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jan 25 – 31, 2026",
+          "partial": false,
+          "time": "2026-01-25T00:00:00Z",
+          "timestamp": 1769299200,
+          "values": [
+            23,
+            0,
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Feb 1 – 7, 2026",
+          "partial": false,
+          "time": "2026-02-01T00:00:00Z",
+          "timestamp": 1769904000,
+          "values": [
+            19,
+            0,
+            40,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Feb 8 – 14, 2026",
+          "partial": false,
+          "time": "2026-02-08T00:00:00Z",
+          "timestamp": 1770508800,
+          "values": [
+            29,
+            0,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Feb 15 – 21, 2026",
+          "partial": false,
+          "time": "2026-02-15T00:00:00Z",
+          "timestamp": 1771113600,
+          "values": [
+            27,
+            0,
+            69,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Feb 22 – 28, 2026",
+          "partial": false,
+          "time": "2026-02-22T00:00:00Z",
+          "timestamp": 1771718400,
+          "values": [
+            23,
+            0,
+            51,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Mar 1 – 7, 2026",
+          "partial": false,
+          "time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200,
+          "values": [
+            23,
+            0,
+            66,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Mar 8 – 14, 2026",
+          "partial": false,
+          "time": "2026-03-08T00:00:00Z",
+          "timestamp": 1772928000,
+          "values": [
+            31,
+            0,
+            60,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Mar 15 – 21, 2026",
+          "partial": false,
+          "time": "2026-03-15T00:00:00Z",
+          "timestamp": 1773532800,
+          "values": [
+            30,
+            0,
+            77,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Mar 22 – 28, 2026",
+          "partial": false,
+          "time": "2026-03-22T00:00:00Z",
+          "timestamp": 1774137600,
+          "values": [
+            42,
+            0,
+            72,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Mar 29 – Apr 4, 2026",
+          "partial": false,
+          "time": "2026-03-29T00:00:00Z",
+          "timestamp": 1774742400,
+          "values": [
+            30,
+            0,
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Apr 5 – 11, 2026",
+          "partial": false,
+          "time": "2026-04-05T00:00:00Z",
+          "timestamp": 1775347200,
+          "values": [
+            25,
+            0,
+            72,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Apr 12 – 18, 2026",
+          "partial": false,
+          "time": "2026-04-12T00:00:00Z",
+          "timestamp": 1775952000,
+          "values": [
+            31,
+            0,
+            78,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "Apr 19 – 25, 2026",
+          "partial": false,
+          "time": "2026-04-19T00:00:00Z",
+          "timestamp": 1776556800,
+          "values": [
+            31,
+            0,
+            90,
+            14,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Apr 26 – May 2, 2026",
+          "partial": false,
+          "time": "2026-04-26T00:00:00Z",
+          "timestamp": 1777161600,
+          "values": [
+            49,
+            0,
+            100,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "May 3 – 9, 2026",
+          "partial": false,
+          "time": "2026-05-03T00:00:00Z",
+          "timestamp": 1777766400,
+          "values": [
+            28,
+            0,
+            83,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "May 10 – 16, 2026",
+          "partial": false,
+          "time": "2026-05-10T00:00:00Z",
+          "timestamp": 1778371200,
+          "values": [
+            21,
+            0,
+            64,
+            12,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "May 17 – 23, 2026",
+          "partial": false,
+          "time": "2026-05-17T00:00:00Z",
+          "timestamp": 1778976000,
+          "values": [
+            26,
+            0,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "May 24 – 30, 2026",
+          "partial": false,
+          "time": "2026-05-24T00:00:00Z",
+          "timestamp": 1779580800,
+          "values": [
+            37,
+            0,
+            83,
+            15,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "May 31 – Jun 6, 2026",
+          "partial": false,
+          "time": "2026-05-31T00:00:00Z",
+          "timestamp": 1780185600,
+          "values": [
+            42,
+            0,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jun 7 – 13, 2026",
+          "partial": false,
+          "time": "2026-06-07T00:00:00Z",
+          "timestamp": 1780790400,
+          "values": [
+            20,
+            0,
+            84,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jun 14 – 20, 2026",
+          "partial": false,
+          "time": "2026-06-14T00:00:00Z",
+          "timestamp": 1781395200,
+          "values": [
+            29,
+            0,
+            56,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jun 21 – 27, 2026",
+          "partial": false,
+          "time": "2026-06-21T00:00:00Z",
+          "timestamp": 1782000000,
+          "values": [
+            22,
+            0,
+            46,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jun 28 – Jul 4, 2026",
+          "partial": false,
+          "time": "2026-06-28T00:00:00Z",
+          "timestamp": 1782604800,
+          "values": [
+            24,
+            0,
+            58,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jul 5 – 11, 2026",
+          "partial": false,
+          "time": "2026-07-05T00:00:00Z",
+          "timestamp": 1783209600,
+          "values": [
+            0,
+            0,
+            57,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jul 12 – 18, 2026",
+          "partial": false,
+          "time": "2026-07-12T00:00:00Z",
+          "timestamp": 1783814400,
+          "values": [
+            13,
+            0,
+            47,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jul 19 – 25, 2026",
+          "partial": false,
+          "time": "2026-07-19T00:00:00Z",
+          "timestamp": 1784419200,
+          "values": [
+            0,
+            0,
+            60,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Jul 26 – Aug 1, 2026",
+          "partial": false,
+          "time": "2026-07-26T00:00:00Z",
+          "timestamp": 1785024000,
+          "values": [
+            22,
+            0,
+            41,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Aug 2 – 8, 2026",
+          "partial": false,
+          "time": "2026-08-02T00:00:00Z",
+          "timestamp": 1785628800,
+          "values": [
+            17,
+            0,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Aug 9 – 15, 2026",
+          "partial": false,
+          "time": "2026-08-09T00:00:00Z",
+          "timestamp": 1786233600,
+          "values": [
+            19,
+            0,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            false,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "Aug 16 – 22, 2026",
+          "partial": false,
+          "time": "2026-08-16T00:00:00Z",
+          "timestamp": 1786838400,
+          "values": [
+            0,
+            0,
+            49,
+            15,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Aug 23 – 29, 2026",
+          "partial": false,
+          "time": "2026-08-23T00:00:00Z",
+          "timestamp": 1787443200,
+          "values": [
+            26,
+            0,
+            72,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Aug 30 – Sep 5, 2026",
+          "partial": false,
+          "time": "2026-08-30T00:00:00Z",
+          "timestamp": 1788048000,
+          "values": [
+            22,
+            0,
+            36,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Sep 6 – 12, 2026",
+          "partial": false,
+          "time": "2026-09-06T00:00:00Z",
+          "timestamp": 1788652800,
+          "values": [
+            19,
+            0,
+            38,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Sep 13 – 19, 2026",
+          "partial": false,
+          "time": "2026-09-13T00:00:00Z",
+          "timestamp": 1789257600,
+          "values": [
+            20,
+            0,
+            61,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Sep 20 – 26, 2026",
+          "partial": false,
+          "time": "2026-09-20T00:00:00Z",
+          "timestamp": 1789862400,
+          "values": [
+            0,
+            0,
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Sep 27 – Oct 3, 2026",
+          "partial": false,
+          "time": "2026-09-27T00:00:00Z",
+          "timestamp": 1790467200,
+          "values": [
+            21,
+            0,
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Oct 4 – 10, 2026",
+          "partial": false,
+          "time": "2026-10-04T00:00:00Z",
+          "timestamp": 1791072000,
+          "values": [
+            0,
+            0,
+            49,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Oct 11 – 17, 2026",
+          "partial": false,
+          "time": "2026-10-11T00:00:00Z",
+          "timestamp": 1791676800,
+          "values": [
+            15,
+            0,
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Oct 18 – 24, 2026",
+          "partial": false,
+          "time": "2026-10-18T00:00:00Z",
+          "timestamp": 1792281600,
+          "values": [
+            17,
+            0,
+            57,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "Oct 25 – 31, 2026",
+          "partial": false,
+          "time": "2026-10-25T00:00:00Z",
+          "timestamp": 1792886400,
+          "values": [
+            16,
+            0,
+            58,
+            13,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Nov 1 – 7, 2026",
+          "partial": false,
+          "time": "2026-11-01T00:00:00Z",
+          "timestamp": 1793491200,
+          "values": [
+            22,
+            0,
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Nov 8 – 14, 2026",
+          "partial": false,
+          "time": "2026-11-08T00:00:00Z",
+          "timestamp": 1794096000,
+          "values": [
+            24,
+            0,
+            69,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Nov 15 – 21, 2026",
+          "partial": false,
+          "time": "2026-11-15T00:00:00Z",
+          "timestamp": 1794700800,
+          "values": [
+            18,
+            0,
+            60,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Nov 22 – 28, 2026",
+          "partial": false,
+          "time": "2026-11-22T00:00:00Z",
+          "timestamp": 1795305600,
+          "values": [
+            20,
+            0,
+            61,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "label": "Nov 29 – Dec 5, 2026",
+          "partial": false,
+          "time": "2026-11-29T00:00:00Z",
+          "timestamp": 1795910400,
+          "values": [
+            20,
+            0,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "label": "Dec 6 – 12, 2026",
+          "partial": false,
+          "time": "2026-12-06T00:00:00Z",
+          "timestamp": 1796515200,
+          "values": [
+            3,
+            0,
+            73,
+            1,
+            0
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "label": "Dec 13 – 19, 2026",
+          "partial": false,
+          "time": "2026-12-13T00:00:00Z",
+          "timestamp": 1797120000,
+          "values": [
+            16,
+            1,
+            63,
+            6,
+            2
+          ]
+        },
+        {
+          "extends_beyond_range": false,
+          "has_data": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "label": "Dec 20 – 26, 2026",
+          "partial": true,
+          "time": "2026-12-20T00:00:00Z",
+          "timestamp": 1797724800,
+          "values": [
+            20,
+            0,
+            73,
+            9,
+            2
+          ]
+        }
+      ],
+      "property": "web",
+      "resolution": "WEEK",
+      "source_url": "https://trends.firecrawl.dev/explore?q=Bhutan+tour+package%2CBhutan+honeymoon+package%2CBhutan+trip%2CTiger+Nest+Bhutan%2CBhutan+tour+package+from+India&geo=IN&date=today+12-m",
+      "time": "today 12-m",
+      "warnings": [
+        {
+          "code": "partial_search_volume",
+          "keyword": "Bhutan tour package",
+          "message": "Google Trends has too little search volume for `Bhutan tour package` in IN, today 12-m in 5 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        },
+        {
+          "code": "partial_search_volume",
+          "keyword": "Bhutan honeymoon package",
+          "message": "Google Trends has too little search volume for `Bhutan honeymoon package` in IN, today 12-m in 52 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        },
+        {
+          "code": "partial_search_volume",
+          "keyword": "Tiger Nest Bhutan",
+          "message": "Google Trends has too little search volume for `Tiger Nest Bhutan` in IN, today 12-m in 44 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        },
+        {
+          "code": "partial_search_volume",
+          "keyword": "Bhutan tour package from India",
+          "message": "Google Trends has too little search volume for `Bhutan tour package from India` in IN, today 12-m in 51 of 53 buckets; those values are 0 with has_data false, which is not zero demand",
+          "scope": "/points"
+        }
+      ]
+    }
+  },
+  {
+    "capability": "trends/related_queries",
+    "data": {
+      "category": 0,
+      "data_status": "ok",
+      "geo": "IN",
+      "keyword": "Bhutan tour package",
+      "observed_at_ms": 1798323103574,
+      "property": "web",
+      "rising": [],
+      "source_url": "https://trends.firecrawl.dev/explore?q=Bhutan+tour+package&geo=IN&date=today+12-m",
+      "time": "today 12-m",
+      "top": [
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=nepal+tour+package&date=today+12-m&geo=IN",
+          "formatted_value": "100",
+          "query": "nepal tour package",
+          "value": 100
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+cost&date=today+12-m&geo=IN",
+          "formatted_value": "67",
+          "query": "bhutan tour package cost",
+          "value": 67
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+kolkata&date=today+12-m&geo=IN",
+          "formatted_value": "65",
+          "query": "bhutan tour package from kolkata",
+          "value": 65
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+delhi&date=today+12-m&geo=IN",
+          "formatted_value": "64",
+          "query": "bhutan tour package from delhi",
+          "value": 64
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+bangalore&date=today+12-m&geo=IN",
+          "formatted_value": "34",
+          "query": "bhutan tour package from bangalore",
+          "value": 34
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+siliguri&date=today+12-m&geo=IN",
+          "formatted_value": "33",
+          "query": "bhutan tour package from siliguri",
+          "value": 33
+        }
+      ],
+      "warnings": [
+        {
+          "code": "insufficient_search_volume",
+          "keyword": "Bhutan tour package",
+          "message": "Google Trends has too little search volume for `Bhutan tour package` in IN, today 12-m to report rising related queries; this is not zero demand",
+          "scope": "/rising"
+        }
+      ]
+    }
+  },
+  {
+    "capability": "trends/related_queries",
+    "data": {
+      "category": 0,
+      "data_status": "ok",
+      "geo": "",
+      "keyword": "Bhutan tour package",
+      "observed_at_ms": 1798323103726,
+      "property": "web",
+      "rising": [],
+      "source_url": "https://trends.firecrawl.dev/explore?q=Bhutan+tour+package&date=today+12-m",
+      "time": "today 12-m",
+      "top": [
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+india&date=today+12-m",
+          "formatted_value": "100",
+          "query": "bhutan tour package from india",
+          "value": 100
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=nepal+tour+package&date=today+12-m",
+          "formatted_value": "89",
+          "query": "nepal tour package",
+          "value": 89
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+cost&date=today+12-m",
+          "formatted_value": "85",
+          "query": "bhutan tour package cost",
+          "value": 85
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+kolkata&date=today+12-m",
+          "formatted_value": "47",
+          "query": "bhutan tour package from kolkata",
+          "value": 47
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+delhi&date=today+12-m",
+          "formatted_value": "46",
+          "query": "bhutan tour package from delhi",
+          "value": 46
+        },
+        {
+          "explore_url": "https://trends.firecrawl.dev/explore?q=bhutan+tour+package+from+siliguri&date=today+12-m",
+          "formatted_value": "20",
+          "query": "bhutan tour package from siliguri",
+          "value": 20
+        }
+      ],
+      "warnings": [
+        {
+          "code": "insufficient_search_volume",
+          "keyword": "Bhutan tour package",
+          "message": "Google Trends has too little search volume for `Bhutan tour package` in worldwide, today 12-m to report rising related queries; this is not zero demand",
+          "scope": "/rising"
+        }
+      ]
+    }
+  }
+]
