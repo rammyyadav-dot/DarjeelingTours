@@ -1,0 +1,70 @@
+.band {
+  background: #f9f6ef;
+  margin-top: clamp(3rem, 7vw, 6rem);
+  padding: clamp(16px, 2vw, 32px) 1.6%;
+  font-family: var(--display);
+  color: #593b27;
+  text-align: center;
+}
+.panel {
+  max-width: 1440px;
+  margin: auto;
+  padding: clamp(24px, 3.2vw, 50px);
+  border: 1px solid #e1d4c4;
+  border-radius: 22px;
+}
+.panel h2 {
+  margin: 0;
+  font: 550 clamp(30px, 3.85vw, 56px)/1.14 var(--display);
+  letter-spacing: -.032em;
+  color: inherit;
+  text-wrap: balance;
+}
+.panel p {
+  margin: .55rem 0 1.5rem;
+  font: 350 clamp(16px, 1.52vw, 22px)/1.35 var(--display);
+  color: inherit;
+  text-wrap: balance;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 1.1vw, 16px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.grid li {
+  container-type: inline-size;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3.25;
+  min-height: 72px;
+  width: 100%;
+  background: white;
+  border: 1px solid #e1d4c4;
+  border-radius: 12px;
+  color: #606060;
+}
+.grid li > span { display: flex; align-items: center; line-height: 1; letter-spacing: -.04em }
+.grid img { height: 1.35em; width: 1.35em; opacity: .55 }
+.grid i { font-style: normal; display: grid; place-items: center }
+.grid li .trip { flex-direction: column; font-size: max(12px, 5.3cqw); font-weight: 500 }
+.trip img { width: 3.1em; height: 2.4em; margin-bottom: -.35em; opacity: .72 }
+.grid li .guide { text-align: left; font-weight: 850; font-size: max(15px, 7.6cqw); line-height: .84; color: #797979 }
+.booking { font-size: 11.5cqw; font-weight: 700 }
+.booking span { color: #929292 }
+.expedia { font-size: 14cqw; font-weight: 450; gap: .2em }
+.expedia i { background: #dedede; border-radius: .2em; font: bold .8em/1 Arial,sans-serif; width: 1.04em; height: 1.04em }
+.trust { font-size: 11.7cqw; font-weight: 550; gap: .08em }
+.grid li .agoda { flex-direction: column; font-size: 12cqw; letter-spacing: .24em; padding-left: .24em; color: #808080; font-weight: 550 }
+.agoda i { width: .49em; height: .49em; margin: .24em .24em 0 0; border-radius: 50%; background: #999; box-shadow: -.82em 0 #bbb,-1.64em 0 #777,.82em 0 #777,1.64em 0 #aaa }
+.air { font-size: 14cqw; font-weight: 650; gap: .15em; color: #818181 }
+.clear { font-size: 10.5cqw; font-weight: 600; gap: .26em; color: #777 }
+.clear i { background: #888; color: white; width: .9em; height: .9em; border-radius: .23em }
+@media (max-width: 760px) {
+  .band { padding: 16px 12px }
+  .panel { padding: 26px 12px 14px; border-radius: 18px }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .grid li { border-radius: 9px }
+}
