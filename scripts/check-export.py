@@ -36,7 +36,7 @@ for u in urls:
  if path.startswith('/dmc/'):
   nodes=next(b['@graph'] for b in blocks if b.get('@graph') and b['@graph'][0]['@type']=='Service')
   assert nodes[0]['url']==u==nodes[1]['itemListElement'][-1]['item'],u
- if path.startswith(('/holidays/','/packages/','/nepal-tour-packages/')) and path != '/packages/south-india':
+ if path.startswith(('/holidays/','/packages/','/nepal-tour-packages/')) and path not in ('/packages/south-india','/nepal-tour-packages/from-india'):
   entities={item['@type']:item for block in blocks if isinstance(block,list) for item in block}
   assert entities['TouristTrip']['url']==u==entities['BreadcrumbList']['itemListElement'][-1]['item'],u
   assert len(entities['FAQPage']['mainEntity'])==s.count('<details class="faq"')>0,u

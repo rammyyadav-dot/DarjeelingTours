@@ -11,7 +11,7 @@ import { SK } from "@/lib/sikkim-data"
 import { INTL } from "@/lib/international-data"
 import { THINGS } from "@/lib/things"
 import { allHolidayProducts, packagePath } from "@/lib/packages-catalogue"
-import { nepalProducts, nepalPath, NEPAL_HUB } from "@/lib/nepal-holidays"
+import { allNepalProducts, nepalPath, NEPAL_HUB, NEPAL_INDIA_HUB } from "@/lib/nepal-holidays"
 import lastmod from "@/lib/lastmod.json"
 
 export const dynamic = "force-static"
@@ -33,7 +33,7 @@ export default function sitemap() {
     entry("/assam-kaziranga-tours", "assam"), ...AK.map(p => entry(`/assam-kaziranga-tours/${p.slug}`, "assam")),
     entry("/north-sikkim-gangtok-tours", "sikkim"), ...SK.map(p => entry(`/north-sikkim-gangtok-tours/${p.slug}`, "sikkim")),
     entry("/dmc", "dmc"), ...records.filter(s => !tradeOnly.includes(s.slug)).map(s => entry(`/dmc/${s.slug}`, "dmc")),
-    entry(NEPAL_HUB, "nepal"), ...nepalProducts.map(p => entry(nepalPath(p), "nepal")),
+    entry(NEPAL_HUB, "nepal"), entry(NEPAL_INDIA_HUB, "nepal"), ...allNepalProducts.map(p => entry(nepalPath(p), "nepal")),
     entry("/bhutan-tour-packages", "international"),
     entry("/kailash-mansarovar-yatra", "international"),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),

@@ -8,7 +8,7 @@ export default function NepalCard({p}:{p:NepalProduct}){
   <div className="pcat-card-body">
     <div className="pcat-meta"><CalendarDays size={15}/>{p.nights} nights · {p.days} days <span>{p.pace} pace</span></div>
     <h3><a href={nepalPath(p)}>{p.name}</a></h3>
-    <p className="pcat-route"><MapPin size={14}/>{p.region} · {p.gateway}</p>
+    <p className="pcat-route"><MapPin size={14}/>{p.origin?`From ${p.origin.city} · ${p.gateway}`:`${p.region} · ${p.gateway}`}</p>
     <p>{p.intro}</p>
     <div className="pcat-card-foot"><div><small>Tailor-made · written quote</small><b>Price on request</b></div><a className="pcat-detail-link" href={nepalPath(p)}>View itinerary <ArrowUpRight size={17}/></a></div>
   </div>
