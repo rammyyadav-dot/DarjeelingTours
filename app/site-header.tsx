@@ -87,7 +87,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
           <button type="button" className="navbtn" aria-expanded={open === "dest"} aria-controls="m-dest" aria-current={path.startsWith("/destinations") ? "page" : undefined} onClick={() => toggle("dest")}>
             Destinations <ChevronDown size={15}/></button>
           <div id="m-dest" className="mega" hidden={open !== "dest"}>{destMenu}
-            <div className="mfoot"><a href="/destinations">Browse all {nav.total} destinations <ArrowUpRight size={15}/></a></div></div>
+            <div className="mfoot"><a href="/nepal-tour-packages">Nepal</a><a href="/bhutan-tour-packages">Bhutan</a><a href="/kailash-mansarovar-yatra">Kailash Mansarovar</a><a href="/destinations">Browse all {nav.total} destinations <ArrowUpRight size={15}/></a></div></div>
         </div>
         <a href="/packages" aria-current={cur("/packages", true)}>Holiday Packages</a>
         <a href="/#experiences">Experiences</a>
@@ -111,6 +111,7 @@ export default function SiteHeader({ nav }: { nav: NavData }) {
       <details><summary>Destinations <ChevronDown size={16}/></summary>
         {nav.states.map(s => <div key={s.name} className="dsec"><a className="dhead" href={`/destinations?state=${enc(s.name)}`}>{s.name} <small>{s.count} places</small></a>
           <div className="dlinks">{s.items.map(i => <a key={i.slug} href={`/destinations/${i.slug}`}>{i.name}</a>)}</div></div>)}
+        <div className="dlinks"><a href="/nepal-tour-packages">Nepal</a><a href="/bhutan-tour-packages">Bhutan</a><a href="/kailash-mansarovar-yatra">Kailash Mansarovar</a></div>
         <a className="dall" href="/destinations">All {nav.total} destinations →</a>
       </details>
       <a className="dplain" href="/packages">Holiday Packages</a>

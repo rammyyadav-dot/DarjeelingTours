@@ -1,3 +1,4 @@
+import { HimalayanLinks } from "@/app/himalaya"
 import { sectionMetadata } from "@/lib/metadata"
 import Hero from "./home/hero"
 import Regions from "./home/regions"
@@ -12,6 +13,7 @@ export default function Home() {
   return <main id="content" className="home2">
     <Hero/>
     <Regions/>
+    <HimalayanLinks/>
     <Packages/>
     <Circuit/>
     <Experiences/>

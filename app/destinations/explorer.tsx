@@ -1,5 +1,6 @@
 "use client"
 
+import { HimalayanLinks, matchesJourney } from "@/app/himalaya"
 import { useEffect, useMemo, useState } from "react"
 import { Search, X } from "lucide-react"
 import Card, { type CardData } from "./card"
@@ -74,14 +75,15 @@ export default function Explorer({ items, states, interests }: { items: Item[]; 
       </div>
     </div>
 
+    <HimalayanLinks query={q}/>
     <div className="resultbar" aria-live="polite">
-      <b>{results.length}</b> {results.length === 1 ? "destination" : "destinations"}
+      <b>{results.length}</b> Indian {results.length === 1 ? "destination" : "destinations"}
       {active && <button type="button" className="clear" onClick={clear}><X size={14}/>Clear filters</button>}
     </div>
 
     {results.length
       ? <div className="dgrid">{results.map((d, i) => <Card key={d.slug} d={d} eager={i < 6}/>)}</div>
-      : <div className="empty"><h3>No matches</h3><p>Try removing a filter, or search for a state such as Sikkim or Meghalaya.</p>
+      : matchesJourney(q).length && q.trim() ? null : <div className="empty"><h3>No matches</h3><p>Try removing a filter, or search for a state such as Sikkim or Meghalaya.</p>
           <button type="button" className="pill" onClick={clear}>Clear filters</button></div>}
   </div>
 }

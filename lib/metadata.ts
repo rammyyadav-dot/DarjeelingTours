@@ -103,6 +103,24 @@ export const sections = {
     heading: "Tawang & Meghalaya tours", label: "Tawang, Laitlum Canyon & Sohra",
     tags: ["Tawang tour packages", "Laitlum Canyon tour", "Cherrapunji Sohra tour"],
   },
+  "nepal-tour-packages": {
+    title: "Nepal Tour Packages | Darjeeling Tours",
+    description: "Plan a visit to Kathmandu, Bhaktapur and Pokhara. Check travel requirements, route options and what to confirm before booking.",
+    heading: "Nepal Tour Packages", label: "Kathmandu, Bhaktapur and Pokhara",
+    tags: ["Nepal Tour Packages", "Kathmandu, Bhaktapur and Pokhara", "Himalayan journeys"],
+  },
+  "bhutan-tour-packages": {
+    title: "Bhutan Tour Packages | Darjeeling Tours",
+    description: "Plan a visit to Thimphu, Punakha and Paro. Check travel requirements, route options and what to confirm before booking.",
+    heading: "Bhutan Tour Packages", label: "Thimphu, Punakha and Paro",
+    tags: ["Bhutan Tour Packages", "Thimphu, Punakha and Paro", "Himalayan journeys"],
+  },
+  "kailash-mansarovar-yatra": {
+    title: "Kailash Mansarovar Yatra | Darjeeling Tours",
+    description: "Plan a visit to Lake Manasarovar and Mount Kailash. Check travel requirements, route options and what to confirm before booking.",
+    heading: "Kailash Mansarovar Yatra", label: "Lake Manasarovar and Mount Kailash",
+    tags: ["Kailash Mansarovar Yatra", "Lake Manasarovar and Mount Kailash", "Himalayan journeys"],
+  },
   international: {
     title: "Holidays for International Travellers | Darjeeling Tours",
     description: "Darjeeling, Sikkim and Northeast India trips planned for travellers from abroad: sample routes by home city, visa and permit guidance and a written quote.",

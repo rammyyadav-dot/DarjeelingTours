@@ -32,6 +32,9 @@ export default function sitemap() {
     entry("/assam-kaziranga-tours", "assam"), ...AK.map(p => entry(`/assam-kaziranga-tours/${p.slug}`, "assam")),
     entry("/north-sikkim-gangtok-tours", "sikkim"), ...SK.map(p => entry(`/north-sikkim-gangtok-tours/${p.slug}`, "sikkim")),
     entry("/dmc", "dmc"), ...records.filter(s => !tradeOnly.includes(s.slug)).map(s => entry(`/dmc/${s.slug}`, "dmc")),
+    entry("/nepal-tour-packages", "international"),
+    entry("/bhutan-tour-packages", "international"),
+    entry("/kailash-mansarovar-yatra", "international"),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),
   ]
 }

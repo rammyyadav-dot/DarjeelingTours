@@ -980,3 +980,11 @@ body:has(main.home2) .footer-offices { display: grid }
 .route-note h2 { font-size: 1.6rem; margin-bottom: .75rem; }
 .route-note a { text-decoration: underline; text-underline-offset: .2em; }
 .route-note li { margin-block: .5rem; }
+
+.himalayan-links { width: min(92%, 1180px); margin: 2rem auto; color: #10354f; text-align: left }
+.himalayan-links h2 { font-size: 1.6rem; margin-bottom: .8rem }
+.himalayan-links > div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 1rem }
+.himalayan-links a { display: grid; padding: 1.2rem; gap: .4rem; background: var(--mist); border-radius: 12px; color: #10354f }
+.himalayan-links strong { font-size: 1.2rem }
+.himalayan-links a:hover strong, .himalayan-links a:focus-visible strong { text-decoration: underline }
+.mfoot { display: flex; flex-wrap: wrap; gap: 1rem }

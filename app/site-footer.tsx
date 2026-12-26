@@ -7,7 +7,7 @@ const COLS: { h: string; links: [string, string][] }[] = [
     ["Darjeeling tour packages", g("darjeeling-tour-package")], ["Sikkim tour packages", g("sikkim-tour-package")], ["Kalimpong tours", g("kalimpong-tour-package")],
     ["Meghalaya tour packages", g("meghalaya-tour-package")], ["Assam tour packages", g("assam-tour-package")], ["Arunachal Pradesh tours", g("arunachal-pradesh-tour-package")],
     ["Nagaland tour packages", g("nagaland-tour-package")], ["Manipur tour packages", g("manipur-tour-package")], ["Mizoram tour packages", g("mizoram-tour-package")],
-    ["Tripura tour packages", g("tripura-tour-package")], ["All destinations", "/destinations"] ] },
+    ["Tripura tour packages", g("tripura-tour-package")], ["Nepal", "/nepal-tour-packages"], ["Bhutan", "/bhutan-tour-packages"], ["Kailash Mansarovar", "/kailash-mansarovar-yatra"], ["All destinations", "/destinations"] ] },
   { h: "By Style", links: [
     ["Honeymoon packages", g("darjeeling-honeymoon-package")], ["Luxury tours", g("luxury-darjeeling-tour")], ["Family holidays", g("darjeeling-family-tour-package")],
     ["Trekking & adventure", g("sandakphu-trek-darjeeling")], ["Wellness retreats", g("wellness-retreats-in-darjeeling")], ["Wildlife safaris", g("kaziranga-national-park-safari")],

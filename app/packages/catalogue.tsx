@@ -1,4 +1,5 @@
 "use client"
+import { HimalayanLinks, matchesJourney } from "@/app/himalaya"
 import { useEffect, useMemo, useState } from "react"
 import { packageCatalogue, PACKAGE_REGIONS, departureCities, type HolidayProduct } from "@/lib/packages-catalogue"
 import PackageCard from "./package-card"
@@ -40,8 +41,9 @@ export default function Catalogue({south=false}:{south?:boolean}) {
       <button type="button" aria-pressed={region==="all"} onClick={()=>setRegion("all")}>All holidays</button>
       {regions.map(([key,label])=><button type="button" key={key} aria-pressed={region===key} onClick={()=>setRegion(key)}>{label}</button>)}
     </div>
-    <div className="pcat-results"><p role="status"><b>{list.length} itineraries</b>{city?" for travellers from "+city:""}{source&&!south?" · recommended trips shown first":""}</p><span>Land packages · transport to gateway quoted separately</span></div>
+    <HimalayanLinks query={query}/>
+    <div className="pcat-results"><p role="status"><b>{list.length} India itineraries</b>{city?" for travellers from "+city:""}{source&&!south?" · recommended trips shown first":""}</p><span>Land packages · transport to gateway quoted separately</span></div>
     <div className="pcat-grid">{list.map(p=><PackageCard p={p} city={south?undefined:city} key={p.id}/>)}</div>
-    {list.length===0&&<div className="pcat-empty"><h3>No trips match these filters.</h3><p>Try another destination, a longer duration or a different search term.</p><button className="pill" onClick={()=>{setRegion("all");setQuery("");setLength("all")}}>Show all trips</button></div>}
+    {list.length===0&&!(query.trim() && matchesJourney(query).length)&&<div className="pcat-empty"><h3>No trips match these filters.</h3><p>Try another destination, a longer duration or a different search term.</p><button className="pill" onClick={()=>{setRegion("all");setQuery("");setLength("all")}}>Show all trips</button></div>}
   </>
 }
