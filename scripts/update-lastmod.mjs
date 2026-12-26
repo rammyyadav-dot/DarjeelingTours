@@ -18,6 +18,7 @@ const GROUPS = {
   packages: ["app/northeast-india-tour-packages", "app/darjeeling-sikkim-tour-packages", "lib/home-data.ts"],
   things: ["lib/things.ts", "lib/destinations.ts", "lib/data", "app/things-to-do", "app/places-to-visit-in-north-east-india"],
   international: ["lib/international-data.ts", "app/international"],
+  nepal: ["lib/nepal-plans.ts", "lib/nepal-holidays.ts", "lib/nepal-photos.json", "app/nepal-tour-packages"],
   tawang: ["lib/tawang-data.ts", "lib/destinations.ts", "lib/data", "app/tawang-meghalaya-tours"],
   assam: ["lib/assam-data.ts", "lib/destinations.ts", "lib/data", "app/assam-kaziranga-tours"],
   sikkim: ["lib/sikkim-data.ts", "lib/destinations.ts", "lib/data", "app/north-sikkim-gangtok-tours"],

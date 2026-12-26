@@ -104,10 +104,10 @@ export const sections = {
     tags: ["Tawang tour packages", "Laitlum Canyon tour", "Cherrapunji Sohra tour"],
   },
   "nepal-tour-packages": {
-    title: "Nepal Tour Packages | Darjeeling Tours",
-    description: "Plan a visit to Kathmandu, Bhaktapur and Pokhara. Check travel requirements, route options and what to confirm before booking.",
-    heading: "Nepal Tour Packages", label: "Kathmandu, Bhaktapur and Pokhara",
-    tags: ["Nepal Tour Packages", "Kathmandu, Bhaktapur and Pokhara", "Himalayan journeys"],
+    title: "100 Nepal Tour Packages & Holidays | Darjeeling Tours",
+    description: "Explore 100 Nepal holidays: Kathmandu, Pokhara, Everest treks, Chitwan safaris, Lumbini and luxury tours. Compare itineraries and request a quote.",
+    heading: "Nepal Tour Packages", label: "100 tailor-made Himalayan holidays",
+    tags: ["Nepal tour packages", "Nepal holidays", "Everest Base Camp trek", "Kathmandu Pokhara tours", "Chitwan safari", "Lumbini pilgrimage"],
   },
   "bhutan-tour-packages": {
     title: "Bhutan Tour Packages | Darjeeling Tours",
