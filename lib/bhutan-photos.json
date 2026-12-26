@@ -1,0 +1,87 @@
+{
+  "tiger": {
+    "base": "https://images.unsplash.com/photo-1743402064050-8732cc0b62fe",
+    "alt": "Tiger's Nest monastery perched above Paro Valley",
+    "source": "https://unsplash.com/photos/tigers-nest-monastery-perched-on-a-cliff-jJlhElEQwdI"
+  },
+  "paroland": {
+    "base": "https://images.unsplash.com/photo-1743402063877-8e4096d7f06a",
+    "alt": "Scenic hills of Paro, Bhutan",
+    "source": "https://unsplash.com/photos/hills-under-a-cloudy-sky-SnR8hjaSAVs"
+  },
+  "punakha": {
+    "base": "https://images.unsplash.com/photo-1578658503040-8d375c771a37",
+    "alt": "Punakha Dzong beside the river",
+    "source": "https://unsplash.com/photos/temple-surrounded-with-trees-facing-body-of-water-0LX1KSJ9uhs"
+  },
+  "punakhavalley": {
+    "base": "https://images.unsplash.com/photo-1761048158626-d998ebc47e77",
+    "alt": "Punakha Valley and its river and fields",
+    "source": "https://unsplash.com/photos/a-river-flows-through-a-valley-with-mountains-Ox-ZD-PbYQY"
+  },
+  "thimphu": {
+    "base": "https://images.unsplash.com/photo-1671020976514-384b70a989c3",
+    "alt": "Thimphu city in its mountain valley",
+    "source": "https://unsplash.com/photos/a-view-of-a-city-from-a-high-point-of-view-r7tb3FaKRow"
+  },
+  "dzong": {
+    "base": "https://images.unsplash.com/photo-1761048172334-6d1475e25e8d",
+    "alt": "Tashichho Dzong in Thimphu",
+    "source": "https://unsplash.com/photos/traditional-bhutanese-architecture-nestled-in-a-mountain-valley-cnAH8smziZI"
+  },
+  "dochula": {
+    "base": "https://images.unsplash.com/photo-1608149895639-476b0c964904",
+    "alt": "Memorial chortens at Dochula Pass",
+    "source": "https://unsplash.com/photos/white-and-brown-temple-under-white-sky-during-daytime-DAFflsrapH0"
+  },
+  "mountains": {
+    "base": "https://images.unsplash.com/photo-1772702812407-a1f2dbed142b",
+    "alt": "Himalayan panorama viewed from Dochula Pass",
+    "source": "https://unsplash.com/photos/dramatic-clouds-over-a-mountain-landscape-X74INXu_Pgw"
+  },
+  "phobjikha": {
+    "base": "https://images.unsplash.com/photo-1662547190095-bd305c157db0",
+    "alt": "Phobjikha Valley mountain landscape",
+    "source": "https://unsplash.com/photos/a-landscape-with-trees-and-mountains-in-the-back-87oBIpCYys4"
+  },
+  "gangtey": {
+    "base": "https://images.unsplash.com/photo-1662547233877-0f1bb0dfd4b7",
+    "alt": "Local gathering at Gangtey Monastery",
+    "source": "https://unsplash.com/photos/a-large-crowd-of-people-in-front-of-a-building-eEENbiyVSuI"
+  },
+  "winter": {
+    "base": "https://images.unsplash.com/photo-1762698336057-05c3260fcd17",
+    "alt": "Tiger’s Nest in winter snow",
+    "source": "https://unsplash.com/photos/monastery-clinging-to-a-snowy-cliff-face-w4spxZZLibU"
+  },
+  "craft": {
+    "base": "https://images.unsplash.com/photo-1761048801134-85c6b967e370",
+    "alt": "Painted timber architecture of Punakha Dzong",
+    "source": "https://unsplash.com/photos/ornate-traditional-building-against-a-clear-blue-sky-vkdJZoQpfl8"
+  },
+  "rice": {
+    "base": "https://images.unsplash.com/photo-1761048169525-627aa7656858",
+    "alt": "Golden rice fields in Punakha",
+    "source": "https://unsplash.com/photos/golden-rice-field-with-misty-mountains-in-background-QloasuNw8AI"
+  },
+  "paro": {
+    "base": "https://images.unsplash.com/photo-1662547150045-7a8d3a9ad0b2",
+    "alt": "Rinpung Dzong and National Museum above Paro",
+    "source": "https://unsplash.com/photos/a-green-valley-with-buildings-and-mountains-L1ROGwnRHAU"
+  },
+  "parobridge": {
+    "base": "https://images.unsplash.com/photo-1761048802383-ecade27b00fd",
+    "alt": "Traditional bridge leading toward Paro Dzong",
+    "source": "https://unsplash.com/photos/traditional-bhutanese-architecture-beside-a-river-and-mountains-QkuaZ_PEgtk"
+  },
+  "drukgyel": {
+    "base": "https://images.unsplash.com/photo-1638245771029-9bdb1e3e7a01",
+    "alt": "Drukgyel Dzong and Paro mountain scenery",
+    "source": "https://unsplash.com/photos/a-scenic-view-of-a-village-in-the-mountains-OkvqWRR0jhc"
+  },
+  "bumthang": {
+    "base": "https://images.unsplash.com/photo-1606681246653-74521ac452f4",
+    "alt": "Traditional weaving in Bumthang",
+    "source": "https://unsplash.com/photos/person-in-black-long-sleeve-shirt-holding-white-paper-28Jy-dcJSC8"
+  }
+}
