@@ -12,13 +12,14 @@ import { GUIDES } from "@/lib/guides-data"
 import { allHolidayProducts, packageShareKey } from "@/lib/packages-catalogue"
 import { allNepalProducts, nepalShareKey } from "@/lib/nepal-holidays"
 import { allBhutanProducts, bhutanShareKey } from "@/lib/bhutan-holidays"
+import { allKailashProducts, kailashShareKey, statusLabel } from "@/lib/kailash-holidays"
 import { card } from "../card"
 import sharp from "sharp"
 
 export const dynamic = "force-static"
 export const dynamicParams = false
 export const generateStaticParams = () =>
-  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey), ...allHolidayProducts.map(packageShareKey), ...allNepalProducts.map(nepalShareKey), ...allBhutanProducts.map(bhutanShareKey)].map(key => ({ file: key + ".jpg" }))
+  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey), ...allHolidayProducts.map(packageShareKey), ...allNepalProducts.map(nepalShareKey), ...allBhutanProducts.map(bhutanShareKey), ...allKailashProducts.map(kailashShareKey)].map(key => ({ file: key + ".jpg" }))
 
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const key = (await params).file.replace(/\.jpg$/, "")
@@ -33,8 +34,10 @@ export async function GET(_: Request, { params }: { params: Promise<{ file: stri
   const pkg = allHolidayProducts.find(p => packageShareKey(p) === key)
   const np = allNepalProducts.find(p => nepalShareKey(p) === key)
   const bp = allBhutanProducts.find(p => bhutanShareKey(p) === key)
+  const kp = allKailashProducts.find(p => kailashShareKey(p) === key)
   const trade = records.find(s => "dmc-"+s.slug === key)
   const info = trade ? {heading: "B2B ground handling", label: trade.name}
+    : kp ? { heading: kp.name, label: "Kailash planning / " + statusLabel(kp) }
     : bp ? { heading: bp.name, label: "Bhutan holiday  /  " + bp.days + " days" }
     : np ? { heading: np.name, label: "Nepal holiday  /  " + np.days + " days" }
     : pkg ? { heading: pkg.name, label: (pkg.origin ? "From "+pkg.origin.city : pkg.region) + "  /  " + pkg.days + " days" }
