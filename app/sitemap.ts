@@ -8,9 +8,10 @@ import { TM } from "@/lib/tawang-data"
 import { AK } from "@/lib/assam-data"
 import { SK } from "@/lib/sikkim-data"
 import { INTL } from "@/lib/international-data"
-import { THINGS } from "@/lib/things"
+import { THINGS, hasThings } from "@/lib/things"
 import { allHolidayProducts, packagePath } from "@/lib/packages-catalogue"
 import lastmod from "@/lib/lastmod.json"
+import { isNoindex } from "@/lib/seo-policy"
 
 export const dynamic = "force-static"
 
@@ -26,11 +27,11 @@ export default function sitemap() {
     entry("/guides", "guides"), entry("/northeast-india-tour-packages", "packages"), entry("/darjeeling-sikkim-tour-packages", "packages"), entry("/darjeeling-trip-ideas", "intents"),
     ...INTENT_PAGES.map(p => entry(`/${p.slug}`, "intents")),
     ...GUIDES.map(g => entry(`/guides/${g.slug}`, "guides")),
-    entry("/places-to-visit-in-north-east-india", "things"), ...THINGS.map(d => entry(`/things-to-do/${d.slug}`, "things")),
+    entry("/places-to-visit-in-north-east-india", "things"), ...THINGS.filter(d => hasThings(d.slug)).map(d => entry(`/things-to-do/${d.slug}`, "things")),
     entry("/tawang-meghalaya-tours", "tawang"), ...TM.map(p => entry(`/tawang-meghalaya-tours/${p.slug}`, "tawang")),
     entry("/assam-kaziranga-tours", "assam"), ...AK.map(p => entry(`/assam-kaziranga-tours/${p.slug}`, "assam")),
     entry("/north-sikkim-gangtok-tours", "sikkim"), ...SK.map(p => entry(`/north-sikkim-gangtok-tours/${p.slug}`, "sikkim")),
     entry("/dmc", "dmc"), ...records.map(s => entry(`/dmc/${s.slug}`, "dmc")),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),
-  ]
+  ].filter(e => !isNoindex(e.url.slice(origin.length)))
 }

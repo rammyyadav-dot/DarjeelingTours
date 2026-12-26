@@ -1,5 +1,5 @@
 import { sectionMetadata } from "@/lib/metadata"
-import { SEO_PAGES } from "@/lib/seo-pages-data"
+import { LIVE_SEO_PAGES } from "@/lib/intent-pages"
 import { wa } from "@/lib/whatsapp"
 import { ArrowUpRight } from "lucide-react"
 
@@ -22,14 +22,14 @@ export default function Page() {
     <section className="pagehead" data-reveal>
       <div className="label">Darjeeling</div>
       <h1>Darjeeling <em>trip ideas</em></h1>
-      <p>{SEO_PAGES.length} short guides to planning Darjeeling: pick by length, traveller, route, departure city or season. Each ends in a written quote on WhatsApp.</p>
+      <p>{LIVE_SEO_PAGES.length} short guides to planning Darjeeling: pick by length, traveller, route, departure city or season. Each ends in a written quote on WhatsApp.</p>
       <p><a className="pill" href={wa("Hello Darjeeling Tours, I’d like help planning a Darjeeling trip.")} target="_blank" rel="noopener noreferrer">Plan with us <ArrowUpRight size={17}/></a></p>
     </section>
     <div className="gindex">
       {GROUPS.map(([key, head, text]) => <section key={key}>
         <h2>{head}</h2>
         <p>{text}</p>
-        <ul className="glinks">{SEO_PAGES.filter(p => p.cluster === key).map(p => <li key={p.slug}><a href={`/${p.slug}`}>{p.h1}<small>{p.label}</small></a></li>)}</ul>
+        <ul className="glinks">{LIVE_SEO_PAGES.filter(p => p.cluster === key).map(p => <li key={p.slug}><a href={`/${p.slug}`}>{p.h1}<small>{p.label}</small></a></li>)}</ul>
       </section>)}
       <section>
         <h2>Related</h2>

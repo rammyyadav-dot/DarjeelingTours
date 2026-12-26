@@ -45,8 +45,18 @@ for u in urls:
   assert len(faq['mainEntity'])==s.count('<details class="faq"'),u
  for href in re.findall('<a [^>]*?href="(/[^"]*)"',s):
   links.add(urljoin(u,urlsplit(href).path))
-print(len(urls),'valid', 'unlinked',set(urls)-links,'broken',links-set(urls))
-assert set(urls)==links
+policy=json.loads(Path('lib/seo-policy.json').read_text())
+origin='https://darjeelingtours.in'
+noindex={origin+p for p in policy['noindex']}
+retired={origin+p for p in policy['redirects']}
+assert Path('out/_redirects').read_text().split('\n')[:-1]==[f'{a} {b} 301' for a,b in policy['redirects'].items()]
+for a,b in policy['redirects'].items():
+ assert origin+b in urls, ('redirect target not indexable',b)
+ assert not Path('out'+a+'.html').exists(), ('retired page still built',a)
+for u in noindex:
+ assert u not in urls and re.search('<meta name="robots" content="noindex, follow',Path('out'+urlsplit(u).path+'.html').read_text()),u
+print(len(urls),'valid', len(noindex),'noindex', len(retired),'redirected', 'unlinked',set(urls)-links,'broken',links-set(urls)-noindex)
+assert set(urls)<=links and links<=set(urls)|noindex
 
 # The actual 404 document must remain outside the sitemap and help travellers
 # recover without a catch-all redirect or misleading searchable soft 404.

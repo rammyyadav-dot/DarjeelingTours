@@ -238,4 +238,6 @@ const DARJEELING: IntentPage[] = [
 
 import { ASSAM_INTENTS } from "./assam-intents"
 import { SEO_PAGES } from "./seo-pages-data"
-export const INTENT_PAGES: IntentPage[] = [...DARJEELING, ...ASSAM_INTENTS, ...SEO_PAGES]
+import { isRetired } from "./seo-policy"
+export const LIVE_SEO_PAGES = SEO_PAGES.filter(p => !isRetired("/" + p.slug))
+export const INTENT_PAGES: IntentPage[] = [...DARJEELING, ...ASSAM_INTENTS, ...LIVE_SEO_PAGES]

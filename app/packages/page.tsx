@@ -11,10 +11,10 @@ export default function PackagesPage(){
   return <main id="content" className="package-collection">
     <section className="pcat-hero">
       {hero&&<img src={hero.src} srcSet={srcSet(hero.src)} sizes="100vw" alt={hero.alt} fetchPriority="high" width={2000} height={850}/>}
-      <div className="pcat-hero-copy"><span className="pcat-eyebrow">Tailor-made holidays · India</span><h1>Go where the hills call.</h1><p>100 original journeys across Darjeeling, Sikkim, Assam, Meghalaya and Arunachal. Find the right itinerary, then make it yours.</p><a className="pill" href="#browse">Explore holiday packages <ArrowDown size={17}/></a></div>
+      <div className="pcat-hero-copy"><span className="pcat-eyebrow">Tailor-made holidays · India</span><h1>Go where the hills call.</h1><p>98 original journeys across Darjeeling, Sikkim, Assam, Meghalaya and Arunachal. Find the right itinerary, then make it yours.</p><a className="pill" href="#browse">Explore holiday packages <ArrowDown size={17}/></a></div>
     </section>
     <section className="pcat-wrap">
-      <div className="pcat-facts"><div><Compass size={22}/><b>100 curated trips</b><span>Five destination collections</span></div><div><MapPin size={22}/><b>100 departure cities</b><span>Gujarat, Maharashtra & beyond</span></div><div><CalendarDays size={22}/><b>Flexible dates</b><span>Private, family and group quotes</span></div></div>
+      <div className="pcat-facts"><div><Compass size={22}/><b>98 curated trips</b><span>Five destination collections</span></div><div><MapPin size={22}/><b>100 departure cities</b><span>Gujarat, Maharashtra & beyond</span></div><div><CalendarDays size={22}/><b>Flexible dates</b><span>Private, family and group quotes</span></div></div>
       <div className="pcat-intro"><span className="label">Find your holiday</span><h2>Pick the trip. We plan the details.</h2><p>Compare exact overnight routes, durations, travel styles, seasonal access and quote inclusions. Departing from Ahmedabad, Surat, Vadodara, Mumbai, Pune or elsewhere? Choose your home city to see suggested trips first. Each itinerary begins at its stated regional gateway and can be tailored.</p></div>
       <div className="pcat-origin-promo"><div><span className="pcat-eyebrow pcat-dark">New collection</span><h3>Travelling from South India?</h3><p>Explore 100 dedicated itineraries from Chennai, Bengaluru, Hyderabad and 17 more southern cities, including Tripura.</p></div><a className="pill" href="/packages/south-india">South India departures <ArrowUpRight size={16}/></a></div>
       <Catalogue/>

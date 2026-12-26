@@ -1,4 +1,5 @@
 import raw from "./packages-catalogue.json"
+import { isRetired } from "./seo-policy"
 import { southProducts, type CityOrigin } from "./south-holidays"
 import { bySlug, pic } from "./destinations"
 import { POOLS, photo } from "./images"
@@ -10,7 +11,7 @@ export const PACKAGE_REGIONS = [
   ["tawang", "Tawang & Arunachal"],
   ["northeast", "Multi-state Northeast"],
 ] as const
-export const packageCatalogue = raw.packages
+export const packageCatalogue = raw.packages.filter(p => !isRetired("/packages/" + p.slug))
 export type HolidayProduct = (typeof packageCatalogue)[number] & { origin?:CityOrigin; parentSlug?:string; originAdvice?:string }
 export const allHolidayProducts:HolidayProduct[] = [...packageCatalogue,...southProducts]
 export const departureCities = raw.cities

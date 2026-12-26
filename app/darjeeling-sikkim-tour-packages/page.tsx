@@ -65,7 +65,7 @@ export default function Page() {
           <li><a href="/north-sikkim-gangtok-tours">North Sikkim &amp; Gangtok trip ideas<small>100 sample trips with permit guidance</small></a></li>
           <li><a href="/best-darjeeling-tour-package">Best Darjeeling tour package<small>What to compare before you book</small></a></li>
           <li><a href="/darjeeling-tour-package-for-2-person">Darjeeling for two<small>Couples and small groups</small></a></li>
-          <li><a href="/darjeeling-trip-ideas">Darjeeling trip ideas<small>65 guides by length, city and season</small></a></li>
+          <li><a href="/darjeeling-trip-ideas">Darjeeling trip ideas<small>59 guides by length, city and season</small></a></li>
           <li><a href="/holidays">Holidays from your city<small>Compare routes by departure point</small></a></li>
           <li><a href="/guides/sikkim-inner-line-permit">Sikkim permit guide<small>Who needs what</small></a></li>
           <li><a href="/guides/best-time-to-visit-darjeeling">Best time to visit Darjeeling<small>Month by month</small></a></li>

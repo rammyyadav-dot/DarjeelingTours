@@ -8,7 +8,7 @@ import { wa } from "@/lib/whatsapp"
 import { THINGS, hasThings, plan, thingsBySlug } from "@/lib/things"
 
 export const dynamicParams = false
-export const generateStaticParams = () => THINGS.map(d => ({ slug: d.slug }))
+export const generateStaticParams = () => THINGS.filter(d => hasThings(d.slug)).map(d => ({ slug: d.slug }))
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const d = thingsBySlug((await params).slug)

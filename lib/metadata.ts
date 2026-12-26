@@ -8,6 +8,7 @@ import type { TmPage } from "./tawang-data"
 import type { AkPage } from "./assam-data"
 import type { SkPage } from "./sikkim-data"
 import { thingsTitle } from "./things"
+import { isNoindex } from "./seo-policy"
 
 const intentSections = Object.fromEntries(INTENT_PAGES.map(p => [p.slug, { title: p.title, description: p.description, heading: p.h1, label: p.label, tags: p.tags }]))
 
@@ -26,9 +27,9 @@ export const sections = {
     tags: ["Darjeeling tour packages from Chennai", "Northeast tour packages from Bengaluru", "Tripura holidays from South India", "Assam Meghalaya holidays"],
   },
   "holiday-collection": {
-    title: "100 Darjeeling & Northeast India Holiday Packages",
-    description: "Compare 100 tailor-made Darjeeling, Sikkim, Assam, Meghalaya and Tawang holiday itineraries from 100 Indian cities. Request a personalised quote.",
-    heading: "Darjeeling & Northeast holidays", label: "100 tailor-made trips",
+    title: "98 Darjeeling & Northeast India Holiday Packages",
+    description: "Compare 98 tailor-made Darjeeling, Sikkim, Assam, Meghalaya and Tawang holiday itineraries from 100 Indian cities. Request a personalised quote.",
+    heading: "Darjeeling & Northeast holidays", label: "98 tailor-made trips",
     tags: ["Darjeeling holiday packages", "Northeast India tour packages", "Meghalaya tours", "Assam tours", "Tawang tours"],
   },
   holidays: {
@@ -44,7 +45,7 @@ export const sections = {
     tags: ["Darjeeling tours", "Northeast India holidays", "Custom itineraries"],
   },
   destinations: {
-    title: "Places to Visit in Northeast India & North Bengal",
+    title: "Northeast India & North Bengal Destinations | Darjeeling Tours",
     description: "Compare places to visit by state, interest and trip length. Find the best months, local sights and transport options for each stop on your route.",
     heading: "Where to go", label: "Northeast India & North Bengal",
     tags: ["Northeast India destinations", "North Bengal travel", "Travel guides"],
@@ -68,9 +69,9 @@ export const sections = {
     tags: ["Darjeeling Sikkim tour packages", "Darjeeling Gangtok tour package", "Sikkim tour package", "North Sikkim tour package"],
   },
   "darjeeling-trip-ideas": {
-    title: "Darjeeling Trip Ideas: 65 Guides by Length, City & Season",
-    description: "Plan Darjeeling by trip length, traveller, route, departure city and season. 65 short guides with sample plans, what to check and a written quote.",
-    heading: "Darjeeling trip ideas", label: "65 guides by length, city & season",
+    title: "Darjeeling Trip Ideas: 59 Guides by Length, City & Season",
+    description: "Plan Darjeeling by trip length, traveller, route, departure city and season. 59 short guides with sample plans, what to check and a written quote.",
+    heading: "Darjeeling trip ideas", label: "59 guides by length, city & season",
     tags: ["Darjeeling trip ideas", "Darjeeling tour packages", "Darjeeling itinerary", "Darjeeling from my city"],
   },
   "northeast-india-tour-packages": {
@@ -98,7 +99,7 @@ export const sections = {
     tags: ["Kaziranga tour packages", "Assam tour packages", "Majuli island tour"],
   },
   "tawang-meghalaya-tours": {
-    title: "Tawang and Meghalaya Tours: 100 Trip Ideas | Darjeeling Tours",
+    title: "Tawang and Meghalaya Tours: 99 Trip Ideas | Darjeeling Tours",
     description: "Sample Tawang, Laitlum Canyon and Cherrapunji (Sohra) trips from Indian cities and abroad, with permit guidance and a written quote on WhatsApp.",
     heading: "Tawang & Meghalaya tours", label: "Tawang, Laitlum Canyon & Sohra",
     tags: ["Tawang tour packages", "Laitlum Canyon tour", "Cherrapunji Sohra tour"],
@@ -144,7 +145,7 @@ export function metadata(path: string, key: string, title: string, rawDescriptio
       ...(article ? { type: "article", section: "Travel guides", tags } : { type: "website" }),
     },
     twitter: { ...details, card: "summary_large_image" },
-    robots: { index: true, follow: true, "max-image-preview": "large" },
+    robots: { index: !isNoindex(path), follow: true, "max-image-preview": "large" },
   }
 }
 

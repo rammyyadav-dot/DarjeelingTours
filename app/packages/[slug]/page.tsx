@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation"
 import { CalendarDays, Check, CircleHelp, MapPin, MessageCircle, ArrowUpRight, Users, MountainSnow, X, Bus } from "lucide-react"
 import { allHolidayProducts,packageBySlug,packagePath,packageShareKey,packagePhotos,relatedPackages,officialGuidance } from "@/lib/packages-catalogue"
+import { livePath } from "@/lib/seo-policy"
 import { bySlug } from "@/lib/destinations"
 import { metadata } from "@/lib/metadata"
 import { srcSet } from "@/lib/images"
@@ -56,7 +57,7 @@ export default async function ProductPage({params}:Props){
    <div className="pcat-detail-main">
     <section className="pcat-section" id="overview"><span className="label">The experience</span><h2>{p.hook}</h2><p>{p.angle} This {p.days}-day journey is designed for {p.audience.toLowerCase()} and covers {p.stops.map(s=>s.name).join(" → ")}. Choose the right accommodation, vehicle and pace in a written quote.</p>
     <div className="pcat-highlight-grid">{p.highlights.map((h,i)=><div key={h}><MountainSnow aria-hidden size={22}/><b>Experience {i+1}</b><span>{h}</span></div>)}</div>
-    {p.origin&&<div className="pcat-origin-info"><h3>Getting there from {p.origin.city}</h3><p>{p.originAdvice} Air and rail options, dates, terminal transfers and actual ticket costs are confirmed separately. Plan additional transit time outside the {p.nights}-night land holiday.</p><p>Airport departure planning: {p.origin.airport}. South Indian-style meals, regional-language assistance and room preferences can be requested and confirmed before booking.</p>{p.parentSlug&&<a className="pcat-detail-link" href={"/packages/"+p.parentSlug}>Compare the regional land itinerary <ArrowUpRight size={15}/></a>}</div>}
+    {p.origin&&<div className="pcat-origin-info"><h3>Getting there from {p.origin.city}</h3><p>{p.originAdvice} Air and rail options, dates, terminal transfers and actual ticket costs are confirmed separately. Plan additional transit time outside the {p.nights}-night land holiday.</p><p>Airport departure planning: {p.origin.airport}. South Indian-style meals, regional-language assistance and room preferences can be requested and confirmed before booking.</p>{p.parentSlug&&<a className="pcat-detail-link" href={livePath("/packages/"+p.parentSlug)}>Compare the regional land itinerary <ArrowUpRight size={15}/></a>}</div>}
     <h3>Overnight route</h3><div className="pcat-stops">{p.stops.map((s,i)=><div key={i}><b>{s.nights}N</b><span>{s.name}</span></div>)}</div>
     </section>
     <section className="pcat-section" id="itinerary"><span className="label">Day-by-day</span><h2>Your suggested itinerary</h2><p>Arrival and return dates are illustrative. Drives, rail, ferry and activity schedules may shift based on confirmed bookings.</p>
@@ -71,7 +72,7 @@ export default async function ProductPage({params}:Props){
    </div>
    <aside className="pcat-booking" id="quote"><span className="pcat-eyebrow pcat-dark">Personalised estimate</span><h2>Price on request</h2><p>{p.nights} nights · {p.days} days. Tell us your dates and preferences for an itemised quotation.</p><PackageQuote topic={p.name+" ("+p.id+", "+p.days+" days)"} departure={p.origin?.city}/><noscript><a className="pill" href={chat}>Ask for a quote on WhatsApp ↗</a></noscript><div className="pcat-book-note"><Check size={16}/>Custom routes &amp; stay options<br/><Check size={16}/>Written quote before payment</div></aside>
   </div>
-  <section className="pcat-wrap pcat-section pcat-related"><span className="label">Keep exploring</span><h2>More trips you may like</h2><div className="pcat-grid">{relatedPackages(p).map(other=><PackageCard p={other} key={other.id}/>)}</div><a className="pcat-detail-link" href={p.origin?"/packages/south-india":"/packages"}>{p.origin?"All 100 South India holidays":"All 100 holiday packages"} <ArrowUpRight size={16}/></a></section>
+  <section className="pcat-wrap pcat-section pcat-related"><span className="label">Keep exploring</span><h2>More trips you may like</h2><div className="pcat-grid">{relatedPackages(p).map(other=><PackageCard p={other} key={other.id}/>)}</div><a className="pcat-detail-link" href={p.origin?"/packages/south-india":"/packages"}>{p.origin?"All 100 South India holidays":"All 98 holiday packages"} <ArrowUpRight size={16}/></a></section>
   <div className="mbar pcat-mobile"><div><small>{p.nights}N / {p.days}D · Tailor-made</small><b>Price on request</b></div><a className="pill" href="#quote"><MessageCircle size={18}/>Get quote</a></div>
  </main>
 }

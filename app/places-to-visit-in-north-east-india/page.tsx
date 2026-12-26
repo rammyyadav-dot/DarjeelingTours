@@ -5,6 +5,7 @@ import { STATES, INTERESTS } from "@/lib/types"
 import { REGIONS } from "@/lib/home-data"
 import { wa, WA_GENERAL } from "@/lib/whatsapp"
 import { THINGS, MONTHS, monthsOf } from "@/lib/things"
+import { livePath } from "@/lib/seo-policy"
 
 export const metadata = sectionMetadata("places-to-visit-in-north-east-india")
 
@@ -39,13 +40,13 @@ export default function Places() {
     <div className="gindex">
       {byState.map(g => <section key={g.state} id={g.state.replace(/\s+/g, "-").toLowerCase()} data-reveal>
         <h2>Places to visit in {g.state}</h2>
-        <ul className="glinks wide">{g.items.map(d => <li key={d.slug}><a href={`/things-to-do/${d.slug}`}>{d.name}<small>{d.tag} · best {d.best}</small></a></li>)}</ul>
+        <ul className="glinks wide">{g.items.map(d => <li key={d.slug}><a href={livePath(`/things-to-do/${d.slug}`)}>{d.name}<small>{d.tag} · best {d.best}</small></a></li>)}</ul>
       </section>)}
 
       <section data-reveal>
         <h2>Places to visit by interest</h2>
         {byInterest.map(g => <div key={g.interest}><h3>{g.interest}</h3>
-          <p className="gtopics">{g.items.map(d => <a key={d.slug} href={`/things-to-do/${d.slug}`}>{d.name}</a>)}</p></div>)}
+          <p className="gtopics">{g.items.map(d => <a key={d.slug} href={livePath(`/things-to-do/${d.slug}`)}>{d.name}</a>)}</p></div>)}
       </section>
 
       <section data-reveal>

@@ -1,11 +1,12 @@
 // "Things to do" pages: 50 of the destination guides get a second page built around what to do there.
 import { DESTINATIONS } from "./destinations"
 import type { Dest } from "./types"
+import { isRetired } from "./seo-policy"
 
 const SKIP = new Set(["sepahijala", "dumboor-lake", "jampui-hills", "udaipur-tripura", "serchhip", "dampa", "hmuifang", "mokokchung", "wokha", "tamenglong", "ukhrul", "mao", "haflong", "sivasagar"])
 
 export const THINGS: Dest[] = DESTINATIONS.filter(d => !SKIP.has(d.slug))
-export const hasThings = (slug: string) => THINGS.some(d => d.slug === slug)
+export const hasThings = (slug: string) => !isRetired("/things-to-do/" + slug) && THINGS.some(d => d.slug === slug)
 export const thingsBySlug = (slug: string) => THINGS.find(d => d.slug === slug)
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]

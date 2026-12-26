@@ -1,4 +1,5 @@
 import routes from "./holidays.json"
+import { isRetired } from "./seo-policy"
 
 const origins: Record<string, [string, string]> = {
   Delhi: ["DEL", "Check the departure terminal at Delhi airport before arranging a pickup. An early flight gives you more daylight for the road transfer."],
@@ -27,6 +28,6 @@ export const holidays = routes.flatMap(route => route.variants.map(({city, highl
   const description = "Plan a " + days + "-day " + route.name + " trip from " + city + " via " + gateway + ". " + highlight + "."
   return { city, airport, departure, gateway, arrival, itinerary, days, keyword, slug, title, description,
     path: "/holidays/" + slug, name: route.name, places: route.places, highlight }
-}))
+})).filter(h => !isRetired(h.path))
 export const cities = [...new Set(holidays.map(h => h.city))].sort()
 export const holiday = (slug: string) => holidays.find(h => h.slug === slug)

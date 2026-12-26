@@ -10,7 +10,7 @@ export default function TawangMeghalaya() {
     <section className="pagehead" data-reveal>
       <div className="label">Tawang · Laitlum Canyon · Cherrapunji (Sohra)</div>
       <h1>Tawang and Meghalaya tours</h1>
-      <p>One hundred sample trips to Tawang in Arunachal Pradesh and to the Meghalaya plateau, for travellers from Indian cities and from abroad. Quotes are given in writing on WhatsApp.</p>
+      <p>Ninety-nine sample trips to Tawang in Arunachal Pradesh and to the Meghalaya plateau, for travellers from Indian cities and from abroad. Quotes are given in writing on WhatsApp.</p>
       <p className="permit">Tawang needs an Inner Line Permit for Indian citizens, or a Protected Area Permit and an Indian visa for foreign nationals. Laitlum Canyon and Cherrapunji (Sohra) do not usually need an Inner Line Permit. We help with the paperwork, and you should confirm current rules with official sources.</p>
       <p><a className="pill" href={wa("Hello Darjeeling Tours, I’d like a quote for a Tawang and Meghalaya trip. Starting city: ... Dates: ... Travellers: ...")} target="_blank" rel="noopener noreferrer"><MessageCircle size={18}/>Get a quote on WhatsApp</a></p>
     </section>

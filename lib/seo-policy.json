@@ -1,0 +1,25 @@
+{
+  "redirects": {
+    "/tawang-meghalaya-tours/cherrapunji-sohra-laitlum-from-delhi": "/holidays/meghalaya-tour-package-from-delhi",
+    "/holidays/cherrapunji-tour-package-from-delhi": "/holidays/meghalaya-tour-package-from-delhi",
+    "/darjeeling-tour-package-from-surat": "/darjeeling-tour-package-from-ahmedabad",
+    "/darjeeling-holiday-packages": "/guides/darjeeling-tour-package",
+    "/darjeeling-tour-package-with-flight": "/guides/darjeeling-tour-package",
+    "/darjeeling-private-cab-tour": "/darjeeling-taxi-cab-booking",
+    "/darjeeling-travel-guide": "/destinations/darjeeling",
+    "/things-to-do/imphal": "/destinations/imphal",
+    "/darjeeling-tour-with-kids": "/guides/darjeeling-family-tour-package",
+    "/packages/meghalaya-food-and-photography": "/guides/meghalaya-tour-package",
+    "/packages/dirang-sangti-valley-slow-escape": "/guides/dirang-bomdila-tour"
+  },
+  "noindex": [
+    "/tawang-meghalaya-tours/cherrapunji-krang-suri-trail-from-bhopal",
+    "/assam-kaziranga-tours/kaziranga-pobitora-rhino-tour-from-lucknow",
+    "/tawang-meghalaya-tours/tawang-monastery-sela-pass-from-london",
+    "/international/wonders-of-sikkim-darjeeling-from-oslo",
+    "/north-sikkim-gangtok-tours/pure-veg-north-sikkim-tour-from-ahmedabad",
+    "/darjeeling-solo-trip",
+    "/dmc/multilingual-guide-allocation",
+    "/dmc/shillong-peak-weekend-inventory"
+  ]
+}

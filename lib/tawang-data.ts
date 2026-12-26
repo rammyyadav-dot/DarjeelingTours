@@ -1,3 +1,4 @@
+import { isRetired } from "./seo-policy"
 // 100 pages for Tawang and the Meghalaya plateau (Laitlum Canyon, Cherrapunji/Sohra). One row per page:
 // n | cluster | package name (includes "from <origin>") | duration | short SEO title (the brand is appended)
 // No prices: quotes are given in writing. Routes are sample ideas, not fixed itineraries.
@@ -144,7 +145,7 @@ function placesFor(theme: string): string[] {
   return [...new Set(out)]
 }
 
-export const TM: TmPage[] = RAW.trim().split("\n").map(line => {
+export const TM: TmPage[] = RAW.trim().split("\n").map((line): TmPage => {
   const [n, cluster, name, duration, short] = line.split("|")
   const theme = name.replace(/ from .*$/, "")
   const t = theme.toLowerCase()
@@ -155,7 +156,7 @@ export const TM: TmPage[] = RAW.trim().split("\n").map(line => {
     tawang: places.includes("tawang"), meghalaya: places.includes("shillong"),
     laitlum: has(t, "laitlum", "sohra", "cherrapunji", "northeast", "eastern frontier", "seven sisters", "meghalaya"),
   }
-})
+}).filter(p => !isRetired("/tawang-meghalaya-tours/" + p.slug))
 
 export const tmBySlug = (slug: string) => TM.find(p => p.slug === slug)
 export const tmIn = (c: TmCluster) => TM.filter(p => p.cluster === c)

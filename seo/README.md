@@ -13,3 +13,7 @@ The 65 "New page" rows are built by `scripts/gen-seo-pages.py`, which writes `li
 ```bash
 python3 scripts/gen-seo-pages.py
 ```
+
+## Retired and noindexed pages
+
+`lib/seo-policy.json` lists pages that 301 to another page and pages that are kept out of search results. When you change `redirects`, change `public/_redirects` to match; `scripts/check-export.py` fails if they differ. Pages retired this way are no longer built or listed in the sitemap.
