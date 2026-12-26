@@ -1,3 +1,4 @@
+import tradeOnly from "@/lib/trade-only.json"
 import { notFound } from "next/navigation"
 import { metadata } from "@/lib/metadata"
 import { groups, records } from "@/lib/dmc.json"
@@ -16,8 +17,9 @@ async function service(props:Props) {
 
 export async function generateMetadata(props:Props) {
   const s = await service(props)
-  return metadata("/dmc/"+s.slug,"dmc-"+s.slug,s.name+" | B2B DMC",s.summary+" Request a trade quote from Darjeeling Tours.",
+  const meta = metadata("/dmc/"+s.slug,"dmc-"+s.slug,s.name+" | B2B DMC",s.summary+" Request a trade quote from Darjeeling Tours.",
     [s.name, groups[s.group].name, "Northeast India DMC"],s.name+" · Travel trade")
+  return tradeOnly.includes(s.slug) ? { ...meta, robots: { index: false, follow: true } } : meta
 }
 
 export default async function ServicePage(props:Props) {

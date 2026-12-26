@@ -80,5 +80,6 @@ export default async function Trip({params}: Props) {
         <small>Sample route only. Flights, trains, accommodation and activities are subject to confirmation. Check cancellation terms before paying.</small>
       </aside>
     </div>
+  {h.slug === "meghalaya-tour-package-from-delhi" && <section className="route-note"><h2>Delhi to the Khasi Hills</h2><p>Compare Delhi (DEL) to Guwahati (GAU) fares against the cost of an extra night. Allow roughly 3–4 hours by road to Shillong. If rain delays arrival, save the Umiam stop for the return. Ask whether the airport car waits for delayed flights.</p></section>}
   </main>
 }

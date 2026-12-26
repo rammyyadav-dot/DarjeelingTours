@@ -78,5 +78,8 @@ export default function Places() {
         </ul>
       </section>
     </div>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/things-to-do/imphal">A day in Imphal</a></li>
+    </ul></section>
   </main>
 }

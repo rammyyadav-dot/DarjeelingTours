@@ -90,5 +90,6 @@ export default async function Things({ params }: { params: Promise<{ slug: strin
       <div><small>{d.state}</small><b>{d.name}</b></div>
       <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight size={16}/></a>
     </div>
+  {d.slug === "imphal" && <section className="route-note"><h2>A day in Imphal</h2><p>Check local travel advisories before setting out. Pair Kangla Fort with Ima Keithel on a city day. Confirm opening days first and reserve a separate morning for Loktak Lake so the return drive stays in daylight.</p></section>}
   </main>
 }

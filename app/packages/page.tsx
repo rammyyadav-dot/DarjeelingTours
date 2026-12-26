@@ -20,5 +20,9 @@ export default function PackagesPage(){
       <Catalogue/>
       <section className="pcat-section pcat-hub-links"><h2>Already know where you want to go?</h2><p>Browse our existing destination collections and departure-city itineraries for more travel ideas.</p><div><a href="/holidays">Holidays by city <ArrowUpRight size={16}/></a><a href="/north-sikkim-gangtok-tours">North Sikkim &amp; Gangtok <ArrowUpRight size={16}/></a><a href="/assam-kaziranga-tours">Assam &amp; Kaziranga <ArrowUpRight size={16}/></a><a href="/tawang-meghalaya-tours">Tawang &amp; Meghalaya <ArrowUpRight size={16}/></a></div></section>
     </section>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/packages/meghalaya-food-and-photography">Planning a market shoot</a></li>
+      <li><a href="/packages/dirang-sangti-valley-slow-escape">A slower day in Sangti</a></li>
+    </ul></section>
   </main>
 }

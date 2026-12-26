@@ -45,8 +45,13 @@ for u in urls:
   assert len(faq['mainEntity'])==s.count('<details class="faq"'),u
  for href in re.findall('<a [^>]*?href="(/[^"]*)"',s):
   links.add(urljoin(u,urlsplit(href).path))
-print(len(urls),'valid', 'unlinked',set(urls)-links,'broken',links-set(urls))
-assert set(urls)==links
+print(len(urls),'sitemap entries checked')
+trade=set()
+for slug in json.loads(Path("lib/trade-only.json").read_text()):
+ trade.add("https://darjeelingtours.in/dmc/"+slug)
+ assert re.search(r'<meta name="robots" content="noindex, follow"',Path("out/dmc/"+slug+".html").read_text())
+assert not trade.intersection(urls)
+assert set(urls)==links-trade
 
 # The actual 404 document must remain outside the sitemap and help travellers
 # recover without a catch-all redirect or misleading searchable soft 404.

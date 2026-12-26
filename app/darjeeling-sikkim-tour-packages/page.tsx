@@ -72,5 +72,17 @@ export default function Page() {
         </ul>
       </section>
     </div>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/darjeeling-tour-package-from-jaipur">Jaipur to Darjeeling</a></li>
+      <li><a href="/darjeeling-private-cab-tour">Compare cab quotes</a></li>
+      <li><a href="/darjeeling-solo-trip">Arriving alone</a></li>
+      <li><a href="/darjeeling-holiday-packages">Choose a holiday length</a></li>
+      <li><a href="/darjeeling-kalimpong-tour-package">One transfer or two</a></li>
+      <li><a href="/darjeeling-durga-puja-holiday-package">Planning around Puja crowds</a></li>
+      <li><a href="/darjeeling-tour-package-with-flight">Check the flight component</a></li>
+      <li><a href="/darjeeling-tour-with-kids">A hill day with children</a></li>
+      <li><a href="/darjeeling-trip-for-women-travellers">Before an early pickup</a></li>
+      <li><a href="/darjeeling-tour-package-from-surat">Surat to the hills</a></li>
+    </ul></section>
   </main>
 }

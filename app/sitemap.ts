@@ -1,3 +1,4 @@
+import tradeOnly from "@/lib/trade-only.json"
 import { records } from "@/lib/dmc.json"
 import { SITE_URL as origin } from "@/lib/site"
 import { DESTINATIONS } from "@/lib/destinations"
@@ -30,7 +31,7 @@ export default function sitemap() {
     entry("/tawang-meghalaya-tours", "tawang"), ...TM.map(p => entry(`/tawang-meghalaya-tours/${p.slug}`, "tawang")),
     entry("/assam-kaziranga-tours", "assam"), ...AK.map(p => entry(`/assam-kaziranga-tours/${p.slug}`, "assam")),
     entry("/north-sikkim-gangtok-tours", "sikkim"), ...SK.map(p => entry(`/north-sikkim-gangtok-tours/${p.slug}`, "sikkim")),
-    entry("/dmc", "dmc"), ...records.map(s => entry(`/dmc/${s.slug}`, "dmc")),
+    entry("/dmc", "dmc"), ...records.filter(s => !tradeOnly.includes(s.slug)).map(s => entry(`/dmc/${s.slug}`, "dmc")),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),
   ]
 }

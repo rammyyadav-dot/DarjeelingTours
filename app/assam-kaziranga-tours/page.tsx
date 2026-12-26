@@ -45,5 +45,8 @@ export default function AssamKaziranga() {
         </ul>
       </section>
     </div>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/assam-kaziranga-tours/kaziranga-pobitora-rhino-tour-from-lucknow">Lucknow to the rhino reserves</a></li>
+    </ul></section>
   </main>
 }

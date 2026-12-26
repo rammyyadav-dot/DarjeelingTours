@@ -73,5 +73,7 @@ export default async function ProductPage({params}:Props){
   </div>
   <section className="pcat-wrap pcat-section pcat-related"><span className="label">Keep exploring</span><h2>More trips you may like</h2><div className="pcat-grid">{relatedPackages(p).map(other=><PackageCard p={other} key={other.id}/>)}</div><a className="pcat-detail-link" href={p.origin?"/packages/south-india":"/packages"}>{p.origin?"All 100 South India holidays":"All 100 holiday packages"} <ArrowUpRight size={16}/></a></section>
   <div className="mbar pcat-mobile"><div><small>{p.nights}N / {p.days}D · Tailor-made</small><b>Price on request</b></div><a className="pill" href="#quote"><MessageCircle size={18}/>Get quote</a></div>
- </main>
+ {p.slug === "meghalaya-food-and-photography" && <section className="route-note"><h2>Planning a market shoot</h2><p>Ask your guide to arrange permission before photographing stallholders. Keep a written list of ingredients to avoid and check whether tastings are included. A covered market makes a useful backup when rain obscures the plateau.</p></section>}
+    {p.slug === "dirang-sangti-valley-slow-escape" && <section className="route-note"><h2>A slower day in Sangti</h2><p>Leave a morning free for the valley from Dirang. Ask your host about local paths and river conditions before setting out. Confirm whether the car stays for the walk or returns at a set time.</p></section>}
+  </main>
 }

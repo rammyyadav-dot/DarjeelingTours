@@ -42,5 +42,6 @@ export default function Page() {
         </ul>
       </section>
     </div>
+  <section className="route-note"><h2>Pick one fixed activity</h2><p>Start with the hardest booking to move, such as a toy train departure. Group nearby sights around it and leave the morning after arrival free if you expect a late hill transfer.</p></section>
   </main>
 }

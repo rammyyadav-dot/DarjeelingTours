@@ -175,5 +175,7 @@ export default async function SkPageView({ params }: { params: Promise<{ slug: s
       <div><small>{startsHere ? "Siliguri" : `From ${p.origin}`}</small><b>{p.name}</b></div>
       <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight size={16}/></a>
     </div>
+  {p.slug === "pure-veg-north-sikkim-tour-from-ahmedabad" && <section className="route-note"><h2>Ahmedabad to North Sikkim</h2><p>Look for Ahmedabad (AMD) connections via Kolkata to Bagdogra. Budget 4–6 hours to Gangtok before the permit check. Ask your Lachung host about separate cookware and packed vegetarian breakfasts. Confirm a substitute stay if snow closes the road.</p></section>}
+    {p.slug === "gangtok-lachung-hot-springs-from-kolkata" && <section className="route-note"><h2>Kolkata to Lachung</h2><p>Compare a Sealdah to NJP overnight train with a Kolkata (CCU) to Bagdogra flight. Allow 4–6 hours by road to Gangtok and plan Lachung on a later day. Ask whether hot spring access is included and what replaces it after landslides.</p></section>}
   </main>
 }

@@ -10,5 +10,8 @@ export default function International() {
     <TripHeader international/>
     <InternationalCatalog groups={INTL_CLUSTERS} trips={INTL.map(({ name, origin, duration, slug, cluster }) =>
       ({ name, origin, duration, slug, cluster }))}/>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/international/wonders-of-sikkim-darjeeling-from-oslo">Oslo to the Sikkim hills</a></li>
+    </ul></section>
   </main>
 }

@@ -17,5 +17,6 @@ export default function Destinations() {
       <p>Sixty-four destination guides across eight states and the hills of North Bengal. Filter by state, interest or trip length, then send a pre-filled enquiry.</p>
     </section>
     <section className="explorer"><Explorer items={items} states={[...STATES]} interests={[...INTERESTS]}/></section>
+  <section className="route-note"><h2>Choose a base by travel time</h2><p>For tea gardens and the toy train, start with Darjeeling via Bagdogra. For caves and waterfalls, start with Shillong via Guwahati. Combining both regions needs a separate transfer day.</p></section>
   </main>
 }

@@ -133,5 +133,6 @@ export default async function IntlPageView({ params }: { params: Promise<{ slug:
       <div><small>{p.local ? p.origin : `From ${p.origin}`}</small><b>{p.name}</b></div>
       <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight size={16}/></a>
     </div>
+  {p.slug === "wonders-of-sikkim-darjeeling-from-oslo" && <section className="route-note"><h2>Oslo to the Sikkim hills</h2><p>Compare through tickets from Oslo Gardermoen (OSL) to Delhi with a separate onward flight to Bagdogra. Allow about 4–6 hours by road to Gangtok if starting there. Check Sikkim entry formalities for your passport and price a buffer night during monsoon.</p></section>}
   </main>
 }

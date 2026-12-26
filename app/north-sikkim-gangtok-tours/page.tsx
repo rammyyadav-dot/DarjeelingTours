@@ -35,5 +35,9 @@ export default function NorthSikkim() {
         </ul>
       </section>
     </div>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/north-sikkim-gangtok-tours/pure-veg-north-sikkim-tour-from-ahmedabad">Ahmedabad to North Sikkim</a></li>
+      <li><a href="/north-sikkim-gangtok-tours/gangtok-lachung-hot-springs-from-kolkata">Kolkata to Lachung</a></li>
+    </ul></section>
   </main>
 }

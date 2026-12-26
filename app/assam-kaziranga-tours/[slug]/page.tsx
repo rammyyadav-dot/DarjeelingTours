@@ -166,5 +166,6 @@ export default async function AkPageView({ params }: { params: Promise<{ slug: s
       <div><small>{startsHere ? "Guwahati" : `From ${p.origin}`}</small><b>{p.name}</b></div>
       <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight size={16}/></a>
     </div>
+  {p.slug === "kaziranga-pobitora-rhino-tour-from-lucknow" && <section className="route-note"><h2>Lucknow to the rhino reserves</h2><p>Compare Lucknow (LKO) flights into Guwahati with trains to Guwahati Junction. Allow about 1½–2 hours to Pobitora or 4–5 to central Kaziranga by road. Check seasonal range closures before paying and request separate jeep and entry costs for each reserve.</p></section>}
   </main>
 }

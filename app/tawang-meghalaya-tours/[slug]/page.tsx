@@ -165,5 +165,8 @@ export default async function TmPageView({ params }: { params: Promise<{ slug: s
       <div><small>{startsHere ? "Guwahati" : `From ${p.origin}`}</small><b>{p.name}</b></div>
       <a className="pill" href={chat} target="_blank" rel="noopener noreferrer">WhatsApp <ArrowUpRight size={16}/></a>
     </div>
+  {p.slug === "cherrapunji-krang-suri-trail-from-bhopal" && <section className="route-note"><h2>Bhopal to Krang Suri</h2><p>For a connection from Bhopal (BHO) via Delhi to Guwahati, check whether baggage travels through. Budget 3–4 hours to Shillong by car and a separate day for Krang Suri via Jowai. Ask about entry and life jacket fees. High water can rule out swimming.</p></section>}
+    {p.slug === "tawang-monastery-sela-pass-from-london" && <section className="route-note"><h2>London to the Tawang road</h2><p>A Heathrow (LHR) connection via Delhi to Guwahati needs time for immigration and baggage. Allow a night in Guwahati before the roughly 5–6 hour drive to Bhalukpong. Foreign nationals should confirm Protected Area Permit eligibility and fees before booking. Snow may change the Sela crossing.</p></section>}
+    {p.slug === "cherrapunji-sohra-laitlum-from-delhi" && <section className="route-note"><h2>Delhi to the Laitlum rim</h2><p>Aim for a morning Delhi (DEL) to Guwahati (GAU) arrival. Allow 3–4 hours to Shillong and another hour or so to Laitlum. Keep the rim walk flexible in fog. Confirm whether a second attempt requires another car hire. Sohra and Cherrapunji are the same town.</p></section>}
   </main>
 }

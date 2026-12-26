@@ -34,5 +34,10 @@ export default function TawangMeghalaya() {
         </ul>
       </section>
     </div>
+  <section className="route-note"><h2>Plan your journey</h2><ul>
+      <li><a href="/tawang-meghalaya-tours/cherrapunji-krang-suri-trail-from-bhopal">Bhopal to Krang Suri</a></li>
+      <li><a href="/tawang-meghalaya-tours/tawang-monastery-sela-pass-from-london">London to the Tawang road</a></li>
+      <li><a href="/tawang-meghalaya-tours/cherrapunji-sohra-laitlum-from-delhi">Delhi to the Laitlum rim</a></li>
+    </ul></section>
   </main>
 }
