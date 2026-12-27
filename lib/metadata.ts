@@ -62,11 +62,12 @@ export const sections = {
     tags: ["Darjeeling Tours", "Travel partnerships", "Ground handling"],
   },
   "darjeeling-sikkim-tour-packages": {
-    title: "Darjeeling & Sikkim Tour Packages: 11 Sample Routes",
-    description: "Eleven Darjeeling, Gangtok, Pelling and North Sikkim routes with day-by-day plans, permit notes and departures from Indian cities. Ask for a written quote.",
-    heading: "Darjeeling & Sikkim tour packages", label: "11 sample routes with day-by-day plans",
+    title: "Darjeeling & Sikkim Tour Packages | 200 Holidays",
+    description: "Explore 200 Darjeeling and Sikkim holidays with day-by-day itineraries, tea and heritage experiences, city departures, permits and private written quotes.",
+    heading: "Darjeeling & Sikkim tour packages", label: "200 tailor-made Eastern Himalayan holidays",
     tags: ["Darjeeling Sikkim tour packages", "Darjeeling Gangtok tour package", "Sikkim tour package", "North Sikkim tour package"],
   },
+  "hill-from-india": {title:"Darjeeling & Sikkim Holidays from India | 100 Trips", description:"Compare 100 tailor-made Darjeeling and Sikkim holidays from 20 Indian cities. Day-by-day programmes, transport guidance and INR quotes.", heading:"Darjeeling & Sikkim holidays from India", label:"100 tailored India departure programmes", tags:["Darjeeling holiday from India","Sikkim tour packages from Surat","Darjeeling and Sikkim from Mumbai"]},
   "darjeeling-trip-ideas": {
     title: "Darjeeling Trip Ideas: 65 Guides by Length, City & Season",
     description: "Plan Darjeeling by trip length, traveller, route, departure city and season. 65 short guides with sample plans, what to check and a written quote.",

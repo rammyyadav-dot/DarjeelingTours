@@ -1,0 +1,23 @@
+// Commercial market priorities, not verified wealth or booking ranks.
+export const HILL_INDIA_ORIGINS=[
+ ["Surat","Gujarat","STV","Compare Surat via Delhi or Kolkata and separately timed Mumbai or Ahmedabad connections.","Request Gujarati assistance and check Jain or vegetarian meals with each supplier."],
+ ["Ahmedabad","Gujarat","AMD","Compare operating Ahmedabad–Bagdogra fares and connections through Delhi or Kolkata.","Confirm Gujarati assistance, family rooms and Jain or vegetarian meal needs."],
+ ["Mumbai","Maharashtra","BOM","Compare Mumbai–Bagdogra air services and through fares; allow time for the hill-road pickup.","Choose your hotel tier, private vehicle and room mix before quoting."],
+ ["Pune","Maharashtra","PNQ","Compare Pune connections or a separately timed surface transfer to Mumbai.","Request Marathi or Hindi assistance where available and flexible meal times."],
+ ["New Delhi","Delhi","DEL","Compare operating Delhi–Bagdogra flights and NJP trains; verify terminals and arrival times.","Allow a gateway overnight when arriving late or leaving early."],
+ ["Bengaluru","Karnataka","BLR","Compare Bengaluru–Bagdogra services and through-ticket connections, avoiding tight transit.","Share school holiday dates, English or Kannada guide preferences and dietary needs."],
+ ["Hyderabad","Telangana","HYD","Compare Hyderabad flights to Bagdogra through suitable hubs or operating direct services.","Request Telugu or English assistance and confirm room configuration."],
+ ["Chennai","Tamil Nadu","MAA","Compare Chennai air and rail connections via Kolkata or other suitable hubs, protecting baggage connections.","Request Tamil or English assistance and ask about South Indian vegetarian meals."],
+ ["Kolkata","West Bengal","CCU","Compare Kolkata flights to Bagdogra and reserved trains to NJP; confirm actual terminal pickup.","Discuss Puja dates, Bengali guide requests and train versus flight preference."],
+ ["Vadodara","Gujarat","BDQ","Compare Vadodara connections via major hubs with a separately timed Ahmedabad transfer.","Check Gujarati assistance, Jain meal arrangements and mobility needs."],
+ ["Rajkot","Gujarat","HSR","Compare Hirasar airport departures and separately timed Ahmedabad transfers; verify the Bagdogra connection.","Request Gujarati support and shorter sightseeing blocks when needed."],
+ ["Gurugram","Haryana","DEL","Arrange travel to Delhi airport with traffic and check-in buffers; compare air or rail onward.","Select private vehicle and list the NCR transfer separately."],
+ ["Thane","Maharashtra","BOM","Plan the surface transfer to Mumbai airport or an appropriate rail terminal before connecting.","Confirm multi-generation room needs and meal times."],
+ ["Coimbatore","Tamil Nadu","CJB","Compare Coimbatore through fares via Bengaluru, Chennai or Delhi where appropriate.","Request Tamil support, vehicle and walking preferences."],
+ ["Jaipur","Rajasthan","JAI","Compare Jaipur connections via Delhi or a separately timed surface transfer.","Ask for heritage stays, vegetarian or Jain food and private transfers."],
+ ["Nagpur","Maharashtra","NAG","Compare Nagpur air connections through available hubs or suitable rail itineraries to NJP.","Share family room, dietary and comfort needs."],
+ ["Indore","Madhya Pradesh","IDR","Compare Indore through fares or rail connections; allow a safe buffer for hill transfers.","Request vegetarian options and an itemised INR estimate."],
+ ["Lucknow","Uttar Pradesh","LKO","Compare Lucknow connections through Delhi or Kolkata, or reserved trains to NJP.","Discuss northern India rail or air alternatives and separate transfer costs."],
+ ["Kochi","Kerala","COK","Compare Kochi connections via available hubs with a gateway night if arrival is late.","Request Malayalam or English support, preferred food and a relaxed pace."],
+ ["Visakhapatnam","Andhra Pradesh","VTZ","Compare operating Visakhapatnam air services or rail connections to the Northeast gateway.","Request Telugu or English assistance and confirmed family room arrangements."],
+] as const
