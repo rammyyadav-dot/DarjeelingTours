@@ -1,7 +1,7 @@
 .ak-hero {display:grid;grid-template-columns:52% 48%;background:#103e37;color:white}
 .ak-hero>div {padding:clamp(40px,5vw,88px) 9%  clamp(40px,5vw,88px) 13%}
 .ak-kicker {color:#f5d28f;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.ak-hero h1 {font:500 clamp(38px,4.5vw,78px)/1.04 var(--display);letter-spacing:-.035em;margin:20px 0;overflow-wrap:anywhere;text-wrap:balance}
+.ak-hero h1 {font-size:var(--fs-hero);margin:20px 0;overflow-wrap:anywhere;text-wrap:balance}
 .ak-hero p {color:#e3efea;max-width:48ch;margin-bottom:26px}
 .ak-hero .pill {background:#ffda91;color:#113932}
 .ak-hero .pill:hover {background:white}
@@ -10,8 +10,8 @@
 .ak-season {background:#faf4e7;padding:16px 7%;color:#453e29;font-size:15px}
 .ak-season strong {margin-right:14px}
 .ak-finder {padding:48px 7% 0;max-width:1400px;margin:auto;scroll-margin-top:90px}
-.ak-finder h2 {font-size:clamp(30px,3vw,42px)}
-.ak-finder h3 {font-size:23px;margin:36px 0 16px}
+.ak-finder h2 {font-size:var(--fs-h2)}
+.ak-finder h3 {font-size:var(--fs-h3);margin:36px 0 16px}
 .ak-controls,.ak-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .ak-controls {margin:22px 0 12px;font-weight:600;font-size:14px}
 .ak-controls select {display:block;background:#f4f8f6;border:1px solid #c4d7ce;border-radius:10px;width:100%;padding:13px 10px;margin-top:5px;font:400 16px var(--text);cursor:pointer}
