@@ -4,7 +4,7 @@ import { metadata } from "@/lib/metadata"
 import { SITE_URL } from "@/lib/site"
 import { wa } from "@/lib/whatsapp"
 import { nepalPhoto } from "@/lib/nepal-holidays"
-import { POKHARA_HUB, pokharaPages, pokharaBySlug, pokharaPath, pokharaPrimary, pokharaShareKey, pokharaKind, pokharaDescription, pokharaFaqs, relatedPokhara } from "@/lib/pokhara"
+import { POKHARA_HUB, pokharaPages, pokharaBySlug, pokharaPath, pokharaPrimary, pokharaShareKey, pokharaKind, pokharaDescription, pokharaFaqs, relatedPokhara, POKHARA_PILLAR } from "@/lib/pokhara"
 import PokharaQuote from "../quote"
 import "../../packages/packages.css"
 
@@ -29,13 +29,15 @@ export default async function PokharaProductPage({ params }: Props) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}/>
     <div className="pcat-wrap pcat-product-head">
       <nav className="pcat-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href={POKHARA_HUB}>Pokhara tour packages</a><span>›</span><span>{pokharaKind(p)}</span></nav>
-      <span className="pcat-eyebrow pcat-dark">Pokhara · {pokharaKind(p)}</span><h1>{p.title}</h1><p className="pcat-lead">{p.tagline}</p>
+      <span className="pcat-eyebrow pcat-dark">Pokhara · {pokharaKind(p)}</span><h1>{p.title}</h1><p className="pcat-lead">{p.hook.split("**").map((part, i) => i % 2 ? <strong key={i}>{part}</strong> : part)}</p>
       <div className="pcat-gallery"><figure><img src={photo.src} srcSet={photo.srcSet} sizes="(max-width:760px) 92vw, 60vw" alt={photo.alt} width={1600} height={1000} fetchPriority="high"/></figure><span className="pcat-gallery-note">Nepal scenery · illustrative</span></div>
     </div>
     <div className="pcat-wrap pcat-detail-layout">
       <div className="pcat-detail-main">
         <section className="pcat-section" id="overview"><span className="label">Overview</span><h2>{p.plan.length ? "About this trip" : "What to know"}</h2><p>{p.intro}</p>
           <ul>{p.tips.map(t => <li key={t}><Check aria-hidden size={18}/> {t}.</li>)}</ul>
+          {p.slug !== POKHARA_PILLAR && p.slug.startsWith("kathmandu-to-pokhara") && <p><a className="pcat-detail-link" href={pokharaPath(pokharaBySlug(POKHARA_PILLAR)!)}>Kathmandu to Pokhara tour package <ArrowUpRight size={16}/></a></p>}
+          {p.slug === POKHARA_PILLAR && <><h3>Onward routes from Pokhara</h3><ul>{["muktinath-tour-package", "mustang-tour-package", "chitwan-tour-package", "ghandruk-tour-package", "lumbini-tour-package"].map(r => pokharaBySlug("pokhara-to-" + r)!).map(o => <li key={o.slug}><a href={pokharaPath(o)}>{o.title}</a></li>)}</ul></>}
         </section>
         {p.plan.length > 0 && <section className="pcat-section" id="itinerary"><span className="label">Sample programme</span><h2>Day-by-day outline</h2><p>Illustrative sequence only. Timings, roads and availability are confirmed with your quotation.</p>
           <ol className="pcat-timeline">{p.plan.map((text, i) => <li key={i}><div className="pcat-day">Day {i + 1}</div><div><p>{text}.</p></div></li>)}</ol>

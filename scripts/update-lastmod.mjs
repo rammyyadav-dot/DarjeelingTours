@@ -18,7 +18,7 @@ const GROUPS = {
   packages: ["app/northeast-india-tour-packages", "app/darjeeling-sikkim-tour-packages", "lib/home-data.ts"],
   things: ["lib/things.ts", "lib/destinations.ts", "lib/data", "app/things-to-do", "app/places-to-visit-in-north-east-india"],
   international: ["lib/international-data.ts", "app/international"],
-  pokhara: ["lib/pokhara-data.ts", "lib/pokhara.ts", "app/pokhara-tour-packages"],
+  pokhara: ["lib/pokhara-data.ts", "lib/pokhara-routes.ts", "lib/pokhara.ts", "app/pokhara-tour-packages"],
   nepal: ["lib/nepal-plans.ts", "lib/nepal-india-plans.ts", "lib/nepal-holidays.ts", "lib/nepal-photos.json", "app/nepal-tour-packages"],
   bhutan: ["lib/bhutan-plans.ts", "lib/bhutan-india-plans.ts", "lib/bhutan-holidays.ts", "lib/bhutan-photos.json", "app/bhutan-tour-packages"],
   hill: ["lib/hill-plans.ts","lib/hill-india-plans.ts","lib/hill-holidays.ts","app/darjeeling-sikkim-tour-packages"],

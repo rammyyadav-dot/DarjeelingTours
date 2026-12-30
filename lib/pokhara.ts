@@ -1,4 +1,5 @@
 import { POKHARA_PLANS, POKHARA_ROWS } from "./pokhara-data"
+import { POKHARA_ROUTES } from "./pokhara-routes"
 
 export const POKHARA_HUB = "/pokhara-tour-packages"
 
@@ -10,19 +11,25 @@ export const POKHARA_KINDS = [
 ] as const
 export type PokharaKind = typeof POKHARA_KINDS[number][0]
 export type PokharaPage = {
-  keyword: string; slug: string; kind: PokharaKind; title: string; tagline: string
+  keyword: string; slug: string; kind: PokharaKind; title: string; tagline: string; hook: string
   intro: string; tips: string[]; plan: string[]; image: "pokhara" | "fishtail" | "annapurna" | "mustang" | "chitwan" | "lumbini"
 }
 
 // Same search intent in different words: the page stays, its canonical points at the primary one.
 const SAME_AS: Record<string, string> = {
   "trip-pokhara": "pokhara-trip",
-  "nepal-pokhara-tour": "pokhara-tour-package",
+  "nepal-pokhara-tour": "kathmandu-to-pokhara-tour-package",
   "kathmandu-pokhara-chitwan-tour": "kathmandu-pokhara-and-chitwan-tour",
-  "muktinath-tour-package-from-pokhara": "pokhara-to-muktinath-tour-package",
-  "muktinath-package-from-pokhara": "muktinath-tour-from-pokhara",
+  "pokhara-to-muktinath-tour-daily": "pokhara-to-muktinath-tour-package",
+  "pokhara-to-muktinath-package": "muktinath-tour-from-pokhara",
   "pokhara-jagadamba-travel": "jagadamba-travels-pokhara",
 }
+
+const routes = new Map(POKHARA_ROUTES.split("\n").map(row => {
+  const [old, slug, title, hook, intro, plan] = row.split("|")
+  return [old, { slug, title, hook, intro, plan }]
+}))
+export const POKHARA_PILLAR = "kathmandu-to-pokhara-tour-package"
 
 const imageFor = (slug: string, kind: PokharaKind): PokharaPage["image"] =>
   /mustang|muktinath|jomsom/.test(slug) ? "mustang" : /chitwan/.test(slug) ? "chitwan" : /lumbini/.test(slug) ? "lumbini"
@@ -30,10 +37,17 @@ const imageFor = (slug: string, kind: PokharaKind): PokharaPage["image"] =>
 
 export const pokharaPages: PokharaPage[] = POKHARA_ROWS.split("\n").map(row => {
   const [keyword, kind, title, tagline, intro, tips, plan] = row.split("|")
-  const slug = keyword.replace(/[^a-z0-9]+/g, "-")
-  const steps = plan ? POKHARA_PLANS[plan]?.split("^") : []
-  if (!steps) throw new Error("Unknown Pokhara itinerary: " + plan)
-  return { keyword, slug, kind: kind as PokharaKind, title, tagline, intro, tips: tips.split("^"), plan: steps, image: imageFor(slug, kind as PokharaKind) }
+  const oldSlug = keyword.replace(/[^a-z0-9]+/g, "-")
+  const route = routes.get(oldSlug)
+  const slug = route?.slug ?? oldSlug
+  const planKey = route?.plan || plan
+  const steps = planKey ? POKHARA_PLANS[planKey]?.split("^") : []
+  if (!steps) throw new Error("Unknown Pokhara itinerary: " + planKey)
+  const hook = route?.hook ?? tagline
+  return {
+    keyword, slug, kind: kind as PokharaKind, title: route?.title ?? title, hook, tagline: hook.replace(/\*\*/g, ""),
+    intro: route?.intro || intro, tips: tips.split("^"), plan: steps, image: imageFor(slug, kind as PokharaKind),
+  }
 })
 
 export const pokharaBySlug = (slug: string) => pokharaPages.find(p => p.slug === slug)

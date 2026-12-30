@@ -106,6 +106,7 @@ pokhara travelogue|guide|Pokhara in Three Days: A Travel Sketch|A sample journey
 // Itinerary outlines. Steps are separated by ^.
 export const POKHARA_PLANS: Record<string,string> = {
  p2:"Arrive in Pokhara, settle in Lakeside and walk the shore at sunset^Sarangkot sunrise if clear, one city sight, then depart",
+ kw:"Travel from Kathmandu to Pokhara and stroll the lakeside^Sarangkot sunrise if clear, city sights and boating^Return to Kathmandu",
  p3:"Arrive in Pokhara and take an easy lakeside evening^Sarangkot sunrise, Davis Falls, Gupteshwor Cave and the Old Bazaar^Morning boat on Phewa Lake, then depart",
  kp:"Arrive in Kathmandu and visit a valley heritage site if time allows^Travel to Pokhara by road or air and stroll the lakeside^Sarangkot sunrise, city sights and boating^Return to Kathmandu for your onward journey",
  kp5:"Arrive in Kathmandu^Kathmandu heritage sites^Travel to Pokhara^Sarangkot, lake and city sights^Return to Kathmandu and depart",
