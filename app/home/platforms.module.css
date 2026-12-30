@@ -14,12 +14,9 @@
   border-radius: 22px;
 }
 .panel h2 {
-  margin: 0;
-  font: 550 clamp(30px, 3.85vw, 56px)/1.14 var(--display);
-  letter-spacing: -.032em;
+  margin: 0;font-size:var(--fs-h2);
   color: inherit;
-  text-wrap: balance;
-}
+  text-wrap: balance}
 .panel p {
   margin: .55rem 0 1.5rem;
   font: 350 clamp(16px, 1.52vw, 22px)/1.35 var(--display);
