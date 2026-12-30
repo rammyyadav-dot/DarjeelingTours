@@ -11,6 +11,7 @@ import { INTL } from "@/lib/international-data"
 import { GUIDES } from "@/lib/guides-data"
 import { allHolidayProducts, packageShareKey } from "@/lib/packages-catalogue"
 import { allNepalProducts, nepalShareKey } from "@/lib/nepal-holidays"
+import { pokharaPages, pokharaShareKey, pokharaKind } from "@/lib/pokhara"
 import { allBhutanProducts, bhutanShareKey } from "@/lib/bhutan-holidays"
 import { allKailashProducts, kailashShareKey, statusLabel } from "@/lib/kailash-holidays"
 import {allHillProducts,hillShareKey} from "@/lib/hill-holidays"
@@ -20,7 +21,7 @@ import sharp from "sharp"
 export const dynamic = "force-static"
 export const dynamicParams = false
 export const generateStaticParams = () =>
-  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey), ...allHolidayProducts.map(packageShareKey), ...allNepalProducts.map(nepalShareKey), ...allBhutanProducts.map(bhutanShareKey), ...allKailashProducts.map(kailashShareKey), ...allHillProducts.map(hillShareKey)].map(key => ({ file: key + ".jpg" }))
+  [...Object.keys(sections), ...records.map(s => "dmc-"+s.slug), ...DESTINATIONS.map(d => d.slug), ...GUIDES.map(guideShareKey), ...holidays.map(h => "trip-" + h.slug), ...INTL.map(intlShareKey), ...THINGS.map(thingsShareKey), ...pokharaPages.map(pokharaShareKey), ...TM.map(tmShareKey), ...AK.map(akShareKey), ...SK.map(skShareKey), ...allHolidayProducts.map(packageShareKey), ...allNepalProducts.map(nepalShareKey), ...allBhutanProducts.map(bhutanShareKey), ...allKailashProducts.map(kailashShareKey), ...allHillProducts.map(hillShareKey)].map(key => ({ file: key + ".jpg" }))
 
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const key = (await params).file.replace(/\.jpg$/, "")
@@ -42,6 +43,7 @@ export async function GET(_: Request, { params }: { params: Promise<{ file: stri
     : hp ? {heading: hp.name, label: "Eastern Himalayas / "+hp.days+" days"}
     : kp ? { heading: kp.name, label: "Kailash planning / " + statusLabel(kp) }
     : bp ? { heading: bp.name, label: "Bhutan holiday  /  " + bp.days + " days" }
+    : pokharaPages.some(p => pokharaShareKey(p) === key) ? (p => ({ heading: p.title, label: "Pokhara  /  " + pokharaKind(p) }))(pokharaPages.find(p => pokharaShareKey(p) === key)!)
     : np ? { heading: np.name, label: "Nepal holiday  /  " + np.days + " days" }
     : pkg ? { heading: pkg.name, label: (pkg.origin ? "From "+pkg.origin.city : pkg.region) + "  /  " + pkg.days + " days" }
     : t ? { heading: "Things to do in " + t.name, label: t.state + "  /  Travel guide" }
