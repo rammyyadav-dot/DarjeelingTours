@@ -15,6 +15,7 @@ import { allNepalProducts, nepalPath, NEPAL_HUB, NEPAL_INDIA_HUB } from "@/lib/n
 import { allBhutanProducts, bhutanPath, BHUTAN_HUB, BHUTAN_INDIA_HUB } from "@/lib/bhutan-holidays"
 import { allKailashProducts, kailashPath, KAILASH_HUB, KAILASH_INDIA_HUB } from "@/lib/kailash-holidays"
 import {allHillProducts,hillPath,HILL_INDIA_HUB} from "@/lib/hill-holidays"
+import { pokharaIndexed, pokharaPath, POKHARA_HUB } from "@/lib/pokhara"
 import lastmod from "@/lib/lastmod.json"
 
 export const dynamic = "force-static"
@@ -37,6 +38,7 @@ export default function sitemap() {
     entry("/north-sikkim-gangtok-tours", "sikkim"), ...SK.map(p => entry(`/north-sikkim-gangtok-tours/${p.slug}`, "sikkim")),
     entry("/dmc", "dmc"), ...records.filter(s => !tradeOnly.includes(s.slug)).map(s => entry(`/dmc/${s.slug}`, "dmc")),
     entry(NEPAL_HUB, "nepal"), entry(NEPAL_INDIA_HUB, "nepal"), ...allNepalProducts.map(p => entry(nepalPath(p), "nepal")),
+    entry(POKHARA_HUB, "pokhara"), ...pokharaIndexed.map(p => entry(pokharaPath(p), "pokhara")),
     entry(BHUTAN_HUB, "bhutan"), entry(BHUTAN_INDIA_HUB,"bhutan"), ...allBhutanProducts.map(p=>entry(bhutanPath(p),"bhutan")),
     entry(KAILASH_HUB,"kailash"), entry(KAILASH_INDIA_HUB,"kailash"), ...allKailashProducts.map(p=>entry(kailashPath(p),"kailash")),
     entry("/international", "international"), ...INTL.map(p => entry(`/international/${p.slug}`, "international")),

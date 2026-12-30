@@ -110,6 +110,12 @@ export const sections = {
     heading: "Nepal Tour Packages", label: "200 tailor-made Himalayan holidays",
     tags: ["Nepal tour packages", "Nepal holidays", "Everest Base Camp trek", "Kathmandu Pokhara tours", "Chitwan safari", "Lumbini pilgrimage"],
   },
+  "pokhara-tour-packages": {
+    title: "Pokhara Tour Packages & Travel Guides | Darjeeling Tours",
+    description: "Pokhara tour packages, Kathmandu and Mustang routes, travel guides and budgets. Choose a trip and request a written quote for your dates.",
+    heading: "Pokhara Tour Packages", label: "Lake holidays and Himalayan routes",
+    tags: ["Pokhara tour package", "Pokhara holiday package", "Pokhara trip", "Kathmandu Pokhara tour", "Muktinath from Pokhara"],
+  },
   "nepal-from-india": {
     title: "100 Nepal Tour Packages from India | Darjeeling Tours",
     description: "Compare 100 Nepal tour packages from 20 Indian cities: Surat, Mumbai, Ahmedabad, Delhi and more. Tailored itineraries, entry guidance and INR quotes.",

@@ -32,7 +32,7 @@ for u in urls:
   assert len(v)==1 and v[0] not in seen,(u,v)
   seen.add(v[0])
  blocks=[json.loads(x) for x in re.findall('<script type="application/ld\\+json">(.*?)</script>',s)]
- assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path or '/holidays/' in path or ('/packages/' in path and path != '/packages/south-india') or '/nepal-tour-packages/' in path or '/bhutan-tour-packages/' in path or '/darjeeling-sikkim-tour-packages/' in path or path.startswith('/kailash-mansarovar-yatra') or '/dmc/' in path or path in FAQ_PATHS),u
+ assert len(blocks)==1+int('/destinations/' in path or '/guides/' in path or '/holidays/' in path or ('/packages/' in path and path != '/packages/south-india') or '/nepal-tour-packages/' in path or '/pokhara-tour-packages/' in path or '/bhutan-tour-packages/' in path or '/darjeeling-sikkim-tour-packages/' in path or path.startswith('/kailash-mansarovar-yatra') or '/dmc/' in path or path in FAQ_PATHS),u
  if path.startswith('/dmc/'):
   nodes=next(b['@graph'] for b in blocks if b.get('@graph') and b['@graph'][0]['@type']=='Service')
   assert nodes[0]['url']==u==nodes[1]['itemListElement'][-1]['item'],u
@@ -56,7 +56,13 @@ for slug in json.loads(Path("lib/trade-only.json").read_text()):
  trade.add("https://darjeelingtours.in/dmc/"+slug)
  assert re.search(r'<meta name="robots" content="noindex, follow"',Path("out/dmc/"+slug+".html").read_text())
 assert not trade.intersection(urls)
-assert set(urls)==links-trade
+# A linked page may stay out of the sitemap only when its canonical is a listed page.
+def alias(u):
+ page=Path("out"+urlsplit(u).path+".html")
+ found=re.findall('<link rel="canonical" href="([^"]+)"',page.read_text()) if page.is_file() else []
+ return found!=[u] and len(found)==1 and found[0] in urls
+aliases={u for u in links-set(urls)-trade if alias(u)}
+assert set(urls)==links-trade-aliases,sorted(set(urls)^(links-trade-aliases))[:10]
 
 # The actual 404 document must remain outside the sitemap and help travellers
 # recover without a catch-all redirect or misleading searchable soft 404.
